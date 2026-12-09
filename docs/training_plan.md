@@ -44,6 +44,24 @@ You need macOS or Linux, `git`, and a Google account. **You do not need the cond
    mkdir -p data/processed
    ls data/processed      # train.jsonl  valid.jsonl
    ```
+5. **Hugging Face backup (required).** `colab_train.sh` refuses to start without it: every checkpoint and the final adapter are also saved to a private Hugging Face repo, so the model survives even if Drive or Colab fails.
+   1. **Lucas** creates the free organization `advai-news-team` on huggingface.co (avatar → New → Organization) and invites Gonzalo and Miguel by their Hugging Face username (org page → Settings → Members). Send him your username, nothing else.
+   2. **Everyone:** make a free account at huggingface.co, and accept the invite (it arrives by email and in your Hugging Face notifications).
+   3. **Everyone makes their own token:** huggingface.co → avatar → Settings → Access Tokens → **Create new token** → type **Write** → Create. Copy it (it starts with `hf_`).
+   4. **Put it in `.env`**, in the project root. The file is git-ignored, so it never gets committed. Open it in TextEdit:
+      ```bash
+      touch .env && open -e .env
+      ```
+      Paste these two lines with your own token, save, and close:
+      ```
+      HF_TOKEN=hf_your_token_here
+      HF_OWNER=advai-news-team
+      ```
+   5. Check it: `git check-ignore .env` must print `.env` (if it prints nothing, stop and tell the group).
+
+   **Tokens are personal.** Never send a token to anyone (not in the group chat, not by e-mail, not to Claude or any other chatbot), never paste it in a notebook, a commit or a terminal command. If a token leaks, delete it on the Access Tokens page and create a new one. The organization is what we share, not the tokens.
+
+   If you use Claude Code to run the training: it must not run `colab_train.sh` until your `.env` is set up, and it must not remove or get around the Hugging Face check (see `CLAUDE.md`). Fill `.env` yourself in TextEdit; don't give the token to Claude.
 
 ## 2. Run your configuration
 
@@ -68,20 +86,10 @@ We don't save the whole model: the base model (`Qwen/Qwen3-1.7B-Base`) is always
 | Copy | Where | What | When |
 |---|---|---|---|
 | 1. Google Drive | `MyDrive/advai/adapters/<run>/` of the person who trained | last 2 checkpoints (with optimizer state, so training can resume) + `final/` adapter + `summary.json` + log | every 25 steps |
-| 2. Hugging Face (private) | `huggingface.co/<HF_OWNER>/advai-<run>` | `last-checkpoint/` (resumable) + the final adapter at the root | every 25 steps, if set up |
+| 2. Hugging Face (private) | `huggingface.co/advai-news-team/advai-<run>` | `last-checkpoint/` (resumable) + the final adapter at the root | every 25 steps |
 | 3. Laptop | `reports/training_runs/<run>.json` in git | the numbers only, not the weights | end of run |
 
-If Drive is not mounted or a checkpoint is lost, the same command resumes from the Hugging Face copy. **Set up copy 2 before you run** (5 minutes, once):
-
-1. Make a free account at huggingface.co. Better: one of us creates a free **organization** (e.g. `advai-news-team`) and adds the other two, so all runs end up in one place.
-2. huggingface.co → Settings → Access Tokens → **Create new token**, type **Write**. Copy it (it starts with `hf_`). Treat it like a password: never paste it in a notebook, a commit or the group chat.
-3. In the terminal where you run the training:
-   ```bash
-   export HF_TOKEN=hf_...            # your write token
-   export HF_OWNER=advai-news-team   # the org, or your own username
-   scripts/colab_train.sh c1
-   ```
-   The script prints `Checkpoints also go to https://huggingface.co/...`. The repos are **private**: only you (or the org members) can see them.
+If Drive is not mounted or a checkpoint is lost, the same command resumes from the Hugging Face copy. Before it starts a GPU, `colab_train.sh` reads `.env` and checks with Hugging Face that the token is valid, has write access, and belongs to a member of `HF_OWNER`. If anything is missing it prints `STOP: ...` and exits. When it is fine it prints `Hugging Face OK: signed in as <you>`.
 
 To load the final model anywhere (Colab, a laptop, the platform):
 ```python
@@ -99,6 +107,7 @@ tok = AutoTokenizer.from_pretrained('advai-news-team/advai-full')
 | The session died, the laptop slept, or Wi-Fi dropped | Run **the same command again**. It resumes from the last checkpoint on your Drive; at most 25 steps are lost. |
 | `No GPU available` / quota message | Free GPUs depend on demand. Wait 30–60 minutes and run the same command again, or tell the group so someone else takes your config. |
 | `missing data/processed/train.jsonl` | Step 1.4: get the data from Gonzalo. |
+| `STOP: HF_TOKEN ...` / `STOP: HF_OWNER ...` | Step 1.5: fix `.env` (write token, org name, invite accepted). Never skip the check. |
 | `drivemount` fails with HTTP 400 | Approve the Drive consent with the same Google account as `colab usage`. |
 | `CUDA out of memory` | Should not happen with the defaults (9.2 GB of 15 GB). Tell Lucas, and do not change `--batch`. |
 | Any other error | The last lines of the error are printed, and the full log is on your Drive at `MyDrive/advai/adapters/<run>.log`. Send it to the group. |
@@ -135,12 +144,16 @@ Use the Colab web UI with the same script:
 
 1. colab.research.google.com → New notebook → Runtime → Change runtime type → **T4 GPU**.
 2. Upload `scripts/train_qlora.py`, `train.jsonl` and `valid.jsonl` with the Files panel on the left (the folder icon).
+   Add your Hugging Face token in the **Secrets** panel (the key icon): name `HF_TOKEN`, value your write token, and turn on notebook access. The Hugging Face backup is required here too.
 3. Run these cells (c3 shown; use the flags of your config from the table in `scripts/colab_train.sh`):
    ```python
-   from google.colab import drive; drive.mount('/content/drive')
+   import os
+   from google.colab import drive, userdata
+   drive.mount('/content/drive')
+   os.environ['HF_TOKEN'] = userdata.get('HF_TOKEN')
    !pip install -q bitsandbytes
    !mkdir -p /content/data && mv /content/train.jsonl /content/valid.jsonl /content/data/
-   !python /content/train_qlora.py --data /content/data --out /content/drive/MyDrive/advai/adapters --run c3-top7 --top-layers 7 --targets all --n-train 2000 --save-steps 25 --eval-steps 50 --eval-n 200
+   !python /content/train_qlora.py --data /content/data --out /content/drive/MyDrive/advai/adapters --run c3-top7 --top-layers 7 --targets all --n-train 2000 --save-steps 25 --eval-steps 50 --eval-n 200 --hub-repo advai-news-team/advai-c3-top7
    ```
 4. Download `MyDrive/advai/adapters/c3-top7/summary.json`, save it as `reports/training_runs/c3-top7.json`, and push it (section 4).
 

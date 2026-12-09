@@ -23,15 +23,34 @@ case $CONFIG in
 esac
 
 COLAB=$(command -v colab || echo "$HOME/.local/bin/colab")
-# Second copy on Hugging Face (private repo HF_OWNER/advai-<run>) when both are set in your shell:
-#   export HF_TOKEN=hf_...   (a WRITE token)   export HF_OWNER=<your HF user or the team org>
-HUB=""; ENVARG=""
-if [ -n "${HF_TOKEN:-}" ] && [ -n "${HF_OWNER:-}" ]; then
-  HUB="--hub-repo $HF_OWNER/advai-$RUN"; ENVARG="--env HF_TOKEN=$HF_TOKEN"
-  echo "Checkpoints also go to https://huggingface.co/$HF_OWNER/advai-$RUN (private)"
-else
-  echo "HF_TOKEN / HF_OWNER not set: checkpoints go to Google Drive only"
+# Hugging Face is REQUIRED: every checkpoint and the final adapter also go to the private repo
+# HF_OWNER/advai-<run>, so the model survives even if Drive or the Colab session fails.
+# Put HF_TOKEN (a WRITE token) and HF_OWNER in the project's .env file (git-ignored). See docs/training_plan.md.
+[ -f .env ] && { set -a; . ./.env; set +a; }
+if [ -z "${HF_TOKEN:-}" ] || [ -z "${HF_OWNER:-}" ]; then
+  echo "STOP: HF_TOKEN and HF_OWNER are not set in .env. Training without the Hugging Face backup is not allowed."
+  echo "Follow docs/training_plan.md, section 1.5, then run this again."
+  exit 1
 fi
+WHO=$(curl -s -H "Authorization: Bearer $HF_TOKEN" https://huggingface.co/api/whoami-v2)
+python3 - "$WHO" "$HF_OWNER" <<'PY' || exit 1
+import json, sys
+try:
+    w = json.loads(sys.argv[1])
+except ValueError:
+    sys.exit('STOP: could not reach Hugging Face to check the token.')
+if 'name' not in w:
+    sys.exit('STOP: HF_TOKEN is not a valid Hugging Face token. Create a new one (docs/training_plan.md, 1.5).')
+role = w.get('auth', {}).get('accessToken', {}).get('role')
+if role == 'read':
+    sys.exit('STOP: HF_TOKEN is read-only. Create a token of type Write.')
+owners = {w['name']} | {o['name'] for o in w.get('orgs', [])}
+if sys.argv[2] not in owners:
+    sys.exit(f'STOP: HF_OWNER={sys.argv[2]} is not you ({w["name"]}) or one of your organizations {sorted(owners - {w["name"]})}. Accept the org invite first.')
+print(f'Hugging Face OK: signed in as {w["name"]}, saving to {sys.argv[2]}')
+PY
+HUB="--hub-repo $HF_OWNER/advai-$RUN"; ENVARG="--env HF_TOKEN=$HF_TOKEN"
+echo "Checkpoints go to Google Drive AND https://huggingface.co/$HF_OWNER/advai-$RUN (private)"
 S=train-$CONFIG
 OUT=/content/drive/MyDrive/advai/adapters
 
