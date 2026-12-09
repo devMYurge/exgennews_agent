@@ -58,15 +58,26 @@ Rules:
 - After pulling a change to `environment.yml`, run the same update command.
 - `mlx-lm` (training) installs only on Apple Silicon Macs. Everything else works on any OS. Teammates on other machines can do data, EDA and evaluation, and the training runs on a Mac.
 - Data goes in `data/` (git-ignored). The Hugging Face dataset downloads into the HF cache on first load.
+- For heavy runs (the full-corpus EDA, GPU training), use Google Colab from the terminal. See [SETUP.md](SETUP.md) for the Colab CLI.
 
 ## Layout
 
 ```
 README.md
+SETUP.md             Running notebooks on Google Colab with the Colab CLI
 environment.yml      Shared conda environment (advai-news)
-notebooks/           EDA and exploration
+notebooks/
+  01_eda_cc_news.ipynb           EDA of CC-News
+  02_cleaning.ipynb              Cleaning and preprocessing into data/processed/ (in progress)
+  03_training.ipynb              LoRA fine-tune of the conditioned generator (MLX on Mac, peft on Colab)
+  04_gpt_agent_finetuning.ipynb  Grounded GPT agent: QLoRA on retrieval-grounded examples to reduce hallucinations
+  05_experiments.ipynb           Variants A–F × prompt styles P0–P5, writes data/generations/
+  06_evaluation.ipynb            Style, stylometrics, perplexity, factuality, date leakage, bias, human rubric
+  07_platform.ipynb              Prototype of the Explorer and Generator views
 docs/
   research.md          State of the art, data, model, experiments, evaluation, sources
+  prompt_engineering.md  Prompt and retrieval techniques, prompt styles P0–P5, experiment design
+  ethics.md            Risks, mitigations and the verification pipeline
   brief/               Course instructions (group project brief, kick-off deck)
   slides/              Pitch slides: slides.md (text) and source/ (editable deck)
 ```
