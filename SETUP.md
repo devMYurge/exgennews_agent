@@ -102,7 +102,26 @@ colab exec -s train -f 03_training.ipynb --timeout 0 --env HF_TOKEN="$HF_TOKEN"
 
 Keep keys in your own shell environment or a git-ignored `.env` file, never in a notebook. Remember that `_output.ipynb` files save every printed value.
 
-## 7. Known issues
+## 7. QLoRA training (`scripts/train_qlora.py`)
+
+The script loads the base model in 4-bit (QLoRA), trains LoRA adapters on `data/processed/train.jsonl`, and saves a checkpoint every `--save-steps` steps. Running the **same command again resumes** from the last checkpoint. Point `--out` at Google Drive so checkpoints survive the end of a session.
+
+```bash
+colab new -s train --gpu T4
+colab install -s train bitsandbytes
+colab drivemount -s train          # once per session; checkpoints go to Drive
+colab upload -s train ../scripts/train_qlora.py /content/train_qlora.py
+colab upload -s train ../data/processed/train.jsonl /content/data/train.jsonl   # and valid.jsonl
+echo '!cd /content && python train_qlora.py --data /content/data --out /content/drive/MyDrive/advai/adapters --run all-layers > log.txt 2>&1' | colab exec -s train --timeout 0
+colab stop -s train
+```
+
+- `--top-layers N` puts adapters only on the top N of the model's layers and freezes the rest (0 = all layers). `--targets attn` adapts attention only; the default `all` also adapts the MLP.
+- `--smoke 600 --max-steps 20` trains on 600 raw CC-News articles instead of `--data`, to test the setup in about 8 minutes.
+- Measured on a free T4 with `Qwen/Qwen3-1.7B-Base`, 2 × 8 = 16 articles per step, about 700 tokens per article: **21 s per step with adapters on all 28 layers, 17 s with the top 7 only**, with 9.2 GB peak GPU memory. A batch of 4 runs out of memory: the 152k-token vocabulary makes the logits about 3 GB.
+- Each run writes `summary.json` (seconds per step, train and eval loss, peak memory) next to its checkpoints.
+
+## 8. Known issues
 
 | Problem | Fix |
 |---|---|
@@ -112,7 +131,7 @@ Keep keys in your own shell environment or a git-ignored `.env` file, never in a
 | A GPU isn't available | Free GPUs depend on demand. Try again later, or run on CPU with a smaller `SAMPLE`. |
 | `drivemount` fails with HTTP 400 | Approve the consent with the same Google account you signed in with. |
 
-## 8. Quick reference
+## 9. Quick reference
 
 | Task | Command |
 |---|---|

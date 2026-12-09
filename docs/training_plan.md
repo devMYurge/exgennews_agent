@@ -1,0 +1,123 @@
+# Training plan: QLoRA layer-freezing comparison, then the final run
+
+**Deadline: trained model before Saturday 12 Dec.** We train on free Colab T4 GPUs from our own laptops with the Colab CLI. Each of us uses our **own** Google account, so the runs go in parallel and no one runs out of free GPU time.
+
+## What we are training
+
+- **Base model:** `Qwen/Qwen3-1.7B-Base` (1.7B parameters, Apache 2.0, no access form). We load it in 4-bit and train small LoRA adapters on top: that is **QLoRA**. The base model never changes; only the adapters (about 1% of the parameters) are trained.
+- **Task:** given `Outlet | Topic | Date | Headline`, write the article in that outlet's style. The loss is computed on the article only.
+- **The question:** how many layers need adapters? Adapting fewer layers (the bottom ones stay frozen, exactly as pre-trained) is faster and changes the model less. Adapting more layers can learn more style. We test four setups on the **same 2,000-article sample**, pick the best, and train only that one on the full data.
+
+| Config | Adapters on | Freezes | Who | When |
+|---|---|---|---|---|
+| **c1** | all 28 layers, attention + MLP | nothing | **Gonzalo** | as soon as the data is ready |
+| **c2** | top 14 layers, attention + MLP | bottom 14 layers | **Lucas** | same time as c1 |
+| **c3** | top 7 layers, attention + MLP | bottom 21 layers | **Miguel** | same time as c1 |
+| **c4** | all 28 layers, attention only | the MLP blocks | **Lucas** | after c2 finishes |
+| **full** | the winner's setting, all data | | whoever has GPU time left | Friday morning |
+
+Everything else is the same in all four runs: 2,000 training articles (the same ones, fixed seed), 200 validation articles, rank 16, learning rate 2e-4, 16 articles per step, sequences up to 1,536 tokens. A run is about 125 steps, **about 40 minutes** on a T4 (measured: 21 s per step for c1, 17 s for c3).
+
+## 1. One-time setup (each of us, about 10 minutes)
+
+You need macOS or Linux, `git`, and a Google account. **You do not need the conda environment for training**: everything runs on Colab. (Windows: see section 6.)
+
+1. **Get the branch:**
+   ```bash
+   git fetch devmyurge
+   git switch qlora-training
+   ```
+   (`devmyurge` is the shared remote `github.com/devMYurge/temporary_advai_project`. If yours is called `origin`, use that.)
+2. **Install uv and the Colab CLI:**
+   ```bash
+   brew install uv                  # or: curl -LsSf https://astral.sh/uv/install.sh | sh
+   uv tool install google-colab-cli
+   ~/.local/bin/colab version       # should print 0.8.1 or newer
+   ```
+3. **Sign in, in a normal Terminal window** (not inside an editor or a chat, because it asks you to paste a code):
+   ```bash
+   ~/.local/bin/colab usage
+   ```
+   Open the link, approve **everything** (including Google Drive, which holds the checkpoints), copy the code Google shows and paste it at the `Enter the authorization code:` prompt. It is done when it prints `Current balance: 0.00 compute units`. Never paste that code anywhere else.
+4. **Get the data from Gonzalo** (it is git-ignored, so it does not come with the branch): put `train.jsonl` and `valid.jsonl` in `data/processed/`:
+   ```bash
+   mkdir -p data/processed
+   ls data/processed      # train.jsonl  valid.jsonl
+   ```
+
+## 2. Run your configuration
+
+From the project root:
+
+```bash
+scripts/colab_train.sh c1      # Gonzalo
+scripts/colab_train.sh c2      # Lucas, then c4 when it finishes
+scripts/colab_train.sh c3      # Miguel
+```
+
+What the script does: starts a T4, installs `bitsandbytes`, mounts your Google Drive, uploads the script and the data, trains, downloads the result to `reports/training_runs/<run>.json`, and **stops the GPU** at the end (also if something fails).
+
+- **The first time, `drivemount` prints a link.** Open it and approve with the **same Google account** you signed in with, or it fails with HTTP 400.
+- **Leave the terminal open** until it prints `Done.` About 40 minutes. Keep the laptop awake (macOS: `caffeinate -i scripts/colab_train.sh c1`).
+- Checkpoints go to your Drive: `MyDrive/advai/adapters/<run>/checkpoint-*`, every 25 steps (about 9 minutes).
+
+## 3. If something goes wrong
+
+| What happened | What to do |
+|---|---|
+| The session died, the laptop slept, or Wi-Fi dropped | Run **the same command again**. It resumes from the last checkpoint on your Drive; at most 25 steps are lost. |
+| `No GPU available` / quota message | Free GPUs depend on demand. Wait 30–60 minutes and run the same command again, or tell the group so someone else takes your config. |
+| `missing data/processed/train.jsonl` | Step 1.4: get the data from Gonzalo. |
+| `drivemount` fails with HTTP 400 | Approve the Drive consent with the same Google account as `colab usage`. |
+| `CUDA out of memory` | Should not happen with the defaults (9.2 GB of 15 GB). Tell Lucas, and do not change `--batch`. |
+| Any other error | The last lines of the error are printed, and the full log is on your Drive at `MyDrive/advai/adapters/<run>.log`. Send it to the group. |
+| You want to check nothing is left running | `~/.local/bin/colab sessions`, and `~/.local/bin/colab stop --all` to stop everything. |
+
+## 4. Report your result
+
+```bash
+git add reports/training_runs/<run>.json
+git commit -m "Add training result for <run>"
+git pull --rebase devmyurge qlora-training
+git push devmyurge qlora-training
+```
+
+The file has `eval_loss` (lower is better: how well the model predicts unseen articles), `train_loss`, `sec_per_step` and `peak_gpu_gb`. Post your `eval_loss` in the group chat too.
+
+## 5. Pick the winner and run the full training
+
+When all four JSON files are in `reports/training_runs/`:
+
+1. **Lowest `eval_loss` wins.** If two configs are within **0.02** of each other, choose the one with fewer adapted layers: it is faster and changes the base model less.
+2. Run the winner on all the data (about 3 hours), with its settings. For example, if c3 wins:
+   ```bash
+   scripts/colab_train.sh full --top-layers 7 --targets all
+   ```
+   (c1: `--top-layers 0 --targets all`; c2: `--top-layers 14 --targets all`; c4: `--top-layers 0 --targets attn`.)
+3. The final adapter is on that person's Drive at `MyDrive/advai/adapters/full/final/`. Share that folder with the group: the evaluation (branch `evaluation`) loads it from there.
+
+If a free session ends during the full run, run the same command again: it resumes. Budget at least two sessions for it.
+
+## 6. Without the CLI (Windows, or if the CLI fails)
+
+Use the Colab web UI with the same script:
+
+1. colab.research.google.com → New notebook → Runtime → Change runtime type → **T4 GPU**.
+2. Upload `scripts/train_qlora.py`, `train.jsonl` and `valid.jsonl` with the Files panel on the left (the folder icon).
+3. Run these cells (c3 shown; use the flags of your config from the table in `scripts/colab_train.sh`):
+   ```python
+   from google.colab import drive; drive.mount('/content/drive')
+   !pip install -q bitsandbytes
+   !mkdir -p /content/data && mv /content/train.jsonl /content/valid.jsonl /content/data/
+   !python /content/train_qlora.py --data /content/data --out /content/drive/MyDrive/advai/adapters --run c3-top7 --top-layers 7 --targets all --n-train 2000 --save-steps 25 --eval-steps 50 --eval-n 200
+   ```
+4. Download `MyDrive/advai/adapters/c3-top7/summary.json`, save it as `reports/training_runs/c3-top7.json`, and push it (section 4).
+
+## Schedule
+
+| When | What |
+|---|---|
+| Thu 10 Dec | Gonzalo shares `train.jsonl` / `valid.jsonl` (from his current `clean_articles.parquet`; the fixes can come later). Everyone does section 1. c1, c2 and c3 run in parallel, then c4. |
+| Fri 11 Dec, morning | Pick the winner (section 5). Start the full run on the fixed data. |
+| Fri 11 Dec, evening | Full run finished. Evaluation runs on it (branch `evaluation`). |
+| Sat 12 Dec | Buffer. |
