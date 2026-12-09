@@ -23,6 +23,15 @@ case $CONFIG in
 esac
 
 COLAB=$(command -v colab || echo "$HOME/.local/bin/colab")
+# Second copy on Hugging Face (private repo HF_OWNER/advai-<run>) when both are set in your shell:
+#   export HF_TOKEN=hf_...   (a WRITE token)   export HF_OWNER=<your HF user or the team org>
+HUB=""; ENVARG=""
+if [ -n "${HF_TOKEN:-}" ] && [ -n "${HF_OWNER:-}" ]; then
+  HUB="--hub-repo $HF_OWNER/advai-$RUN"; ENVARG="--env HF_TOKEN=$HF_TOKEN"
+  echo "Checkpoints also go to https://huggingface.co/$HF_OWNER/advai-$RUN (private)"
+else
+  echo "HF_TOKEN / HF_OWNER not set: checkpoints go to Google Drive only"
+fi
 S=train-$CONFIG
 OUT=/content/drive/MyDrive/advai/adapters
 
@@ -42,8 +51,8 @@ echo '!mkdir -p /content/data' | "$COLAB" exec -s "$S"
 "$COLAB" upload -s "$S" data/processed/valid.jsonl /content/data/valid.jsonl
 
 echo "Training $RUN. This takes about 40 min for c1-c4 and about 3 h for full. Leave this terminal open."
-echo "!cd /content && python train_qlora.py --data /content/data --out $OUT --run $RUN $ARGS $* > /content/log.txt 2>&1; cp /content/log.txt $OUT/$RUN.log; grep -a -o -E '[A-Za-z]*Error: .*' /content/log.txt | cut -c1-300 | tail -3; cat $OUT/$RUN/summary.json" \
-  | "$COLAB" exec -s "$S" --timeout 0
+echo "!cd /content && python train_qlora.py --data /content/data --out $OUT --run $RUN $ARGS $HUB $* > /content/log.txt 2>&1; cp /content/log.txt $OUT/$RUN.log; grep -a -o -E '[A-Za-z]*Error: .*' /content/log.txt | cut -c1-300 | tail -3; cat $OUT/$RUN/summary.json" \
+  | "$COLAB" exec -s "$S" --timeout 0 $ENVARG
 
 mkdir -p reports/training_runs
 "$COLAB" download -s "$S" "$OUT/$RUN/summary.json" "reports/training_runs/$RUN.json"

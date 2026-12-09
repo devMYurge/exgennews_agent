@@ -61,6 +61,37 @@ What the script does: starts a T4, installs `bitsandbytes`, mounts your Google D
 - **Leave the terminal open** until it prints `Done.` About 40 minutes. Keep the laptop awake (macOS: `caffeinate -i scripts/colab_train.sh c1`).
 - Checkpoints go to your Drive: `MyDrive/advai/adapters/<run>/checkpoint-*`, every 25 steps (about 9 minutes).
 
+### Where the model is saved (so we never lose it)
+
+We don't save the whole model: the base model (`Qwen/Qwen3-1.7B-Base`) is always on Hugging Face. What we train is the **adapter**, about 70 MB. To use the trained model you need the base model plus the adapter.
+
+| Copy | Where | What | When |
+|---|---|---|---|
+| 1. Google Drive | `MyDrive/advai/adapters/<run>/` of the person who trained | last 2 checkpoints (with optimizer state, so training can resume) + `final/` adapter + `summary.json` + log | every 25 steps |
+| 2. Hugging Face (private) | `huggingface.co/<HF_OWNER>/advai-<run>` | `last-checkpoint/` (resumable) + the final adapter at the root | every 25 steps, if set up |
+| 3. Laptop | `reports/training_runs/<run>.json` in git | the numbers only, not the weights | end of run |
+
+If Drive is not mounted or a checkpoint is lost, the same command resumes from the Hugging Face copy. **Set up copy 2 before you run** (5 minutes, once):
+
+1. Make a free account at huggingface.co. Better: one of us creates a free **organization** (e.g. `advai-news-team`) and adds the other two, so all runs end up in one place.
+2. huggingface.co → Settings → Access Tokens → **Create new token**, type **Write**. Copy it (it starts with `hf_`). Treat it like a password: never paste it in a notebook, a commit or the group chat.
+3. In the terminal where you run the training:
+   ```bash
+   export HF_TOKEN=hf_...            # your write token
+   export HF_OWNER=advai-news-team   # the org, or your own username
+   scripts/colab_train.sh c1
+   ```
+   The script prints `Checkpoints also go to https://huggingface.co/...`. The repos are **private**: only you (or the org members) can see them.
+
+To load the final model anywhere (Colab, a laptop, the platform):
+```python
+from peft import PeftModel
+from transformers import AutoModelForCausalLM, AutoTokenizer
+base = AutoModelForCausalLM.from_pretrained('Qwen/Qwen3-1.7B-Base')
+model = PeftModel.from_pretrained(base, 'advai-news-team/advai-full')   # needs HF_TOKEN, the repo is private
+tok = AutoTokenizer.from_pretrained('advai-news-team/advai-full')
+```
+
 ## 3. If something goes wrong
 
 | What happened | What to do |

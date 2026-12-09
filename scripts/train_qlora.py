@@ -13,6 +13,10 @@ Checkpoints go to OUT/RUN/checkpoint-*, with optimizer and scheduler state. Runn
 again resumes from the last one, so a Colab session that dies loses at most --save-steps steps.
 On Colab, point --out at Google Drive (/content/drive/MyDrive/...) so checkpoints survive the VM.
 
+Second copy on Hugging Face: with --hub-repo user/name and HF_TOKEN set (a write token), every checkpoint is
+also pushed to that PRIVATE repo (folder last-checkpoint/, with optimizer state) and the final adapter to its
+root. If there is no checkpoint in --out (e.g. Drive was not mounted), the run resumes from the Hub copy.
+
 Examples:
     python train_qlora.py --run all-layers --top-layers 0
     python train_qlora.py --run top14 --top-layers 14
@@ -49,6 +53,7 @@ p.add_argument('--save-steps', type=int, default=100)
 p.add_argument('--eval-steps', type=int, default=100)
 p.add_argument('--eval-n', type=int, default=300, help='validation examples used for eval loss')
 p.add_argument('--n-train', type=int, default=0, help='use a fixed random sample of N training examples (0 = all)')
+p.add_argument('--hub-repo', default='', help='private Hugging Face repo for checkpoints, e.g. user/advai-c2-top14')
 p.add_argument('--smoke', type=int, default=0, help='build N examples from raw CC-News instead of reading --data')
 a = p.parse_args()
 
@@ -123,20 +128,33 @@ trainer = Trainer(
         gradient_checkpointing=True, gradient_checkpointing_kwargs={'use_reentrant': False},
         logging_steps=10, eval_strategy='steps', eval_steps=a.eval_steps,
         save_strategy='steps', save_steps=a.save_steps, save_total_limit=2,
+        push_to_hub=bool(a.hub_repo), hub_model_id=a.hub_repo or None, hub_strategy='checkpoint',
+        hub_private_repo=True,
     ),
     train_dataset=train_ds, eval_dataset=valid_ds,
     data_collator=DataCollatorForSeq2Seq(tok, padding=True, label_pad_token_id=-100),
 )
 
 last = get_last_checkpoint(str(out)) if out.exists() else None
+if last is None and a.hub_repo:          # no local/Drive checkpoint: try the copy on the Hub
+    from huggingface_hub import snapshot_download
+    try:
+        snapshot_download(a.hub_repo, allow_patterns='last-checkpoint/*', local_dir=str(out))
+        if (out / 'last-checkpoint' / 'trainer_state.json').exists():
+            last = str(out / 'last-checkpoint')
+    except Exception as e:               # repo does not exist yet: first run
+        print('no checkpoint on the Hub yet:', type(e).__name__)
 print('resuming from', last if last else 'scratch')
 t0 = time.time()
 res = trainer.train(resume_from_checkpoint=last)
 elapsed = time.time() - t0
 trainer.save_model(str(out / 'final'))
 tok.save_pretrained(str(out / 'final'))
+if a.hub_repo:
+    trainer.push_to_hub(commit_message=f'final adapter, step {trainer.state.global_step}')
 
-steps_run = trainer.state.global_step - (int(Path(last).name.split('-')[1]) if last else 0)
+start_step = json.loads((Path(last) / 'trainer_state.json').read_text())['global_step'] if last else 0
+steps_run = trainer.state.global_step - start_step
 summary = {**vars(a), 'final_step': trainer.state.global_step, 'steps_this_session': steps_run,
            'sec_per_step': round(elapsed / max(steps_run, 1), 2), 'train_loss': res.training_loss,
            'eval_loss': trainer.evaluate()['eval_loss'], 'peak_gpu_gb': round(torch.cuda.max_memory_allocated() / 1e9, 2),
