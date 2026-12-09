@@ -27,7 +27,7 @@ You need macOS or Linux, `git`, and a Google account. **You do not need the cond
    git fetch devmyurge
    git switch qlora-training
    ```
-   (`devmyurge` is the shared remote `github.com/devMYurge/temporary_advai_project`. If yours is called `origin`, use that.)
+   (`devmyurge` is the shared remote `github.com/devMYurge/exgennews_agent`. If yours is called `origin`, use that.)
 2. **Install uv and the Colab CLI:**
    ```bash
    brew install uv                  # or: curl -LsSf https://astral.sh/uv/install.sh | sh
