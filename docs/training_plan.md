@@ -39,11 +39,15 @@ You need macOS or Linux, `git`, and a Google account. **You do not need the cond
    ~/.local/bin/colab usage
    ```
    Open the link, approve **everything** (including Google Drive, which holds the checkpoints), copy the code Google shows and paste it at the `Enter the authorization code:` prompt. It is done when it prints `Current balance: 0.00 compute units`. Never paste that code anywhere else.
-4. **Get the data from Gonzalo** (it is git-ignored, so it does not come with the branch): put `train.jsonl` and `valid.jsonl` in `data/processed/`:
+4. **Get the data** (after step 5, because it needs your token). The training files are in the team's private Hugging Face dataset `advai-news-team/advai-news-data`, built by `scripts/build_training_set.py` (branch `training-data`) from the cleaning pipeline's output. They are git-ignored, so they don't come with the branch. From the project root:
    ```bash
-   mkdir -p data/processed
-   ls data/processed      # train.jsonl  valid.jsonl
+   set -a; . ./.env; set +a
+   uvx --from huggingface_hub hf download advai-news-team/advai-news-data --repo-type dataset --include "processed/*" --local-dir data
+   ls data/processed      # build_info.json  test.jsonl  train.jsonl  valid.jsonl
    ```
+   The dataset also has the full cleaned corpus (`interim/clean_articles.parquet`, 668 MB) if you need it for the EDA or the evaluation: change `--include` to `"interim/*"`.
+
+   What is in it: 6 outlets spanning left to right (dailymail.co.uk, express.co.uk, nypost.com, mirror.co.uk, theguardian.com, usatoday.com). 8,776 training, 600 validation and 900 test articles. The test set is the two latest crawl snapshots (2018-05 and 2018-07), so the model never sees those months in training. Articles are cut at a paragraph boundary at 1,100 words.
 5. **Hugging Face backup (required).** `colab_train.sh` refuses to start without it: every checkpoint and the final adapter are also saved to a private Hugging Face repo, so the model survives even if Drive or Colab fails.
    1. **Lucas** creates the free organization `advai-news-team` on huggingface.co (avatar → New → Organization) and invites Gonzalo and Miguel by their Hugging Face username (org page → Settings → Members). Send him your username, nothing else.
    2. **Everyone:** make a free account at huggingface.co, and accept the invite (it arrives by email and in your Hugging Face notifications).
@@ -106,7 +110,7 @@ tok = AutoTokenizer.from_pretrained('advai-news-team/advai-full')
 |---|---|
 | The session died, the laptop slept, or Wi-Fi dropped | Run **the same command again**. It resumes from the last checkpoint on your Drive; at most 25 steps are lost. |
 | `No GPU available` / quota message | Free GPUs depend on demand. Wait 30–60 minutes and run the same command again, or tell the group so someone else takes your config. |
-| `missing data/processed/train.jsonl` | Step 1.4: get the data from Gonzalo. |
+| `missing data/processed/train.jsonl` | Step 1.4: download the data from Hugging Face. |
 | `STOP: HF_TOKEN ...` / `STOP: HF_OWNER ...` | Step 1.5: fix `.env` (write token, org name, invite accepted). Never skip the check. |
 | `drivemount` fails with HTTP 400 | Approve the Drive consent with the same Google account as `colab usage`. |
 | `CUDA out of memory` | Should not happen with the defaults (9.2 GB of 15 GB). Tell Lucas, and do not change `--batch`. |
@@ -161,7 +165,7 @@ Use the Colab web UI with the same script:
 
 | When | What |
 |---|---|
-| Thu 10 Dec | Gonzalo shares `train.jsonl` / `valid.jsonl` (from his current `clean_articles.parquet`; the fixes can come later). Everyone does section 1. c1, c2 and c3 run in parallel, then c4. |
+| Thu 10 Dec | Data is ready on Hugging Face (step 1.4). Lucas started c2, then c4, on his account. Gonzalo (c1) and Miguel (c3): do section 1 and run your config as soon as you can. |
 | Fri 11 Dec, morning | Pick the winner (section 5). Start the full run on the fixed data. |
 | Fri 11 Dec, evening | Full run finished. Evaluation runs on it (branch `evaluation`). |
 | Sat 12 Dec | Buffer. |
