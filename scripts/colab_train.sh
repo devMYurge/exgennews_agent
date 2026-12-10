@@ -32,7 +32,7 @@ if [ -z "${HF_TOKEN:-}" ] || [ -z "${HF_OWNER:-}" ]; then
   echo "Follow docs/training_plan.md, section 1.5, then run this again."
   exit 1
 fi
-WHO=$(curl -s -H "Authorization: Bearer $HF_TOKEN" https://huggingface.co/api/whoami-v2)
+WHO=$(curl -s -H "Authorization: Bearer $HF_TOKEN" https://huggingface.co/api/whoami-v2) || { echo "STOP: could not reach Hugging Face (no internet?). Check the connection and run again."; exit 1; }
 python3 - "$WHO" "$HF_OWNER" <<'PY' || exit 1
 import json, sys
 try:
