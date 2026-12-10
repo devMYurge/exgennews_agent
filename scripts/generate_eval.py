@@ -54,9 +54,14 @@ print(f'{len(prompts)} prompts from {len(by_outlet)} outlets; perplexity on {min
 tok = AutoTokenizer.from_pretrained(a.model)
 tok.pad_token = tok.pad_token or tok.eos_token
 tok.padding_side = 'left'
-bnb = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type='nf4', bnb_4bit_use_double_quant=True,
-                         bnb_4bit_compute_dtype=torch.float16)
-model = AutoModelForCausalLM.from_pretrained(a.model, quantization_config=bnb, device_map={'': 0})
+if torch.cuda.is_available():
+    DEV = 'cuda'
+    bnb = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type='nf4', bnb_4bit_use_double_quant=True,
+                             bnb_4bit_compute_dtype=torch.float16)
+    model = AutoModelForCausalLM.from_pretrained(a.model, quantization_config=bnb, device_map={'': 0})
+else:  # ponytail: laptop smoke test only (no 4-bit off CUDA), numbers differ slightly from the T4 run
+    DEV = 'mps' if torch.backends.mps.is_available() else 'cpu'
+    model = AutoModelForCausalLM.from_pretrained(a.model, dtype=torch.float16).to(DEV)
 model = PeftModel.from_pretrained(model, a.adapter).eval()
 
 
@@ -71,7 +76,7 @@ def nll(ex):
     a_ids = tok(ex['messages'][-1]['content'], add_special_tokens=False)['input_ids'] + [tok.eos_token_id]
     ids = (p_ids + a_ids)[:a.max_seq_len]
     labels = ([-100] * len(p_ids) + a_ids)[:a.max_seq_len]
-    loss = model(input_ids=torch.tensor([ids], device='cuda'), labels=torch.tensor([labels], device='cuda')).loss
+    loss = model(input_ids=torch.tensor([ids], device=DEV), labels=torch.tensor([labels], device=DEV)).loss
     n = sum(lab != -100 for lab in labels[1:])
     return loss.item() * n, n
 
@@ -79,7 +84,7 @@ def nll(ex):
 @torch.no_grad()
 def generate(batch):
     enc = tok([r['prompt'] + '\n\n' for r in batch], return_tensors='pt', padding=True,
-              add_special_tokens=False).to('cuda')
+              add_special_tokens=False).to(DEV)
     out = model.generate(**enc, max_new_tokens=a.max_new_tokens, do_sample=True, temperature=0.8, top_p=0.95,
                          pad_token_id=tok.pad_token_id)
     new = out[:, enc['input_ids'].shape[1]:]
