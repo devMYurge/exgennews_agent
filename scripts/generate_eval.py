@@ -61,7 +61,7 @@ if torch.cuda.is_available():
     model = AutoModelForCausalLM.from_pretrained(a.model, quantization_config=bnb, device_map={'': 0})
 else:  # ponytail: laptop smoke test only (no 4-bit off CUDA), numbers differ slightly from the T4 run
     DEV = 'mps' if torch.backends.mps.is_available() else 'cpu'
-    model = AutoModelForCausalLM.from_pretrained(a.model, dtype=torch.float16).to(DEV)
+    model = AutoModelForCausalLM.from_pretrained(a.model, dtype=torch.float16, device_map=DEV)
 model = PeftModel.from_pretrained(model, a.adapter).eval()
 
 
