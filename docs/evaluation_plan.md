@@ -37,7 +37,7 @@ We also report, without a threshold: how often raters correctly tell real from g
 
 | Step | Who | When | Command | Time |
 |---|---|---|---|---|
-| 1. Generate base vs adapter articles, and perplexity | anyone with HF_TOKEN in .env (adapter comes from Hugging Face) | Fri, right after training | `scripts/colab_eval.sh` | about 30 min on a T4 |
+| 1. Generate base vs adapter articles, and perplexity | **Gonzalo** (see `docs/eval_gonzalo.md`) | Fri, right after training | `scripts/colab_eval.sh` | about 30 min on a T4 |
 | 2. Automatic scores + blind rating sheets | Lucas | right after step 1 | `python scripts/score_eval.py --eval-dir reports/eval/full`, then commit `reports/eval/full/` and push | 5 min |
 | 3. Rate the blind articles, **each alone** | Lucas, Gonzalo, Miguel | Fri evening / Sat morning | section 3 | about 60 min each |
 | 4. Calibration meeting | all three | after everyone has rated | section 4 | 30 min |

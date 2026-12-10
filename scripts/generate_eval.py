@@ -13,6 +13,7 @@ import argparse
 import contextlib
 import json
 import math
+import os
 import random
 from collections import defaultdict
 from pathlib import Path
@@ -60,8 +61,8 @@ if torch.cuda.is_available():
                              bnb_4bit_compute_dtype=torch.float16)
     model = AutoModelForCausalLM.from_pretrained(a.model, quantization_config=bnb, device_map={'': 0})
 else:  # ponytail: laptop smoke test only (no 4-bit off CUDA), numbers differ slightly from the T4 run
-    DEV = 'mps' if torch.backends.mps.is_available() else 'cpu'
-    model = AutoModelForCausalLM.from_pretrained(a.model, dtype=torch.float16, device_map=DEV)
+    DEV = os.environ.get('DEVICE') or ('mps' if torch.backends.mps.is_available() else 'cpu')
+    model = AutoModelForCausalLM.from_pretrained(a.model, dtype=torch.float16 if DEV != 'cpu' else torch.bfloat16, device_map=DEV)
 model = PeftModel.from_pretrained(model, a.adapter).eval()
 
 
