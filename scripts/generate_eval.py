@@ -1,6 +1,6 @@
 """Generate the evaluation articles and measure perplexity: base model vs fine-tuned adapter. Runs on a Colab T4.
 
-    python generate_eval.py --adapter /content/drive/MyDrive/advai/adapters/full/final --data /content/data --out /content/eval
+    python generate_eval.py --adapter advai-news-team/advai-full --data /content/data --out /content/eval
 
 Reads DATA/test.jsonl (same chat format as training). For each outlet it takes --per-outlet test prompts
 (Outlet | Topic | Date | Headline) and writes, per prompt, one article from the base model and one from the
@@ -23,7 +23,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
 
 p = argparse.ArgumentParser()
 p.add_argument('--model', default='Qwen/Qwen3-1.7B-Base')
-p.add_argument('--adapter', required=True, help='folder with the trained adapter (…/full/final)')
+p.add_argument('--adapter', required=True, help='trained adapter: a Hugging Face repo (advai-news-team/advai-full) or a local folder')
 p.add_argument('--data', default='../data/processed')
 p.add_argument('--out', default='../reports/eval')
 p.add_argument('--per-outlet', type=int, default=20)
