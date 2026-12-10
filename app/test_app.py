@@ -64,7 +64,12 @@ def test_analyze_keeps_only_real_quotes(client, monkeypatch):
     assert d['social'] == 10  # clamped to the compass
 
 
-def test_analyze_503_without_key(client, monkeypatch):
-    monkeypatch.delenv('ANTHROPIC_API_KEY')
+def test_analyze_503_without_credentials(client, monkeypatch):
+    import anthropic
+    from app import claude_bias
+
+    def no_creds(*a, **k):
+        raise anthropic.AnthropicError('no credentials')
+    monkeypatch.setattr(claude_bias.anthropic, 'AsyncAnthropic', no_creds)
     r = client.post('/api/analyze', json={'article': 'a', 'outlet': 'nypost.com', 'topic': 'politics'})
     assert r.status_code == 503

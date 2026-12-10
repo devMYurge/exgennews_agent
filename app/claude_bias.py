@@ -44,9 +44,10 @@ class Unavailable(Exception):
 
 
 async def analyze(article: str, outlet: str, topic: str) -> dict:
-    if not os.environ.get('ANTHROPIC_API_KEY'):
-        raise Unavailable('ANTHROPIC_API_KEY is not set in .env')
-    client = anthropic.AsyncAnthropic()
+    try:  # credentials: ANTHROPIC_API_KEY in .env, or an `ant auth login` profile
+        client = anthropic.AsyncAnthropic()
+    except anthropic.AnthropicError as e:
+        raise Unavailable('no Claude credentials: run `ant auth login` or add ANTHROPIC_API_KEY to .env') from e
     try:
         resp = await client.beta.messages.create(
             model=MODEL,
