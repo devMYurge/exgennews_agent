@@ -63,7 +63,12 @@ done
 trap '"$COLAB" stop -s "$S" >/dev/null 2>&1 || true; echo "GPU session $S stopped."' EXIT
 
 "$COLAB" install -s "$S" bitsandbytes
-"$COLAB" drivemount -s "$S"          # first time: approve in the browser with the SAME Google account
+# First time: approve in the browser with the SAME Google account. If it fails (e.g. nobody there to approve),
+# carry on: checkpoints then live on the Colab VM and on Hugging Face, which is enough to resume.
+if ! "$COLAB" drivemount -s "$S" </dev/null; then
+  OUT=/content/adapters
+  echo "Google Drive not mounted: checkpoints go to Hugging Face (and the Colab VM) only."
+fi
 echo '!mkdir -p /content/data' | "$COLAB" exec -s "$S"
 "$COLAB" upload -s "$S" scripts/train_qlora.py /content/train_qlora.py
 "$COLAB" upload -s "$S" data/processed/train.jsonl /content/data/train.jsonl
