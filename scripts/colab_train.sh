@@ -50,7 +50,7 @@ if sys.argv[2] not in owners:
 print(f'Hugging Face OK: signed in as {w["name"]}, saving to {sys.argv[2]}')
 PY
 HUB="--hub-repo $HF_OWNER/advai-$RUN"; ENVARG="--env HF_TOKEN=$HF_TOKEN"
-echo "Checkpoints go to Google Drive AND https://huggingface.co/$HF_OWNER/advai-$RUN (private)"
+echo "Checkpoints go to https://huggingface.co/$HF_OWNER/advai-$RUN (private), and to Google Drive if it mounts"
 S=train-$CONFIG
 OUT=/content/drive/MyDrive/advai/adapters
 
@@ -65,7 +65,9 @@ trap '"$COLAB" stop -s "$S" >/dev/null 2>&1 || true; echo "GPU session $S stoppe
 "$COLAB" install -s "$S" bitsandbytes
 # First time: approve in the browser with the SAME Google account. If it fails (e.g. nobody there to approve),
 # carry on: checkpoints then live on the Colab VM and on Hugging Face, which is enough to resume.
-if ! "$COLAB" drivemount -s "$S" </dev/null; then
+"$COLAB" drivemount -s "$S" </dev/null || true
+# drivemount can report success without mounting, so check the folder itself.
+if ! echo '!test -d /content/drive/MyDrive && echo MOUNTED' | "$COLAB" exec -s "$S" | grep -q MOUNTED; then
   OUT=/content/adapters
   echo "Google Drive not mounted: checkpoints go to Hugging Face (and the Colab VM) only."
 fi
