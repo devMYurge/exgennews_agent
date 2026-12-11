@@ -77,8 +77,23 @@ echo '!mkdir -p /content/data' | "$COLAB" exec -s "$S"
 "$COLAB" upload -s "$S" data/processed/valid.jsonl /content/data/valid.jsonl
 
 echo "Training $RUN. This takes about 40 min for c1-c4 and about 3 h for full. Leave this terminal open."
-echo "!cd /content && python train_qlora.py --data /content/data --out $OUT --run $RUN $ARGS $HUB $* > /content/log.txt 2>&1; cp /content/log.txt $OUT/$RUN.log; grep -a -o -E '[A-Za-z]*Error: .*' /content/log.txt | cut -c1-300 | tail -3; cat $OUT/$RUN/summary.json" \
-  | "$COLAB" exec -s "$S" --timeout 0 $ENVARG
+# Run detached on the VM: if this laptop loses the connection, training keeps going and we reconnect.
+echo "!rm -f /content/done.txt; cd /content && nohup sh -c \"python train_qlora.py --data /content/data --out $OUT --run $RUN $ARGS $HUB $* > /content/log.txt 2>&1; cp /content/log.txt $OUT/$RUN.log; echo done > /content/done.txt\" > /dev/null 2>&1 &" \
+  | "$COLAB" exec -s "$S" $ENVARG
+FAILS=0
+while true; do
+  sleep 120
+  if STATE=$(echo "!test -f /content/done.txt && echo FINISHED; grep -a -o '[0-9]*/[0-9]* [[]' /content/log.txt | tail -1" | "$COLAB" exec -s "$S" 2>/dev/null); then
+    FAILS=0
+    echo "$(date +%H:%M) step $(echo "$STATE" | grep -o '[0-9]*/[0-9]*' | tail -1)"
+    echo "$STATE" | grep -q FINISHED && break
+  else
+    FAILS=$((FAILS + 1))
+    echo "$(date +%H:%M) could not reach the session ($FAILS/10); training continues on Colab"
+    [ "$FAILS" -ge 10 ] && { echo "STOP: session unreachable for 20 min. Run the same command again: it resumes from Hugging Face."; exit 1; }
+  fi
+done
+echo "!grep -a -o -E '[A-Za-z]*Error: .*' /content/log.txt | cut -c1-300 | tail -3; cat $OUT/$RUN/summary.json" | "$COLAB" exec -s "$S"
 
 mkdir -p reports/training_runs
 "$COLAB" download -s "$S" "$OUT/$RUN/summary.json" "reports/training_runs/$RUN.json"
