@@ -19,10 +19,16 @@ dependencies:
   # pipeline + evaluation baselines
   - scikit-learn=1.5
   - datasketch=1.6
+  # model inference + evaluation on a laptop (CPU, Apple GPU or NVIDIA). torch comes from conda-forge,
+  # not pip: pip's torch ships its own OpenMP and crashes next to scikit-learn on macOS.
+  - pytorch
   # notebooks
   - jupyterlab=4.2
   - ipykernel=6.29
   - pip
   - pip:
+      - transformers==5.27.0
+      - peft==0.22.0
+      - accelerate==1.16.0
       # training: MLX runs only on Apple Silicon Macs; skipped elsewhere
       - "mlx-lm==0.32.2; sys_platform == 'darwin' and platform_machine == 'arm64'"
