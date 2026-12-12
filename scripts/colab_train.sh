@@ -78,8 +78,12 @@ echo '!mkdir -p /content/data' | "$COLAB" exec -s "$S"
 
 echo "Training $RUN. This takes about 40 min for c1-c4 and about 3 h for full. Leave this terminal open."
 # Run detached on the VM: if this laptop loses the connection, training keeps going and we reconnect.
-echo "!rm -f /content/done.txt; cd /content && nohup sh -c \"python train_qlora.py --data /content/data --out $OUT --run $RUN $ARGS $HUB $* > /content/log.txt 2>&1; cp /content/log.txt $OUT/$RUN.log; echo done > /content/done.txt\" > /dev/null 2>&1 &" \
-  | "$COLAB" exec -s "$S" $ENVARG
+# Launch with subprocess.Popen in its own session: an IPython "!cmd &" cell can wait for the background job,
+# so exec times out and the EXIT trap stops the GPU mid-training.
+CMD="cd /content && python train_qlora.py --data /content/data --out $OUT --run $RUN $ARGS $HUB $* > /content/log.txt 2>&1; cp /content/log.txt $OUT/$RUN.log; echo done > /content/done.txt"
+printf 'import os, subprocess\nif os.path.exists("/content/done.txt"): os.remove("/content/done.txt")\nsubprocess.Popen(["sh", "-c", %s], stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)\nprint("training launched")\n' \
+  "$(python3 -c 'import json, sys; print(json.dumps(sys.argv[1]))' "$CMD")" \
+  | "$COLAB" exec -s "$S" --timeout 120 $ENVARG
 FAILS=0
 while true; do
   sleep 120
