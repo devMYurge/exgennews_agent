@@ -11,8 +11,9 @@ We fine-tuned `Qwen/Qwen3-1.7B-Base` with QLoRA so that, given **outlet, topic, 
 | Data: CC-News, 6 outlets, cleaned and split | done | `notebooks/01`–`02.1`, `scripts/build_training_set.py`, HF dataset `advai-news-team/advai-news-data` |
 | Layer-freezing comparison c1–c4 (2,000 articles each) | done, **c1 (all 28 layers) won** | `reports/training_runs/` |
 | Full training run (c1 settings, all 8,776 articles) | done, eval loss **2.443** | HF model `advai-news-team/advai-full` |
-| Automatic evaluation (gates G1–G7) | done for full, c1, c2, c3; c4 not evaluated | `reports/eval/<run>/report.md` |
-| Human evaluation (gates H1–H4) | **pending**: blind rating sheets to fill | `reports/eval/full/human/` |
+| Automatic evaluation (gates G1–G7) | done for all runs; **full passes 7/7** with temperature 0.7 and repetition penalty 1.1 | `reports/eval/<run>/report.md` |
+| Human evaluation (gates H1–H4) | **pending**: blind rating sheets to fill ([rating guide](docs/rating_guide.md)) | `reports/eval/full-t07-rp11/human/` |
+| Prompt styles P0–P5, BM25 retrieval, NLI fact-check | done | `reports/prompts/report.md`, `notebooks/05_experiments.ipynb` |
 | Demo app | done; showcase stories still to generate | `app/`, `docs/app.md` |
 | Results in W&B | done | team `adv-ai`, project `adv-ai` |
 
@@ -25,12 +26,21 @@ Base model vs adapter, on 120 test prompts (20 per outlet) from the held-out sna
 | c1-all28 | all 28, attn + MLP | 2,000 | 2.505 | 12.68 | 0.41 | 4/7 |
 | c2-top14 | top 14, attn + MLP | 2,000 | 2.527 | 12.90 | 0.46 | 4/7 |
 | c3-top7 | top 7, attn + MLP | 2,000 | 2.544 | 13.09 | 0.40 | 4/7 |
-| c4-all28-attn | all 28, attn only | 2,000 | 2.525 | | | not evaluated |
-| **full** | all 28, attn + MLP | 8,776 | **2.443** | **12.31** | **0.65** | **6/7** |
+| c4-all28-attn | all 28, attn only | 2,000 | 2.525 | 12.87 | 0.47 | 5/7 |
+| full | all 28, attn + MLP | 8,776 | **2.443** | **12.31** | 0.65 | 6/7 |
+| **full, temp 0.7 + rep. penalty 1.1** | same adapter | | | **12.31** | **0.75** | **7/7** |
 
-- The full run passes fluency (G1), style (G2), stylometrics (G3), no copying (G5), no date leakage (G6) and on-headline (G7).
-- It **fails G4, degeneration**: 38% of articles loop and 71% end on their own (gate: at most 5% and at least 80%). The base model is worse on both (55% and 26%), so fine-tuning helped, but not enough. This is the main limitation to report.
-- The 2,000-article runs only pass G1, G5, G6 and G7: style needs the full data.
+- With the sampling of the first runs (temperature 0.8, no repetition penalty), the full run passes every gate except **G4, degeneration**: 38% of its articles loop and 71% end on their own (gate: at most 5% and at least 80%).
+- Re-generating with **temperature 0.7 and a repetition penalty of 1.1**, the fix our evaluation plan prescribed for G4, gives 0% looping and 92.5% finished, and **all seven gates pass**. Style accuracy rises to 0.75 (base 0.39, real 0.85). The cost: shorter articles (median 249 words, against 444 for real ones) and lower headline similarity (0.16, still above the gate). The demo server now uses these settings.
+- The 2,000-article runs pass G1, G5, G6 and G7 (c4 also G3): style needs the full data. Rows c1–c4 and the first full row use temperature 0.8.
+
+### Prompt styles and grounding
+
+Same 30 test requests written six ways (`docs/prompt_engineering.md`, section 7): P0 control codes on the base model and our adapter, and P1–P5 (instruction, persona + rules, few-shot, RAG grounded, plan then write) on Qwen3-1.7B instruct. Every article is fact-checked against BM25-retrieved same-event sources with an NLI model.
+
+- **Fine-tuning gives the style, prompting doesn't.** The adapter reaches 0.50 style accuracy here; the instruct prompts stay at 0.23–0.37.
+- **Grounding (P4, P5) is the only prompt change with a clear effect on facts:** supported sentences 3% → 21%, numbers not found in any source 49% → 14%, invented quotes 1.3 → 0.1 per article.
+- **But retrieval is the bottleneck:** only 25% of test headlines have 2+ same-event sources in our corpus, and with off-topic sources the grounded model writes about the sources instead of the headline.
 
 ## How it works
 
@@ -56,10 +66,11 @@ GPU work (training, evaluation, serving the model) runs on Google Colab. See **[
 |---|---|
 | Get the data | `set -a; . ./.env; set +a; uvx --from huggingface_hub hf download advai-news-team/advai-news-data --repo-type dataset --include "processed/*" --local-dir data` |
 | Train a configuration | `scripts/colab_train.sh c1` (`c1`–`c4`, or `full --top-layers 0 --targets all`) |
-| Evaluate a run | `scripts/colab_eval.sh full`, then `python scripts/score_eval.py --eval-dir reports/eval/full` |
+| Evaluate a run | `scripts/colab_eval.sh full full-t07-rp11 --temperature 0.7 --repetition-penalty 1.1`, then `python scripts/score_eval.py --eval-dir reports/eval/full-t07-rp11` |
+| Prompt-style experiment | `scripts/colab_prompts.sh full`, then `python scripts/score_prompts.py --eval-dir reports/prompts` |
 | Quick evaluation on a laptop | `scripts/local_eval.sh c1-all28` |
 | Run the demo | `scripts/colab_serve.sh` in one terminal, `uvicorn app.server:app --port 8000` in another |
-| Tests | `pytest app/test_app.py scripts/test_score_eval.py` |
+| Tests | `pytest app/test_app.py scripts/test_score_eval.py`, `python scripts/test_prompting.py` |
 
 Rules for the environment:
 
@@ -79,8 +90,8 @@ notebooks/
   02_cleaning_pipeline.ipynb     Cleaning and deduplication into data/interim/
   02.1_eda_clean_data.ipynb      EDA of the cleaned corpus, snapshot markers for date leakage
   03_training.ipynb              LoRA fine-tune walkthrough
-  04_gpt_agent_finetuning.ipynb  Grounded GPT agent: QLoRA on retrieval-grounded examples
-  05_experiments.ipynb           Variants × prompt styles, writes data/generations/
+  04_gpt_agent_finetuning.ipynb  Grounded agent: retrieval, grounded prompt, NLI fact-check
+  05_experiments.ipynb           Prompt styles P0–P5: results, chart, examples
   06_evaluation.ipynb            Evaluation walkthrough
   07_platform.ipynb              Prototype of the Explorer and Generator views
 scripts/
@@ -93,15 +104,22 @@ scripts/
   score_eval.py           Gates G1–G7 and human ratings into report.md
   log_wandb.py            Training runs and evaluation results to W&B
   colab_serve.sh          Serve the model for the demo from a Colab T4
+  prompting.py            Prompt styles P0–P5
+  retrieval.py            BM25 retrieval: same-event sources and few-shot exemplars
+  factcheck.py            NLI fact-check of an article against its sources
+  run_prompts.py          Prompt-style experiment (Colab, via colab_prompts.sh)
+  score_prompts.py        Scores it into reports/prompts/report.md
 app/                      News Style Lab: server.py, model_server.py, claude_bias.py, static/, showcase/
 reports/
   training_runs/          One JSON per training run (losses, speed, memory)
   eval/<run>/             report.md, perplexity.json, generations.jsonl, scores_per_article.csv
-  eval/full/human/        Blind rating sheets (don't open key.csv until everyone has rated)
+  eval/full-t07-rp11/human/  Blind rating sheets (don't open key.csv until everyone has rated)
+  prompts/                Prompt-style experiment: report.md, examples.md, generations.jsonl
   figures/                EDA figures
 docs/
   training_plan.md        QLoRA layer-freezing comparison and full run
   evaluation_plan.md      Gates and thresholds
+  rating_guide.md         One page for the human raters
   artifacts.md            Where models, checkpoints and results are saved
   app.md                  Demo app: setup, run, demo-day checklist
   prompt_engineering.md   Prompt and retrieval techniques, prompt styles
@@ -120,6 +138,6 @@ docs/
 
 ## Still to do
 
-- Fill the blind human rating sheets (`reports/eval/full/human/ratings_<name>.csv`), then run `python scripts/score_eval.py --eval-dir reports/eval/full` to add gates H1–H4.
+- Fill the blind human rating sheets (`reports/eval/full-t07-rp11/human/ratings_<name>.csv`, see `docs/rating_guide.md`), then run `python scripts/score_eval.py --eval-dir reports/eval/full-t07-rp11` to add gates H1–H4.
 - Generate the showcase stories for the demo (`python -m app.make_showcase`, `docs/app.md` section 3) while a model server is online.
-- Optional: evaluate c4 (`scripts/colab_eval.sh c4-all28-attn`).
+- Log the new runs to W&B: `python scripts/log_wandb.py --runs c4-all28-attn` (needs a W&B login).

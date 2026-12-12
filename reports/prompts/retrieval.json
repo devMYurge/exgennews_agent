@@ -1,0 +1,11 @@
+{
+  "test_articles": 900,
+  "with_min_sources": 229,
+  "coverage": 0.254,
+  "min_sources": 2,
+  "k": 4,
+  "min_score": 12.0,
+  "window_days": 2,
+  "requests": 30,
+  "mean_sources": 3.13
+}

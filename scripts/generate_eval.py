@@ -32,6 +32,11 @@ p.add_argument('--ppl-n', type=int, default=300, help='test articles used for pe
 p.add_argument('--max-new-tokens', type=int, default=700)
 p.add_argument('--max-seq-len', type=int, default=1536)
 p.add_argument('--batch', type=int, default=8)
+# Sampling. The first full run used 0.8 / 0.95 / 1.0 and failed G4 (looping); docs/evaluation_plan.md section 5
+# prescribes a re-run at temperature 0.7 with a repetition penalty of 1.1.
+p.add_argument('--temperature', type=float, default=0.8)
+p.add_argument('--top-p', type=float, default=0.95)
+p.add_argument('--repetition-penalty', type=float, default=1.0)
 a = p.parse_args()
 
 
@@ -86,7 +91,8 @@ def nll(ex):
 def generate(batch):
     enc = tok([r['prompt'] + '\n\n' for r in batch], return_tensors='pt', padding=True,
               add_special_tokens=False).to(DEV)
-    out = model.generate(**enc, max_new_tokens=a.max_new_tokens, do_sample=True, temperature=0.8, top_p=0.95,
+    out = model.generate(**enc, max_new_tokens=a.max_new_tokens, do_sample=True, temperature=a.temperature, top_p=a.top_p,
+                         repetition_penalty=a.repetition_penalty,
                          pad_token_id=tok.pad_token_id)
     new = out[:, enc['input_ids'].shape[1]:]
     return [(tok.decode(n, skip_special_tokens=True).strip(), bool((n == tok.eos_token_id).any())) for n in new]
@@ -94,8 +100,9 @@ def generate(batch):
 
 out = Path(a.out)
 out.mkdir(parents=True, exist_ok=True)
+(out / 'settings.json').write_text(json.dumps({k: v for k, v in vars(a).items()}, indent=2))
 ppl = {}
-for name in ('base', 'adapter'):
+for name in ('base', 'adapter') if a.ppl_n > 0 else ():
     with as_base(name):
         tot = cnt = 0
         for ex in test[:a.ppl_n]:
