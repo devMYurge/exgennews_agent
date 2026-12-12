@@ -1,0 +1,41 @@
+retrieval: {'test_articles': 900, 'with_min_sources': 229, 'coverage': 0.254, 'min_sources': 2, 'k': 4, 'min_score': 12.0, 'window_days': 2, 'requests': 30, 'mean_sources': 3.13}
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:   0%|          | 1/310 [00:00<00:50,  6.17it/s]Loading weights:   1%|          | 3/310 [00:00<00:29, 10.29it/s]Loading weights:  11%|█         | 33/310 [00:00<00:02, 111.71it/s]Loading weights:  21%|██        | 64/310 [00:00<00:01, 176.51it/s]Loading weights:  30%|███       | 93/310 [00:00<00:01, 211.77it/s]Loading weights:  41%|████      | 126/310 [00:00<00:00, 243.77it/s]Loading weights:  51%|█████     | 158/310 [00:00<00:00, 266.20it/s]Loading weights:  62%|██████▏   | 191/310 [00:00<00:00, 281.18it/s]Loading weights:  72%|███████▏  | 224/310 [00:01<00:00, 290.74it/s]Loading weights:  83%|████████▎ | 257/310 [00:01<00:00, 297.81it/s]Loading weights:  94%|█████████▎| 290/310 [00:01<00:00, 302.94it/s]Loading weights: 100%|██████████| 310/310 [00:01<00:00, 238.41it/s]
+base P0_control_codes: 6/30
+base P0_control_codes: 12/30
+base P0_control_codes: 18/30
+base P0_control_codes: 24/30
+base P0_control_codes: 30/30
+adapter P0_control_codes: 6/30
+adapter P0_control_codes: 12/30
+adapter P0_control_codes: 18/30
+adapter P0_control_codes: 24/30
+adapter P0_control_codes: 30/30
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [00:16<00:16, 16.29s/it]Fetching 2 files: 100%|██████████| 2/2 [00:21<00:00,  9.95s/it]Fetching 2 files: 100%|██████████| 2/2 [00:21<00:00, 10.90s/it]
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:01<07:12,  1.40s/it]Loading weights:   1%|          | 2/311 [00:03<10:11,  1.98s/it]Loading weights:   1%|▏         | 4/311 [00:03<03:56,  1.30it/s]Loading weights:   2%|▏         | 6/311 [00:04<02:16,  2.23it/s]Loading weights:   5%|▍         | 15/311 [00:04<00:36,  8.21it/s]Loading weights:  15%|█▌        | 48/311 [00:04<00:07, 36.67it/s]Loading weights:  26%|██▌       | 81/311 [00:04<00:03, 69.02it/s]Loading weights:  37%|███▋      | 114/311 [00:04<00:01, 103.60it/s]Loading weights:  46%|████▋     | 144/311 [00:04<00:01, 135.17it/s]Loading weights:  56%|█████▌    | 174/311 [00:04<00:00, 165.59it/s]Loading weights:  66%|██████▌   | 204/311 [00:04<00:00, 191.60it/s]Loading weights:  76%|███████▌  | 237/311 [00:04<00:00, 219.33it/s]Loading weights:  86%|████████▋ | 269/311 [00:05<00:00, 243.18it/s]Loading weights:  97%|█████████▋| 301/311 [00:05<00:00, 262.65it/s]Loading weights: 100%|██████████| 311/311 [00:05<00:00, 60.20it/s] 
+instruct P1_instruction: 6/30
+instruct P1_instruction: 12/30
+instruct P1_instruction: 18/30
+instruct P1_instruction: 24/30
+instruct P1_instruction: 30/30
+instruct P2_persona_rules: 6/30
+instruct P2_persona_rules: 12/30
+instruct P2_persona_rules: 18/30
+instruct P2_persona_rules: 24/30
+instruct P2_persona_rules: 30/30
+instruct P3_few_shot: 6/30
+instruct P3_few_shot: 12/30
+instruct P3_few_shot: 18/30
+instruct P3_few_shot: 24/30
+instruct P3_few_shot: 30/30
+instruct P4_rag_grounded: 6/30
+instruct P4_rag_grounded: 12/30
+instruct P4_rag_grounded: 18/30
+instruct P4_rag_grounded: 24/30
+instruct P4_rag_grounded: 30/30
+instruct P5_plan_then_write: 6/30
+instruct P5_plan_then_write: 12/30
+instruct P5_plan_then_write: 18/30
+instruct P5_plan_then_write: 24/30
+instruct P5_plan_then_write: 30/30
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 4844.83it/s]
+wrote /content/prompts/generations.jsonl 240 articles

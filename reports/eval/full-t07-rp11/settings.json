@@ -1,0 +1,14 @@
+{
+  "model": "Qwen/Qwen3-1.7B-Base",
+  "adapter": "advai-news-team/advai-full",
+  "data": "/content/data",
+  "out": "/content/eval/full-t07-rp11",
+  "per_outlet": 20,
+  "ppl_n": 300,
+  "max_new_tokens": 700,
+  "max_seq_len": 1536,
+  "batch": 8,
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "repetition_penalty": 1.1
+}

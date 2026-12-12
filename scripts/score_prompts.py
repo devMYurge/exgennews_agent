@@ -109,7 +109,7 @@ def main():
         for col in COMPARE_METRICS:
             m, lo, hi, n = paired_diff(g, x, y, col)
             if n:
-                rows.append({'change': name, 'from': x.split(' · ')[1], 'to': y.split(' · ')[1], 'metric': col,
+                rows.append({'change': name, 'from': x.replace('instruct · ', ''), 'to': y.replace('instruct · ', ''), 'metric': col,
                              'difference': round(m, 3), '95% interval': f'[{lo:.3f}, {hi:.3f}]', 'n': n,
                              'clear': 'yes' if lo > 0 or hi < 0 else 'no'})
     comp = pd.DataFrame(rows)

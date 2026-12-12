@@ -19,6 +19,9 @@ from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
 BASE = os.environ.get('BASE_MODEL', 'Qwen/Qwen3-1.7B-Base')
 ADAPTER = os.environ['ADAPTER']  # e.g. advai-news-team/advai-full; needs HF_TOKEN for the private repo
 KEY = os.environ['MODEL_KEY']
+# Sampling: the settings the evaluation passed G4 with (reports/eval/full-t07-rp11, docs/evaluation_plan.md).
+TEMPERATURE = float(os.environ.get('TEMPERATURE', 0.7))
+REPETITION_PENALTY = float(os.environ.get('REPETITION_PENALTY', 1.1))
 
 tok = AutoTokenizer.from_pretrained(BASE)
 tok.pad_token = tok.pad_token or tok.eos_token
@@ -51,10 +54,10 @@ def health():
 @app.post('/generate', dependencies=[Depends(check_key)])
 @torch.no_grad()
 def generate(body: GenIn):
-    # Same sampling as the evaluation (scripts/generate_eval.py on the evaluation branch).
+    # Same sampling as the evaluation run the gates were checked on.
     enc = tok(body.prompts, return_tensors='pt', padding=True, add_special_tokens=False).to('cuda')
     with gpu, model.disable_adapter() if body.base else contextlib.nullcontext():
-        out = model.generate(**enc, max_new_tokens=body.max_new_tokens, do_sample=True, temperature=0.8,
-                             top_p=0.95, pad_token_id=tok.pad_token_id)
+        out = model.generate(**enc, max_new_tokens=body.max_new_tokens, do_sample=True, temperature=TEMPERATURE,
+                             top_p=0.95, repetition_penalty=REPETITION_PENALTY, pad_token_id=tok.pad_token_id)
     texts = tok.batch_decode(out[:, enc['input_ids'].shape[1]:], skip_special_tokens=True)
     return {'texts': [t.strip() for t in texts], 'adapter': ADAPTER}

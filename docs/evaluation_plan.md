@@ -49,7 +49,9 @@ Optional, if there is GPU time left: run steps 1–2 on the four comparison adap
 
 ## 3. Human rating: the protocol
 
-After step 2, `reports/eval/full/human/` contains:
+**Which run to rate: `reports/eval/full-t07-rp11/human/`.** The first full run failed G4 (looping), so we regenerated with temperature 0.7 and a repetition penalty of 1.1 (section 5), and that run passes all seven automatic gates. Its sheets are the ones to fill; the old `reports/eval/full/human/` sheets are superseded. A one-page version of these rules is in [`rating_guide.md`](rating_guide.md).
+
+After step 2, the run's `human/` folder contains:
 - `items.md`: about 54 articles (3 real + 3 base + 3 adapter per outlet, each on a **different** headline), shuffled, each with a random id. It shows the requested outlet, topic, date and headline. It does **not** show who wrote it.
 - `ratings_lucas.csv`, `ratings_gonzalo.csv`, `ratings_miguel.csv`: one row per item id, to fill in.
 - `key.csv`: which item is real, base or adapter. **Do not open it** until the final report.
@@ -58,7 +60,7 @@ Rules:
 1. **Rate alone.** Don't discuss items, and don't look at each other's sheets until all three are done. Independent ratings are the point; agreement (H4) is only meaningful if nobody copied.
 2. Read each article fully, then fill in the row. Open the CSV in Excel, Numbers or Google Sheets and save it **as CSV**, keeping the same file name.
 3. Don't try to work out the source from the id or the order: both are random.
-4. Commit and push your sheet when done: `git add reports/eval/full/human/ratings_<name>.csv`.
+4. Commit and push your sheet when done: `git add reports/eval/full-t07-rp11/human/ratings_<name>.csv`.
 
 | Column | What to write | Scale |
 |---|---|---|
@@ -84,7 +86,7 @@ When the three sheets are in, run `score_eval.py` once more and open the report.
 |---|---|---|
 | G1 | Training too short, or learning rate wrong | Check the loss curve in the run's `log.txt`; train the full run longer (`--epochs 2`) |
 | G2, G3, H1 | The adapter learned "news", not each outlet | Use the config with more adapted layers (c1 over c3); check the outlet is in the prompt exactly as in training |
-| G4 | Sampling, not training | Regenerate with `temperature 0.7` and a repetition penalty of 1.1; if it still loops, it's the model |
+| G4 | Sampling, not training | Regenerate with `temperature 0.7` and a repetition penalty of 1.1; if it still loops, it's the model. **Done 12 Dec:** `scripts/colab_eval.sh full full-t07-rp11 --temperature 0.7 --repetition-penalty 1.1` gives 0% looping and 92.5% finished, and all of G1–G7 pass. The cost: shorter articles (median 249 words, against 444 for real ones) and lower headline similarity (0.16, still above the 0.14 bar), because the penalty also discourages reusing the headline's words. The demo server uses the same settings. |
 | G5 | Overfitting: too many epochs on too few articles | Go back to an earlier checkpoint; train 1 epoch only |
 | G6 | Expected to some degree: the date code only conditions the model | Report it as a limitation; the retrieval-grounded variant (E/F) is what fixes it |
 | G7 | It ignores the headline | Check that the training prompts actually include the headline |

@@ -1,0 +1,55 @@
+id,source,outlet,prompt
+5932,base,nypost.com,Outlet: nypost.com | Topic: politics | Date: 2018-07-04 | Headline: Charter schools’ progressive promise for the future of US education
+6739,adapter,nypost.com,Outlet: nypost.com | Topic: other | Date: 2018-07-04 | Headline: British police: 2 people critical near poisoned spy town
+8144,base,express.co.uk,Outlet: express.co.uk | Topic: entertainment | Date: 2018-05-31 | Headline: Coronation Street spoilers: Star teases 'bloody' Pat Phelan showdown
+3954,adapter,express.co.uk,Outlet: express.co.uk | Topic: sport | Date: 2018-05-30 | Headline: Liverpool news: Jurgen Klopp has big reason for wanting Nabil Fekir after Fabinho transfer
+2000,adapter,theguardian.com,Outlet: theguardian.com | Topic: science_tech | Date: 2018-07-04 | Headline: The best 70th birthday presents we could give to the NHS
+9251,real,theguardian.com,"Outlet: theguardian.com | Topic: entertainment | Date: 2018-07-04 | Headline: Home, I'm Darling review - cupcakes, cocktails and fetishising wifeliness"
+8653,adapter,nypost.com,Outlet: nypost.com | Topic: sport | Date: 2018-05-31 | Headline: Mets finally get one piece of good news on the injury front
+1645,real,usatoday.com,Outlet: usatoday.com | Topic: other | Date: 2018-05-30 | Headline: Harvey Weinstein won't testify at New York grand jury
+2653,adapter,dailymail.co.uk,Outlet: dailymail.co.uk | Topic: sport | Date: 2018-07-04 | Headline: FIFA slam Diego Maradona after icon called England's win against Colombia a 'monumental theft'
+7410,adapter,mirror.co.uk,Outlet: mirror.co.uk | Topic: other | Date: 2018-07-04 | Headline: Isle of Bute: Alesha MacPhail cops descend on family home where six-year-old was staying before she was murdered
+4266,base,theguardian.com,Outlet: theguardian.com | Topic: politics | Date: 2018-05-31 | Headline: US presses North Korea for 'historic' plan to disarm as Pompeo meets Kim aide
+5262,base,theguardian.com,Outlet: theguardian.com | Topic: politics | Date: 2018-05-31 | Headline: Turnbull pulls live export bill after Sussan Ley signals intent to back Labor ban
+6874,base,mirror.co.uk,Outlet: mirror.co.uk | Topic: sport | Date: 2018-05-31 | Headline: Liverpool could play Champions League match behind closed doors as punishment for Manchester City bus attack
+8704,base,usatoday.com,Outlet: usatoday.com | Topic: sport | Date: 2018-05-30 | Headline: Listen to 911 calls for 5 black women at Pennsylvania golf club
+3775,adapter,usatoday.com,Outlet: usatoday.com | Topic: sport | Date: 2018-05-30 | Headline: Cardinals near bottom of ESPN's FPI rankings
+4332,adapter,usatoday.com,"Outlet: usatoday.com | Topic: sport | Date: 2018-05-30 | Headline: NCAA baseball tournament: Vanderbilt, foes are different than last year's Clemson Regional"
+1951,base,dailymail.co.uk,Outlet: dailymail.co.uk | Topic: entertainment | Date: 2018-05-30 | Headline: Rihanna's been donning a necklace that retails for just $48
+3592,real,nypost.com,Outlet: nypost.com | Topic: sport | Date: 2018-07-04 | Headline: There is a war brewing between Lonzo Ball and the Lakers
+3653,real,dailymail.co.uk,Outlet: dailymail.co.uk | Topic: entertainment | Date: 2018-07-04 | Headline: Brenda Ackerman claims Queen's 11th cousin once removed won't go back to South Africa stay in UK
+6608,real,nypost.com,Outlet: nypost.com | Topic: sport | Date: 2018-05-31 | Headline: Shohei Ohtani and the Angels were rolling until the rains came
+9674,base,nypost.com,Outlet: nypost.com | Topic: other | Date: 2018-05-31 | Headline: Help - my millennial kid won’t move out!
+5107,adapter,mirror.co.uk,Outlet: mirror.co.uk | Topic: entertainment | Date: 2018-07-03 | Headline: Casey Batchelor flaunts 'real mum's bod' in bikini just four weeks after giving birth
+2920,real,express.co.uk,Outlet: express.co.uk | Topic: business | Date: 2018-05-30 | Headline: Holidays 2018: Long haul holiday cheaper than short haul flights
+8246,adapter,nypost.com,Outlet: nypost.com | Topic: other | Date: 2018-05-31 | Headline: Stillborn baby not buried for months over hospital confusion
+3864,base,usatoday.com,Outlet: usatoday.com | Topic: politics | Date: 2018-05-31 | Headline: Stormy Daniels' lawyer Avenatti drops bid for role in Cohen case
+1216,real,theguardian.com,"Outlet: theguardian.com | Topic: politics | Date: 2018-05-30 | Headline: Victoria police officers faked more than 258,000 breath tests"
+8727,real,mirror.co.uk,Outlet: mirror.co.uk | Topic: sport | Date: 2018-05-30 | Headline: Mohamed Salah injury comeback revealed as Egypt provide update on Liverpool star ahead of World Cup
+7715,adapter,mirror.co.uk,Outlet: mirror.co.uk | Topic: politics | Date: 2018-07-04 | Headline: Isle of Bute: Alesha MacPhail murder cops urge families to watch kids and secure homes as they hunt six-year-old's killer
+9332,real,mirror.co.uk,Outlet: mirror.co.uk | Topic: other | Date: 2018-07-04 | Headline: Great-gran celebrates 100th birthday in house she has lived in for a CENTURY and has no plans to leave
+6102,adapter,usatoday.com,Outlet: usatoday.com | Topic: sport | Date: 2018-07-04 | Headline: 5 Colts likely on roster bubble entering training camp
+6851,real,mirror.co.uk,Outlet: mirror.co.uk | Topic: entertainment | Date: 2018-05-30 | Headline: Which is the best TV crime drama of all time? Mirror writers pick their prime suspect
+7367,adapter,theguardian.com,Outlet: theguardian.com | Topic: business | Date: 2018-05-30 | Headline: Tax cuts are awful for 'middle Australia'. Pretending otherwise is misleading
+5111,real,usatoday.com,Outlet: usatoday.com | Topic: sport | Date: 2018-05-30 | Headline: Jerald Hawkins leaves Steelers OTA practice with knee injury
+3513,base,dailymail.co.uk,Outlet: dailymail.co.uk | Topic: business | Date: 2018-05-31 | Headline: Aldi adds new ‘better than ever’ Peony Blush fragrance to their £3.99 Jo Malone dupe sell-out range
+1203,real,dailymail.co.uk,Outlet: dailymail.co.uk | Topic: other | Date: 2018-05-31 | Headline: Jilted lover throws his ex-girlfriend's pet chihuahua on the ground after she rejected him
+8503,adapter,theguardian.com,Outlet: theguardian.com | Topic: sport | Date: 2018-07-04 | Headline: Wimbledon’s mother’s day ends with Serena Williams in and Azarenka out
+2295,real,express.co.uk,Outlet: express.co.uk | Topic: science_tech | Date: 2018-05-31 | Headline: Is Apple working on a wrap-around screen for its next iPhone?
+6503,adapter,dailymail.co.uk,Outlet: dailymail.co.uk | Topic: entertainment | Date: 2018-05-30 | Headline: Gail Porter clutches a golden wig as she seeks treatment with hair loss therapist
+1748,base,dailymail.co.uk,Outlet: dailymail.co.uk | Topic: entertainment | Date: 2018-07-04 | Headline: Amber Heard responds to critics after 'racist' tweet about ICE checkpoints
+9918,real,nypost.com,Outlet: nypost.com | Topic: entertainment | Date: 2018-05-31 | Headline: Joy Reid reportedly once touted notorious 9/11 conspiracy film
+5601,base,usatoday.com,"Outlet: usatoday.com | Topic: sport | Date: 2018-05-30 | Headline: OTA: Cowboys release two more, sign RB Darius Jackson plus a WR, DT"
+3209,real,express.co.uk,Outlet: express.co.uk | Topic: science_tech | Date: 2018-07-04 | Headline: Hawaii volcano eruption creates 555 acres of new land as Big Island becomes BIGGER
+4934,base,mirror.co.uk,Outlet: mirror.co.uk | Topic: sport | Date: 2018-07-04 | Headline: Steve Round sacked by cash-strapped Aston Villa as club tell director of football he has to go in morning meeting
+8894,base,express.co.uk,Outlet: express.co.uk | Topic: sport | Date: 2018-07-04 | Headline: World Cup 2018: BBC reporter mobbed by England fans after Colombia win
+6770,adapter,dailymail.co.uk,Outlet: dailymail.co.uk | Topic: entertainment | Date: 2018-07-04 | Headline: Meghan Markle's mother Doria picks up pastries near her L.A. home
+5716,adapter,express.co.uk,Outlet: express.co.uk | Topic: other | Date: 2018-05-30 | Headline: Animal News: British soldiers in Africa helping protect elephants from evil ivory traders
+6885,real,usatoday.com,Outlet: usatoday.com | Topic: entertainment | Date: 2018-05-30 | Headline: What happens to 'Roseanne' now? Racist tweet likely bars a revival
+3168,real,dailymail.co.uk,Outlet: dailymail.co.uk | Topic: entertainment | Date: 2018-05-30 | Headline: What they DON'T tell you about being a stay at home dad: No one will give you a job afterwards
+6083,adapter,express.co.uk,Outlet: express.co.uk | Topic: politics | Date: 2018-07-04 | Headline: Melania Trump news: First Lady heads to military hospital without Donald Trump
+7357,base,express.co.uk,Outlet: express.co.uk | Topic: science_tech | Date: 2018-07-04 | Headline: Hotmail sign up and login: How to create a Hotmail email account
+7789,base,mirror.co.uk,Outlet: mirror.co.uk | Topic: other | Date: 2018-05-31 | Headline: Melania Trump finally acknowledges 'disappearance' after weeks out of the public eye
+2322,base,theguardian.com,Outlet: theguardian.com | Topic: business | Date: 2018-05-30 | Headline: RBS cautions against a restart of sale of taxpayers' 71% stake
+1024,real,theguardian.com,Outlet: theguardian.com | Topic: entertainment | Date: 2018-07-04 | Headline: The meaning of Love Island: it shows the pain behind the Instagram illusion of a perfect life
+4150,base,nypost.com,Outlet: nypost.com | Topic: politics | Date: 2018-05-31 | Headline: ISIS claims credit for Belgium terror attack
