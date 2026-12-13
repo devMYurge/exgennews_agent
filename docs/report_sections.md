@@ -108,7 +108,7 @@ Lengths in this table are means per outlet; numbers per 100 words and words per 
 
 **Bias findings**
 
-The demo app places each generated article on a two-axis political compass (economic left–right, libertarian–authoritarian) with Claude, and lists bias bullets that quote the exact words. These results are not yet in the repository: the showcase stories (`app/showcase/`) have not been generated, and the outlet lean ratings planned in `notebooks/01_eda_cc_news.ipynb` (column `lean_allsides`) were never filled in.
+The demo app places each generated article on a two-axis political compass (economic left–right, libertarian–authoritarian) with Claude, and lists bias bullets that quote the exact words. The outlet lean ratings planned in `notebooks/01_eda_cc_news.ipynb` (column `lean_allsides`) were never filled in, so the external ratings below are used instead.
 
 External ratings come from Ad Fontes Media and AllSides, both read on 13 December 2026. Ad Fontes scores bias from -42 (left) to +42 (right) and reliability from 0 to 64; above 36 is generally good and below 24 generally problematic. AllSides uses five labels from Left to Right. Ad Fontes has no rating for the UK Daily Express, and AllSides none for the Daily Mirror.
 
@@ -222,7 +222,7 @@ The most dangerous risk is impersonation: an AI-generated text written in the to
 
 ### 5.6 Licensing and Data Provenance
 
-All training and test articles come from CC-News, the news collection of Common Crawl, accessed through the Hugging Face dataset `vblagoje/cc_news`: 708,241 English articles from January 2017 to December 2019, extracted with the news-please library. (The README names `stanford-oval/ccnews`, which was evaluated, but the notebooks load `vblagoje/cc_news`.) Common Crawl is a non-profit that publishes a free crawl of the public web. Its crawler respects `robots.txt`, so articles were collected only where the outlets allowed crawling at the time. We did not scrape any site ourselves: a scraping tool (Scrapling) was considered for filling coverage gaps but was not used. Cleaning kept 358,252 of the 708,241 rows (50.6%) before outlet selection; among other steps it dropped 36,778 wire-copy articles and 13,075 syndicated titles.
+All training and test articles come from CC-News, the news collection of Common Crawl, accessed through the Hugging Face dataset `vblagoje/cc_news`: 708,241 English articles from January 2017 to December 2019, extracted with the news-please library. (`stanford-oval/ccnews` was evaluated in `docs/research.md` but not used.) Common Crawl is a non-profit that publishes a free crawl of the public web. Its crawler respects `robots.txt`, so articles were collected only where the outlets allowed crawling at the time. We did not scrape any site ourselves: a scraping tool (Scrapling) was considered for filling coverage gaps but was not used. Cleaning kept 358,252 of the 708,241 rows (50.6%) before outlet selection; among other steps it dropped 36,778 wire-copy articles and 13,075 syndicated titles.
 
 The copyright of every article remains with its outlet. The Hugging Face dataset lists its license as unknown, so we treat the text as copyrighted material used for non-commercial academic research, and we cite the source. We do not redistribute it. Raw and processed data are git-ignored and stored only in the team's private Hugging Face dataset (`advai-news-team/advai-news-data`), and the adapters, which encode each outlet's voice, are not published.
 

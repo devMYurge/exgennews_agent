@@ -1,13 +1,13 @@
 # Setup: running on a Google Colab GPU
 
-Laptops handle the data work, scoring and the demo app's web server (see the conda setup in the [README](README.md#quick-start)). Everything that needs a GPU runs on a free **Colab T4**: QLoRA training, generating the evaluation articles, and serving the model for the demo.
+Laptops handle the data work, scoring and the demo app's web server (see the conda setup in the [README](README.md#quick-start-development)). To just run the demo app, see section 0.1: it needs no GPU. Everything that needs a GPU runs on a free **Colab T4**: QLoRA training, generating the evaluation articles, and serving the model for the demo.
 
 There are two ways to use Colab:
 
 - **A. The Colab CLI (recommended, macOS/Linux).** Our scripts `scripts/colab_train.sh`, `colab_eval.sh` and `colab_serve.sh` start a T4, upload what they need, run, download the results and stop the GPU. You never open the Colab web page. Sections 1–7.
 - **B. The Colab web UI (Windows, or when the CLI fails).** Same Python scripts, run from notebook cells. Section 8.
 
-Last checked on 2026-12-12 with `google-colab-cli` 0.8.1 on macOS.
+Last checked on 2026-12-13 with `google-colab-cli` 0.8.1 on macOS.
 
 ## 0. What runs where
 
@@ -19,7 +19,23 @@ Last checked on 2026-12-12 with `google-colab-cli` 0.8.1 on macOS.
 | Evaluation generations + perplexity | Colab T4 | `scripts/colab_eval.sh full` | ~30–45 min |
 | Scoring the gates, W&B logging | laptop | `python scripts/score_eval.py --eval-dir reports/eval/full` | minutes |
 | Demo model server | Colab T4 | `scripts/colab_serve.sh` | ~3 min to load |
-| Demo web app | laptop | `uvicorn app.server:app --port 8000` | |
+| Demo web app | laptop | `.venv/bin/python -m uvicorn app.server:app --port 8000` | |
+
+## 0.1 Run the demo app locally (no GPU)
+
+From the project root, with Python 3.10 or later:
+
+```bash
+python3 -m venv .venv                          # once
+.venv/bin/pip install -r app/requirements.txt  # once
+.venv/bin/python -m uvicorn app.server:app --port 8000
+```
+
+Open http://localhost:8000. With no model server the app says "Model offline · showcase mode" and shows the four pre-generated stories in `app/showcase/` with their compass analyses; no API key or GPU is needed for that.
+
+- **Live generation:** start the model server on a Colab T4 with `scripts/colab_serve.sh` (sections 1–6 for the CLI and `.env`). It writes `MODEL_URL` and `MODEL_KEY` to `.env`; restart the app afterwards.
+- **Bias judge for new stories:** add `GEMINI_API_KEY=...` to `.env` yourself (key from aistudio.google.com). It is optional: without it the app falls back to Claude (`ANTHROPIC_API_KEY` in `.env`, or `ant auth login`). Without either, articles are generated without the compass.
+- `.venv/` is git-ignored. Tests: `.venv/bin/python -m pytest app/test_app.py`.
 
 ## 1. Requirements
 
@@ -113,7 +129,7 @@ The scripts read `HF_TOKEN` and `HF_OWNER` from `.env` in the project root (git-
    ```
 3. Check that git ignores it: `git check-ignore .env` must print `.env`.
 
-`colab_train.sh` checks the token with Hugging Face before it starts a GPU and prints `STOP: ...` if anything is wrong. Don't bypass that check (see `CLAUDE.md`). For the demo, `.env` can also hold `ANTHROPIC_API_KEY` (or use `ant auth login`).
+`colab_train.sh` checks the token with Hugging Face before it starts a GPU and prints `STOP: ...` if anything is wrong. Don't bypass that check (see `CLAUDE.md`). For the demo, `.env` can also hold `GEMINI_API_KEY` (the bias judge) and, as a fallback, `ANTHROPIC_API_KEY` (or use `ant auth login`). `colab_serve.sh` adds `MODEL_URL` and `MODEL_KEY` itself.
 
 Notebooks run through the CLI can't read the Colab Secrets vault. Pass secrets as environment variables instead: `colab exec ... --env HF_TOKEN="$HF_TOKEN"`. Never print a secret in a notebook: `_output.ipynb` files save every printed value.
 

@@ -24,7 +24,7 @@ The course asks for 2 slides in total (planning and risks, then the Gantt chart)
 
 | Stage | What |
 |---|---|
-| 01 Data | CC-News (stanford-oval/ccnews): 4–6 outlets, deduped, topic-labeled |
+| 01 Data | CC-News (vblagoje/cc_news): 4–6 outlets, deduped, topic-labeled |
 | 02 Training | LoRA on a 1B–4B model, conditions as control codes, MLX-LM on Mac |
 | 03 Grounding | Retrieval over the corpus for facts; Scrapling fills coverage gaps |
 | 04 Evaluation | Outlet classifier, stylometrics, bias against external ratings, claim check |

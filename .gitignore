@@ -8,6 +8,7 @@ adapters/
 fused_model/
 *.gguf
 .venv/
+wandb/
 __pycache__/
 .env
 .ipynb_checkpoints/
