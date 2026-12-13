@@ -15,7 +15,7 @@ browser ─▶ app/server.py (your laptop) ─▶ app/model_server.py (Colab T4,
    conda activate advai-news
    pip install -r app/requirements.txt
    ```
-3. Claude for the bias analysis: run `ant auth login` once (browser sign-in to a Claude Console account; no key to handle), or create an API key at platform.claude.com and add a line `ANTHROPIC_API_KEY=...` to `.env` yourself (`open -e .env`). Never paste a key in chat or commit it. Without either, the app still generates articles, just without the compass and bullets.
+3. A judge for the bias analysis: add a line `GEMINI_API_KEY=...` to `.env` yourself (`open -e .env`; key from aistudio.google.com). Without it the app falls back to Claude (`ant auth login` or `ANTHROPIC_API_KEY`). Never paste a key in chat or commit it. Without either, the app still generates articles, just without the compass and bullets.
 
 ## 2. Run it
 
@@ -47,7 +47,7 @@ git add app/showcase/*.json && git commit -m "Showcase stories" && git push
 
 - [ ] The day before: showcase stories committed (section 3), so the demo works with no GPU at all.
 - [ ] 1 h before: whoever has a free GPU runs `scripts/colab_serve.sh` on a plugged-in laptop with sleep off. Generate one story to warm up.
-- [ ] Claude credentials on the presenting laptop (`ant auth status`, or `ANTHROPIC_API_KEY` in `.env`).
+- [ ] `GEMINI_API_KEY` in `.env` on the presenting laptop.
 - [ ] Browser zoom so the compass and two articles fit the projector.
 - [ ] If generation hangs (>2 min) or the pill turns red: switch to the showcase stories and carry on.
 - [ ] Afterwards: Ctrl-C in terminal 1 to stop the GPU.

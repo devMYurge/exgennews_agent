@@ -30,6 +30,7 @@ def client(monkeypatch):
     monkeypatch.setenv('MODEL_URL', 'http://127.0.0.1:9')  # nothing listens on port 9
     monkeypatch.setenv('ANTHROPIC_API_KEY', 'test')
     from app import server
+    monkeypatch.delenv('GEMINI_API_KEY', raising=False)  # never call the real judge from tests
     return TestClient(server.app)
 
 
@@ -56,7 +57,7 @@ def test_analyze_keeps_only_real_quotes(client, monkeypatch):
         return {'political': True, 'economic': 3, 'social': 15, 'summary': 's',
                 'biases': [{'label': 'loaded', 'quote': 'hammer drivers', 'why': 'w'},
                            {'label': 'fake', 'quote': 'not in text', 'why': 'w'}]}
-    monkeypatch.setattr(server.claude_bias, 'analyze', fake)
+    monkeypatch.setattr(server.bias, 'analyze', fake)
     r = client.post('/api/analyze', json={'article': 'They hammer drivers.', 'outlet': 'nypost.com', 'topic': 'politics'})
     assert r.status_code == 200
     d = r.json()
@@ -65,11 +66,19 @@ def test_analyze_keeps_only_real_quotes(client, monkeypatch):
 
 
 def test_analyze_503_without_credentials(client, monkeypatch):
-    import anthropic
-    from app import claude_bias
-
-    def no_creds(*a, **k):
-        raise anthropic.AnthropicError('no credentials')
-    monkeypatch.setattr(claude_bias.anthropic, 'AsyncAnthropic', no_creds)
+    monkeypatch.delenv('ANTHROPIC_API_KEY')
+    monkeypatch.delenv('ANTHROPIC_AUTH_TOKEN', raising=False)
+    monkeypatch.setenv('ANTHROPIC_PROFILE', 'none-such')  # no `ant auth login` profile either
     r = client.post('/api/analyze', json={'article': 'a', 'outlet': 'nypost.com', 'topic': 'politics'})
     assert r.status_code == 503
+
+
+def test_gemini_error_becomes_503(client, monkeypatch):
+    import httpx
+    from app import bias
+    monkeypatch.setenv('GEMINI_API_KEY', 'test')
+    fake = httpx.MockTransport(lambda req: httpx.Response(400, json={'error': {'message': 'API key not valid'}}))
+    real = httpx.AsyncClient
+    monkeypatch.setattr(bias.httpx, 'AsyncClient', lambda **k: real(transport=fake, **k))
+    r = client.post('/api/analyze', json={'article': 'a', 'outlet': 'nypost.com', 'topic': 'politics'})
+    assert r.status_code == 503 and 'API key not valid' in r.json()['detail']

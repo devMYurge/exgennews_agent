@@ -31,10 +31,17 @@ trap '"$COLAB" stop -s "$S" >/dev/null 2>&1 || true; echo "GPU session $S stoppe
 "$COLAB" install -s "$S" bitsandbytes fastapi uvicorn
 "$COLAB" upload -s "$S" app/model_server.py /content/model_server.py
 echo "Loading $ADAPTER on the GPU and opening the tunnel..."
-cat <<'EOF' | "$COLAB" exec -s "$S" --env "HF_TOKEN=$HF_TOKEN" --env "MODEL_KEY=$MODEL_KEY" --env "ADAPTER=$ADAPTER"
-!cd /content && nohup python -m uvicorn model_server:app --host 127.0.0.1 --port 8001 > /content/server.log 2>&1 &
-!wget -q -O /content/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 && chmod +x /content/cloudflared
-!nohup /content/cloudflared tunnel --no-autoupdate --url http://127.0.0.1:8001 > /content/tunnel.log 2>&1 &
+# Start both with subprocess.Popen in their own session: an IPython "!cmd &" cell can wait for the
+# background job, so exec times out and the EXIT trap stops the GPU (same fix as colab_train.sh).
+cat <<'EOF' | "$COLAB" exec -s "$S" --timeout 180 --env "HF_TOKEN=$HF_TOKEN" --env "MODEL_KEY=$MODEL_KEY" --env "ADAPTER=$ADAPTER"
+import subprocess
+def bg(cmd, log):
+    subprocess.Popen(['sh', '-c', f'{cmd} > {log} 2>&1'], cwd='/content', stdin=subprocess.DEVNULL,
+                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
+bg('python -m uvicorn model_server:app --host 127.0.0.1 --port 8001', '/content/server.log')
+subprocess.run('wget -q -O /content/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 && chmod +x /content/cloudflared', shell=True, check=True)
+bg('/content/cloudflared tunnel --no-autoupdate --url http://127.0.0.1:8001', '/content/tunnel.log')
+print('server and tunnel launched')
 EOF
 
 URL=""

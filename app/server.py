@@ -15,7 +15,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, field_validator
 
-from app import claude_bias
+from app import bias
 from app.core import OUTLET_NAMES, OUTLETS, TOPICS, build_prompt, locate_quotes
 
 ROOT = Path(__file__).resolve().parent
@@ -97,8 +97,8 @@ async def generate(body: GenerateIn):
 @app.post('/api/analyze')
 async def analyze(body: AnalyzeIn):
     try:
-        res = await claude_bias.analyze(body.article, body.outlet, body.topic)
-    except claude_bias.Unavailable as e:
+        res = await bias.analyze(body.article, body.outlet, body.topic)
+    except bias.Unavailable as e:
         raise HTTPException(503, f'bias analysis unavailable: {e}') from e
     clamp = lambda x: max(-10.0, min(10.0, float(x)))  # noqa: E731
     return {**res, 'economic': clamp(res['economic']), 'social': clamp(res['social']),

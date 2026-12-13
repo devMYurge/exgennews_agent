@@ -109,7 +109,7 @@ scripts/
   factcheck.py            NLI fact-check of an article against its sources
   run_prompts.py          Prompt-style experiment (Colab, via colab_prompts.sh)
   score_prompts.py        Scores it into reports/prompts/report.md
-app/                      News Style Lab: server.py, model_server.py, claude_bias.py, static/, showcase/
+app/                      News Style Lab: server.py, model_server.py, bias.py, static/, showcase/
 reports/
   training_runs/          One JSON per training run (losses, speed, memory)
   eval/<run>/             report.md, perplexity.json, generations.jsonl, scores_per_article.csv
