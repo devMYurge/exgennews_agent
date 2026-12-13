@@ -275,3 +275,87 @@ The other components are documented in the same way. The base model, Qwen3-1.7B-
 - **Ethics shapes the design, not only the report.** Labelling every output, keeping adapters private and using retrieval to check rather than to write were decisions made early, and they changed what the platform shows.
 
 > **[PLACEHOLDER]** Add one or two lessons about teamwork and planning from each team member.
+
+## 7. References
+
+### Model performance on Weights & Biases
+
+Training and evaluation results are logged to Weights & Biases. Each run has its loss and learning-rate curves, its settings (including speed and GPU memory), the gate and metric tables, and sample generations. A "comparison" run puts all configurations side by side. Project: [https://wandb.ai/adv-ai/adv-ai](https://wandb.ai/adv-ai/adv-ai) (team `adv-ai`, project `adv-ai`, run group `qlora-qwen3-1.7b`). The same numbers are in the repository under `reports/training_runs/` and `reports/eval/<run>/report.md`.
+
+### Reference list (APA 7th edition)
+
+> **[CHECK]** Author lists of papers with more than 20 authors (Brown et al., Lhoest et al., Wolf et al.) follow APA's rule of the first 19 names, an ellipsis and the last name; they were written from the papers' standard citations, so check them against the PDFs. The W&B project must be public, or the professor invited to the `adv-ai` team, before the link works for them.
+
+Ad Fontes Media. (n.d.-a). *Daily Mail bias and reliability*. Retrieved December 13, 2026, from https://adfontesmedia.com/daily-mail-bias-and-reliability/
+
+Ad Fontes Media. (n.d.-b). *The Guardian bias and reliability*. Retrieved December 13, 2026, from https://adfontesmedia.com/the-guardian-bias-and-reliability/
+
+Ad Fontes Media. (n.d.-c). *The Mirror bias and reliability*. Retrieved December 13, 2026, from https://adfontesmedia.com/mirror-bias-and-reliability/
+
+Ad Fontes Media. (n.d.-d). *New York Post bias and reliability*. Retrieved December 13, 2026, from https://adfontesmedia.com/new-york-post-bias-and-reliability/
+
+Ad Fontes Media. (n.d.-e). *USA Today bias and reliability*. Retrieved December 13, 2026, from https://adfontesmedia.com/usa-today-bias-and-reliability/
+
+AllSides. (n.d.). *AllSides media bias ratings*. Retrieved December 13, 2026, from https://www.allsides.com/media-bias/ratings
+
+Anthropic. (2026). *Claude* (Opus 5.5 version) [Large language model]. https://www.anthropic.com/claude
+
+Biewald, L. (2020). *Experiment tracking with Weights and Biases* [Computer software]. https://wandb.ai
+
+Blagojevic, V. (n.d.). *cc_news* [Data set]. Hugging Face. https://huggingface.co/datasets/vblagoje/cc_news
+
+Brown, T. B., Mann, B., Ryder, N., Subbiah, M., Kaplan, J., Dhariwal, P., Neelakantan, A., Shyam, P., Sastry, G., Askell, A., Agarwal, S., Herbert-Voss, A., Krueger, G., Henighan, T., Child, R., Ramesh, A., Ziegler, D. M., Wu, J., Winter, C., … Amodei, D. (2020). Language models are few-shot learners. *Advances in Neural Information Processing Systems, 33*, 1877–1901.
+
+Cohen, J. (1968). Weighted kappa: Nominal scale agreement with provision for scaled disagreement or partial credit. *Psychological Bulletin, 70*(4), 213–220. https://doi.org/10.1037/h0026256
+
+Common Crawl. (2016). *News dataset available* [Blog post]. https://commoncrawl.org/blog/news-dataset-available
+
+Cross-Encoder. (n.d.). *nli-deberta-v3-base* [Model]. Hugging Face. https://huggingface.co/cross-encoder/nli-deberta-v3-base
+
+Dettmers, T., Pagnoni, A., Holtzman, A., & Zettlemoyer, L. (2023). *QLoRA: Efficient finetuning of quantized LLMs* (arXiv:2305.14314). arXiv. https://arxiv.org/abs/2305.14314
+
+Dhuliawala, S., Komeili, M., Xu, J., Raileanu, R., Li, X., Celikyilmaz, A., & Weston, J. (2024). Chain-of-verification reduces hallucination in large language models. In *Findings of the Association for Computational Linguistics: ACL 2024* (pp. 3563–3578). Association for Computational Linguistics. https://aclanthology.org/2024.findings-acl.212/
+
+Directive (EU) 2019/790 of the European Parliament and of the Council of 17 April 2019 on copyright and related rights in the Digital Single Market. (2019). *Official Journal of the European Union, L 130*, 92–125. http://data.europa.eu/eli/dir/2019/790/oj
+
+Efron, B., & Tibshirani, R. J. (1993). *An introduction to the bootstrap*. Chapman & Hall.
+
+Hamborg, F., Meuschke, N., Breitinger, C., & Gipp, B. (2017). news-please: A generic news crawler and extractor. In *Proceedings of the 15th International Symposium of Information Science* (pp. 218–223).
+
+He, P., Gao, J., & Chen, W. (2023). *DeBERTaV3: Improving DeBERTa using ELECTRA-style pre-training with gradient-disentangled embedding sharing* (arXiv:2111.09543). arXiv. https://arxiv.org/abs/2111.09543
+
+Hu, E. J., Shen, Y., Wallis, P., Allen-Zhu, Z., Li, Y., Wang, S., Wang, L., & Chen, W. (2021). *LoRA: Low-rank adaptation of large language models* (arXiv:2106.09685). arXiv. https://arxiv.org/abs/2106.09685
+
+IE University. (2026). *Group project: Advanced AI* [Unpublished course brief].
+
+Keskar, N. S., McCann, B., Varshney, L. R., Xiong, C., & Socher, R. (2019). *CTRL: A conditional transformer language model for controllable generation* (arXiv:1909.05858). arXiv. https://arxiv.org/abs/1909.05858
+
+Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N., Küttler, H., Lewis, M., Yih, W., Rocktäschel, T., Riedel, S., & Kiela, D. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. *Advances in Neural Information Processing Systems, 33*, 9459–9474.
+
+Lhoest, Q., Villanova del Moral, A., Jernite, Y., Thakur, A., von Platen, P., Patil, S., Chaumond, J., Drame, M., Plu, J., Tunstall, L., Davison, J., Šaško, M., Chhablani, G., Malik, B., Brandeis, S., Le Scao, T., Sanh, V., Xu, C., Patry, N., … Wolf, T. (2021). Datasets: A community library for natural language processing. In *Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing: System Demonstrations* (pp. 175–184). Association for Computational Linguistics.
+
+Madaan, A., Tandon, N., Gupta, P., Hallinan, S., Gao, L., Wiegreffe, S., Alon, U., Dziri, N., Prabhumoye, S., Yang, Y., Gupta, S., Majumder, B. P., Hermann, K., Welleck, S., Yazdanbakhsh, A., & Clark, P. (2023). *Self-Refine: Iterative refinement with self-feedback* (arXiv:2303.17651). arXiv. https://arxiv.org/abs/2303.17651
+
+Mangrulkar, S., Gugger, S., Debut, L., Belkada, Y., Paul, S., & Bossan, B. (2022). *PEFT: State-of-the-art parameter-efficient fine-tuning methods* (Version 0.22.0) [Computer software]. GitHub. https://github.com/huggingface/peft
+
+OpenAI. (n.d.). *Supervised fine-tuning* [API documentation]. Retrieved December 9, 2026, from https://developers.openai.com/api/docs/guides/supervised-fine-tuning
+
+Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V., Vanderplas, J., Passos, A., Cournapeau, D., Brucher, M., Perrot, M., & Duchesnay, É. (2011). Scikit-learn: Machine learning in Python. *Journal of Machine Learning Research, 12*, 2825–2830.
+
+Qwen Team. (2025a). *Qwen3-1.7B-Base* [Model]. Hugging Face. https://huggingface.co/Qwen/Qwen3-1.7B-Base
+
+Qwen Team. (2025b). *Qwen3 technical report* (arXiv:2505.09388). arXiv. https://arxiv.org/abs/2505.09388
+
+Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act). (2024). *Official Journal of the European Union*. http://data.europa.eu/eli/reg/2024/1689/oj
+
+Robertson, S., & Zaragoza, H. (2009). The probabilistic relevance framework: BM25 and beyond. *Foundations and Trends in Information Retrieval, 3*(4), 333–389. https://doi.org/10.1561/1500000019
+
+Shahroz, R., Tang, D., Li, P., Wang, K., & Chen, T. (2025). ORAL: Prompting your large-scale LoRAs via conditional recurrent diffusion. In *Findings of the Association for Computational Linguistics: EMNLP 2025* (pp. 1357–1370). Association for Computational Linguistics. https://aclanthology.org/2025.findings-emnlp.71/
+
+Wei, J., Wang, X., Schuurmans, D., Bosma, M., Ichter, B., Xia, F., Chi, E., Le, Q. V., & Zhou, D. (2022). Chain-of-thought prompting elicits reasoning in large language models. *Advances in Neural Information Processing Systems, 35*, 24824–24837.
+
+Weng, L. (2021, January 2). *Controllable neural text generation*. Lil'Log. https://lilianweng.github.io/posts/2021-01-02-controllable-text-generation/
+
+Wolf, T., Debut, L., Sanh, V., Chaumond, J., Delangue, C., Moi, A., Cistac, P., Rault, T., Louf, R., Funtowicz, M., Davison, J., Shleifer, S., von Platen, P., Ma, C., Jernite, Y., Plu, J., Xu, C., Le Scao, T., Gugger, S., … Rush, A. M. (2020). Transformers: State-of-the-art natural language processing. In *Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing: System Demonstrations* (pp. 38–45). Association for Computational Linguistics. https://doi.org/10.18653/v1/2020.emnlp-demos.6
+
+Yoo, J., & Shin, Y. (2025). Fair or framed? Political bias in news articles generated by LLMs. In *Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing* (pp. 16904–16930). Association for Computational Linguistics. https://aclanthology.org/2025.emnlp-main.856/
