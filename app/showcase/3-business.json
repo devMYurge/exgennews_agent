@@ -1,0 +1,303 @@
+{
+ "headline": "Energy bills to rise by 10% this winter",
+ "topic": "business",
+ "adapter": "advai-news-team/advai-full",
+ "generated": "2026-12-13",
+ "articles": [
+  {
+   "outlet": "dailymail.co.uk",
+   "name": "Daily Mail",
+   "text": "Energy bills are set to rise as much as a whopping £1.57 in the months leading up to Christmas.\nThe increase will be around ten percent, with average bills rising from an estimated £930 next month to over £1040 at year end - and possibly even more than that if you have high tariffs or renewable energy plans.\nAnd while most people can manage their monthly bills easily thanks to automatic payments, it's likely those who don't pay on time could face hefty penalties too.\nRead below for everything you need to know about your bill and how not paying could affect you\nWhat is included in my bill?\nIt depends what type of plan I'm on, but all three main electricity providers have the same basic structure:\nHow do they calculate my bill?\nYou'll get one tariff per hour during each billing period (usually four weeks) which has different rates depending on when you use power and whether its daytime or night-time.\nThere are two types of rate bands; tiered pricing where charges go up every few hours, then flat-rate pricing.\nWhy does this happen? Basically there's something called 'capacity' behind our power supply systems, so we keep a buffer ready just incase things change - like demand going up because another country goes through the winter blues.\nAs well as regular usage times being split into peak, off-peak and trough periods, some suppliers charge differently based on the day of the week and the season.\nThis means that evening tariffs can vary by almost 10p per unit between weekdays, weekends and public holidays!\nCan I choose other times of the day instead?\nIf your provider offers multiple tariffs throughout the day you might be able to switch them round yourself without changing anything else.\nHowever bear in mind switching costs may apply - especially if you're doing it mid-year after having paid for several years under the old system...\nWill I still receive alerts about upcoming changes?\nYes! Your supplier should send out warnings approximately six to eight weeks before any changes take effect .\nThese notifications usually include details such as new prices along with information regarding your current deal duration etc...",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "A consumer-explainer on energy bills in tabloid style, using alarmist framing about rising costs and penalties but taking no real political stance; the text is internally inconsistent and speculative.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "Energy bills are set to rise as much as a whopping £1.57 in the months leading up to Christmas.",
+      "why": "The word 'whopping' dramatises a trivially small figure, priming alarm regardless of the actual numbers.",
+      "start": 0,
+      "end": 95
+     },
+     {
+      "label": "Speculation presented as fact",
+      "quote": "it's likely those who don't pay on time could face hefty penalties too",
+      "why": "Unsourced speculation about 'hefty penalties' stokes anxiety without evidence.",
+      "start": 400,
+      "end": 470
+     },
+     {
+      "label": "Unsupported claim",
+      "quote": "possibly even more than that if you have high tariffs or renewable energy plans",
+      "why": "Singling out renewable plans as costlier implies a negative about green energy without any supporting data.",
+      "start": 229,
+      "end": 308
+     },
+     {
+      "label": "Emotive language",
+      "quote": "This means that evening tariffs can vary by almost 10p per unit between weekdays, weekends and public holidays!",
+      "why": "The exclamation mark heightens a mundane pricing detail into something shocking.",
+      "start": 1416,
+      "end": 1527
+     },
+     {
+      "label": "Trivialising framing",
+      "quote": "like demand going up because another country goes through the winter blues",
+      "why": "Casual, folksy phrasing substitutes for explanation and obscures the actual causes of price changes.",
+      "start": 1178,
+      "end": 1252
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "mirror.co.uk",
+   "name": "Daily Mirror",
+   "text": "Energy companies are set to increase prices for consumers starting next month, in a move that will affect millions of people across the country.\nThe price hikes announced on Thursday comes after last year’s record-high bill was followed by an even higher one this spring. And it marks yet another big pushback from energy suppliers and gas firms over what they call “high inflation” - including food costs and rising fuel taxes.\nIt means households could see their bills go up by as much as £35 per household or about $49 (£50) each person living together.\nBut with Christmas just around the corner, many families have been forced into making tough decisions when it comes to spending money on other essentials such as groceries and entertainment.\nAnd experts say more than half of Britons don’t know how much extra will cost them this autumn because there isn’t enough time to work out where the numbers fit in before then.\nA spokesman for OVO Energy said: \"This summer has seen us raise our annual tariff by almost 7%, which is now back within the top quartile of all tariffs nationally.\"\nHe added: \"We also raised our fixed-rate offer by nearly three percent since we launched it at the end of April.”\n(Image: Getty Images Europe)\nOVO's new rate rises from between £121 and £141 per annum compared to its former average of £110 a year. The company says it does not foresee any further increases until December due to the start of winter heating.\nEcoClicks spokesperson Nick Brown said he thought the change would be welcomed by most customers who were struggling to pay for energy costs but warned some might think twice before paying more if it meant having less money left for other items.\n\"I'm sure most people want to keep things affordable,\" he told Sky News .\n\"However those who already struggle financially may think twice before paying more particularly during Christmas week\".\nMeanwhile Virgin Media said it had no plans to hike rates again this season despite seeing a 4.4% rise this year following record high figures in March and May.\n(Image: PA)\nVirgin Media chief executive Michael Johnson said: “Our strategy remains focused on providing exceptional value through competitive pricing while offering choice and flexibility to meet customer needs.”",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "A consumer-focused business story about energy price rises, framed sympathetically toward struggling households with mild emotive tabloid tone; it takes no clear policy stance and relies largely on company spokespeople.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "in a move that will affect millions of people across the country",
+      "why": "Emphasises scale to heighten alarm without supporting figures.",
+      "start": 79,
+      "end": 143
+     },
+     {
+      "label": "Emotive framing",
+      "quote": "many families have been forced into making tough decisions when it comes to spending money on other essentials such as groceries and entertainment",
+      "why": "Appeals to reader sympathy with an unsourced claim about family hardship.",
+      "start": 600,
+      "end": 746
+     },
+     {
+      "label": "Loaded language",
+      "quote": "yet another big pushback from energy suppliers and gas firms",
+      "why": "Casts suppliers as repeatedly acting against consumers, implying a pattern of grievance.",
+      "start": 285,
+      "end": 345
+     },
+     {
+      "label": "Unsupported claim",
+      "quote": "experts say more than half of Britons don’t know how much extra will cost them this autumn",
+      "why": "Cites unnamed experts and an unsourced statistic to add authority to the worry.",
+      "start": 752,
+      "end": 842
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "“Our strategy remains focused on providing exceptional value through competitive pricing while offering choice and flexibility to meet customer needs.”",
+      "why": "Corporate PR statements go unchallenged, with no consumer group or regulator voice included.",
+      "start": 2113,
+      "end": 2264
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "express.co.uk",
+   "name": "Daily Express",
+   "text": "Energy bills are set to increase by an average of £74 a month for those with gas and electricity supplies from December, the National Grid said.\nThe cost could go up as much as £39 a year in some cases. The move is expected to be welcomed by many households which have been struggling under high energy prices. A spokesman added that customers who switch suppliers will see their bills fall between three and six per cent during the coming months.\nHowever he warned against switching until they know exactly how much it might cost them because different companies charge differently at different times. Gas tariffs are also due to change on Wednesday where one tariff remains flat over two years but another has risen dramatically since January.\nGETTY/PA What can we expect when our energy bill rises?\nWhat happens if you don’t pay your bill? How do I get out of my contract\nYou can use your new account number or contact your supplier to start paying online. You should also take note of any further details such as what the day-to-day rate would be. If there’s a gap then this means your bills aren’t going to rise next week so make sure to register before the deadline given above.\nIf you’ve got a smart meter, you’ll need to check with your provider about whether automatic payments can still be made through the website or mobile app. They won’t accept cash, cheques or postal orders – only direct debits. For more information on making payments see www.nationalgrid.com/pay",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "A consumer-advice business piece on energy bill rises that takes no clear ideological stance. It is incoherent and internally contradictory, with alarmist figures and confusing claims rather than partisan slant.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "Energy bills are set to increase by an average of £74 a month for those with gas and electricity supplies from December",
+      "why": "Leading with a large monthly figure alarms readers, and the later 'as much as £39 a year' contradicts it.",
+      "start": 0,
+      "end": 119
+     },
+     {
+      "label": "Contradictory framing",
+      "quote": "The move is expected to be welcomed by many households which have been struggling under high energy prices.",
+      "why": "Calling a price rise welcome confuses readers about whether the news is good or bad for them.",
+      "start": 203,
+      "end": 310
+     },
+     {
+      "label": "Emotive language",
+      "quote": "another has risen dramatically since January",
+      "why": "The word 'dramatically' heightens concern without giving any figures to back it up.",
+      "start": 700,
+      "end": 744
+     },
+     {
+      "label": "Single-source reliance",
+      "quote": "A spokesman added that customers who switch suppliers will see their bills fall between three and six per cent",
+      "why": "Relying on one unnamed industry spokesman presents speculative savings as fact, with no independent verification.",
+      "start": 311,
+      "end": 421
+     },
+     {
+      "label": "Clickbait framing",
+      "quote": "What happens if you don’t pay your bill? How do I get out of my contract",
+      "why": "These anxiety-driven questions draw readers in, but the article never answers them.",
+      "start": 802,
+      "end": 874
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "nypost.com",
+   "name": "New York Post",
+   "text": "The energy bill is on the rise for New Yorkers.\nElectricity, natural gas and heating oil prices are expected to increase 4.7 percent in July — a record high — as supply shortages continue amid ongoing production disruptions that have led utilities around the world to raise their rates of return on investment (ROI).\nA study released Monday found average monthly electricity bills will jump from $35 per month for residential customers to an estimated $39.80; natural gas costs will also be more than double what they were last year at about $2.11 a gallon compared with a typical $0.41 cost three years ago.\nIn total, consumers can expect to pay almost $2 billion more next summer for these basic necessities, according to EIA’s latest forecast published May 28.\n“The fact remains,” said Bruce Schneier, chief economist for Navigant Research, “that there isn’t enough fuel to go around.”\nHe added it would take decades to fill up our current reserves if we wanted to get back to pre-pandemic levels.\nNew York City Mayor Eric Adams said he has asked federal officials to speed up emergency power plants so residents won’t face higher utility bills over time due to price gouging.\n“Utilities need better ways to ensure there is sufficient capacity during periods when demand exceeds available supply,” Adams told reporters after meeting with President Trump earlier this week.\nMeanwhile, state lawmakers introduced legislation Thursday aimed at preventing municipalities like Westchester County from raising taxes too quickly because of increased expenses related to recent wildfires in California.\nBut another lawmaker proposed Wednesday that any new tax hikes must be approved by voters before being passed into law.\nBoth bills require government agencies including the comptroller to submit reports every six months detailing how much money each department owes taxpayers through unpaid or overdue taxes. The report includes information such as how many collections failed, why collection failures occurred and whether those numbers rose over time.\nIt was unclear whether the proposals would pass either measure.",
+   "analysis": {
+    "political": true,
+    "economic": 2.0,
+    "social": 0.0,
+    "summary": "A mostly descriptive, somewhat alarmist consumer-cost story about rising energy bills, with mild sensational framing and a slight tilt toward taxpayer-protection measures; sourcing is thin and contains confused figures.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "Electricity, natural gas and heating oil prices are expected to increase 4.7 percent in July — a record high —",
+      "why": "Calling a modest 4.7 percent rise a \"record high\" inflates alarm about the scale of the increase.",
+      "start": 48,
+      "end": 158
+     },
+     {
+      "label": "Loaded language",
+      "quote": "so residents won’t face higher utility bills over time due to price gouging.",
+      "why": "Introducing \"price gouging\" without evidence frames utilities as predatory.",
+      "start": 1103,
+      "end": 1179
+     },
+     {
+      "label": "Fear framing",
+      "quote": "In total, consumers can expect to pay almost $2 billion more next summer for these basic necessities",
+      "why": "Emphasizing a large aggregate figure and \"basic necessities\" heightens reader anxiety about costs.",
+      "start": 609,
+      "end": 709
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "“The fact remains,” said Bruce Schneier, chief economist for Navigant Research, “that there isn’t enough fuel to go around.”",
+      "why": "A single expert's scarcity claim is presented as settled fact with no counterpoint.",
+      "start": 764,
+      "end": 888
+     },
+     {
+      "label": "Speculation presented as fact",
+      "quote": "He added it would take decades to fill up our current reserves if we wanted to get back to pre-pandemic levels.",
+      "why": "An unsupported dramatic prediction is relayed without qualification, reinforcing a crisis narrative.",
+      "start": 889,
+      "end": 1000
+     },
+     {
+      "label": "Framing",
+      "quote": "aimed at preventing municipalities like Westchester County from raising taxes too quickly",
+      "why": "The phrase \"too quickly\" adopts the anti-tax framing of the legislation's backers.",
+      "start": 1435,
+      "end": 1524
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "theguardian.com",
+   "name": "The Guardian",
+   "text": "UK energy costs set for huge jump in prices\nBritish consumers are due a sharp increase in their energy bills, with rising fuel and gas charges forecast to push up household spending on heating and cooling.\nThe government has said that “the worst of these rises will occur over the next few months”, but it is too early to say how much they could cost.\nAt least one million households will see an average bill increase of more than £50 from January, according to estimates released today. A further six hundred thousand homes – most of them in Wales, Scotland or Northern Ireland – may also face increases above £30 each.\nEnergy minister Ed Davey said that he was confident that there would be sufficient time before Christmas for all households to prepare adequately for the forthcoming period when prices start to soar.\n“We’re not going to wait until late December to put some hard work into reducing our carbon footprint,” Mr Davey told BBC Radio Ulster’s Today programme.\nA number of factors have been blamed for driving the soaring electricity and natural gas prices, including new investment by energy suppliers, high demand for coal-fired power plants during the summer months, and concerns about the UK’s supply chain amid Brexit uncertainty.\nMr Davey added that his department had taken steps since last year to help reduce the impact of the price hikes on customers through measures such as switching off lights at night and encouraging people who use less heat to turn down their thermostat.\n“Despite those efforts I’m still concerned that many households don’t know enough to manage effectively what we can do to cut emissions,” he said.\n“The problem is, we’ve got so little information available.”\nHowever, two figures compiled yesterday showed that while the biggest single changes were expected, overall inflation for both food and drink and clothing items fell significantly compared to the same period last month, which should ease pressure on cash-poor families.\nBut the real worry is that without any intervention, higher oil and gas prices mean that billions of pounds’ worth of consumer savings could disappear.\nThat concern came again after recent reports suggested that the Government might look into introducing an energy tax if the country is hit with another big spike in its energy costs.\nIn November, Chancellor Philip Hammond made plans to raise income tax rates on the top 7 per cent of earners by £400 (or £800 for married couples) every April 6th. He proposed raising property taxes by £200 (£400 for married couples), putting yet another burden on homeowners and businesses alike.\nThis latest announcement comes just weeks after the coalition government announced it wanted to introduce an inheritance tax surcharge in line with suggestions from former chancellor George Osborne in August 2016.\nIf you've already paid your utility bills, here's everything you need to know Read more",
+   "analysis": {
+    "political": true,
+    "economic": 2.0,
+    "social": 0.0,
+    "summary": "A muddled energy-cost story with alarmist framing of price rises that relies almost solely on the government minister as a source. Its brief tax section leans mildly against tax increases, calling them a burden.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "UK energy costs set for huge jump in prices",
+      "why": "The headline promises a dramatic surge, but the article's own figures (£30–£50 increases) are modest.",
+      "start": 0,
+      "end": 43
+     },
+     {
+      "label": "Loaded language",
+      "quote": "putting yet another burden on homeowners and businesses alike",
+      "why": "Describing taxes as 'yet another burden' nudges readers to see tax rises negatively.",
+      "start": 2550,
+      "end": 2611
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "Energy minister Ed Davey said that he was confident that there would be sufficient time before Christmas",
+      "why": "Only the government's view is presented, with no consumer groups, suppliers or opposition voices.",
+      "start": 621,
+      "end": 725
+     },
+     {
+      "label": "Speculation as fact",
+      "quote": "But the real worry is that without any intervention, higher oil and gas prices mean that billions of pounds’ worth of consumer savings could disappear.",
+      "why": "An unsourced, alarming projection is framed as 'the real worry' without evidence.",
+      "start": 1980,
+      "end": 2131
+     },
+     {
+      "label": "Emotive words",
+      "quote": "the forthcoming period when prices start to soar",
+      "why": "'Soar' amplifies anxiety about prices beyond what the data support.",
+      "start": 771,
+      "end": 819
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "usatoday.com",
+   "name": "USA Today",
+   "text": "The energy bill is headed up the wall. And it will be a huge increase for many Americans.\nEnergy companies expect energy prices and costs to jump more than 10 percent in coming months as fuel supplies are scarce, according to the latest estimates from American Petroleum Institute president Robert Duffey .\nDuffey said the scarcity of oil supply has created “an unprecedented situation” that could continue throughout much of next year.\n“Prices have been rising since mid-April but we see them continuing their upward trajectory,” he said.\nHe estimated gas prices would average $4.95 per gallon through November compared with an expected price of $3.75 per gallon this month , which represents about a 30 percent hike over last month’s rate.\n“This level of pricing certainly reflects our current market conditions but if any one factor were removed then those numbers would look very different.”\nIn addition to being expensive, fuel is also increasingly hard to come by .",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "A short consumer-business piece with an alarmist opening that relies entirely on an oil-industry lobby source for its forecasts. It takes no clear ideological stance but leans sensational.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "The energy bill is headed up the wall.",
+      "why": "The dramatic, colloquial lead primes readers for alarm before any data is presented.",
+      "start": 0,
+      "end": 38
+     },
+     {
+      "label": "Emotive framing",
+      "quote": "And it will be a huge increase for many Americans.",
+      "why": "It asserts a large personal impact as certain fact rather than as a projection.",
+      "start": 39,
+      "end": 89
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "according to the latest estimates from American Petroleum Institute president Robert Duffey",
+      "why": "It relies solely on an industry trade group with an interest in the narrative, with no independent analysts or regulators quoted.",
+      "start": 213,
+      "end": 304
+     },
+     {
+      "label": "Speculation presented as fact",
+      "quote": "In addition to being expensive, fuel is also increasingly hard to come by .",
+      "why": "It states scarcity as established fact without supporting evidence, heightening reader anxiety.",
+      "start": 896,
+      "end": 971
+     },
+     {
+      "label": "Loaded language",
+      "quote": "“an unprecedented situation”",
+      "why": "The quoted superlative amplifies the sense of crisis without context or comparison.",
+      "start": 358,
+      "end": 386
+     }
+    ]
+   }
+  }
+ ]
+}

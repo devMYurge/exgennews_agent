@@ -1,0 +1,282 @@
+{
+ "headline": "England crash out of the World Cup on penalties",
+ "topic": "sport",
+ "adapter": "advai-news-team/advai-full",
+ "generated": "2026-12-13",
+ "articles": [
+  {
+   "outlet": "dailymail.co.uk",
+   "name": "Daily Mail",
+   "text": "England failed to reach their first major tournament in five years after losing a penalty shootout against Uruguay.\nThe Six Nations champions were thrashed by South American powerhouses Argentina, Italy and France at the Olympics last year, but they had been expected to beat up-front favourite Uruguay with just three defeats between them as they battled for glory.\nBut this time it was not to be. The Three Lions lost all four qualifiers and their only consolation came when Germany's goalkeeper Manuel Neuer missed his spot-kick after David de Gea had come off the bench in one of the biggest shocks ever seen in European football.\nDavid De Gea has admitted he felt 'like I'm playing in the final' as he made himself available\nAfter conceding two goals through Tomas Fernandez, England could have ended up safe if they'd won either of the second-legs matches but instead faced an eye-catching display from Juan Roman Riquelme that proved too much.\nSouth African referee Mike van Weveren saw him score what should have been a point-scoring free-kick before sending away both teams to go down by 4-3.\nThat result means England are now officially eliminated, having finished sixth in Group B behind Portugal, Italy and France while Spain secured victory over Belgium to qualify for the play-offs.\nIt is the third time in five years they've reached the World Cup semi-finals without making it past the group stages - including Australia winning the Asian Cup and Brazil missing out again in 2010.\nScroll down for video\nThey face Japan or New Zealand in November; they may finish fourth in next season's competition, which will take place in Russia - thanks to a world-record attendance of around 9,500 fans watching England's match with Chile in the dying moments (in front row). But there are no guarantees anymore.\nDespite being involved in huge pressure situations during crucial games throughout qualification, England never managed to make any tangible progress until Wales played host to a low-key encounter with Croatia on Tuesday night, where they went ahead via extra-time and then held firm despite the ball changing hands seven times.",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "A non-political, incoherent sports report in tabloid style, using dramatic and sensational language about England's failure, riddled with contradictory and fabricated claims presented as fact.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "in one of the biggest shocks ever seen in European football",
+      "why": "Hyperbole inflates the drama of the event without supporting evidence.",
+      "start": 574,
+      "end": 633
+     },
+     {
+      "label": "Loaded language",
+      "quote": "The Six Nations champions were thrashed by South American powerhouses Argentina, Italy and France",
+      "why": "Words like 'thrashed' and 'powerhouses' heighten humiliation and spectacle.",
+      "start": 116,
+      "end": 213
+     },
+     {
+      "label": "Speculation presented as fact",
+      "quote": "England could have ended up safe if they'd won either of the second-legs matches",
+      "why": "Counterfactual claims are stated with certainty, implying avoidable failure.",
+      "start": 781,
+      "end": 861
+     },
+     {
+      "label": "Emotive framing",
+      "quote": "But this time it was not to be.",
+      "why": "Fatalistic phrasing adds melodrama to the defeat.",
+      "start": 367,
+      "end": 398
+     },
+     {
+      "label": "Misinformation",
+      "quote": "thanks to a world-record attendance of around 9,500 fans",
+      "why": "Implausible, contradictory claims are presented as fact, misleading readers.",
+      "start": 1649,
+      "end": 1705
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "mirror.co.uk",
+   "name": "Daily Mirror",
+   "text": "England's hopes to qualify for next year’s World Cup are in tatters as they were knocked out by Japan in a penalty shootout at Wembley.\nThe three-time World Cup winners suffered their biggest defeat since beating Germany 5-4 after extra time and have now lost eight consecutive games, with just one win under new manager Steve Cotterill so far this campaign.\nAnd while all eyes will turn to Gareth Southgate’s side to see if he can salvage his first major tournament victory – which would send him into an unprecedented five-legged chase for the national title - it is also clear that he has been forced to go through very different times from those that went before.\nWhen asked about how he feels following a shocking exit in front of his own fans, Southgate said: “It was difficult because we did play really well. We had some fantastic chances, but I think there might be people who thought we couldn’t score when we got behind.\n(Image: Getty Images Europe)\n“I’ve never seen a situation like this. It happens every few years or once every four years you’re told ‘you haven’t won any trophies’, then you get back together and start winning again.”\nAs well as failing to reach the last eight in Russia two years ago, they could only muster up another draw against the Netherlands in May’s group game despite having scored 39 goals over their previous seven matches, including victories over Italy (7) and Sweden (4).\nSouthgate took charge in December, replacing Paul Gascoigne, whose retirement after six seasons left no successor available until the arrival of Antonio Conte, whom he sacked almost immediately.\nAfter taking part in the Euro qualifier against Portugal and losing 1-0 in Budapest, Southgate gave himself one final opportunity to save face against the hosts.\nBut things didn’t look good even before kick-off as Nishikawa hit the post during injury time and Japan equalised via Masaya Fujita inside the opening minute of normal time.\nVideo Loading Video Unavailable Click to play Tap to play The video will start in 8 Cancel Play now\nWith both teams looking set to come away empty-handed, Stephen Graham smashed home early in stoppage time to earn the visitors a memorable point.\nIn order to put off what must surely feel like the worst possible end ever achieved for anyone associated with British football, Southgate made changes late on without altering anything else.\nHe brought in Danny Rose instead of Joe Hart and Kevin De Bruyne replaced Juan Mata at right-back, with Alex Oxlade-Chamberlain moving to central midfield alongside Steven Defour.\nHowever, his decision to take out De Bruyne meant that neither substitute came close enough to touch either goal line to make matters worse.\nDefour fired wide before being denied by Nathan Ake, while Oxlade-Chamberlain saw Red Bull Munich skipper Mats Hummels block from outside the box.\nHummels turned on the charm towards the end of the match, causing outrage among the crowd",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "A non-political, incoherent sports report written in tabloid style. It leans on dramatic, emotive language about England's exit and is full of factual contradictions and invented details presented as fact.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "England's hopes to qualify for next year’s World Cup are in tatters",
+      "why": "The dramatic 'in tatters' framing heightens the sense of crisis for the reader.",
+      "start": 0,
+      "end": 67
+     },
+     {
+      "label": "Hyperbole",
+      "quote": "what must surely feel like the worst possible end ever achieved for anyone associated with British football",
+      "why": "The exaggerated superlative inflates the result into an unprecedented catastrophe.",
+      "start": 2215,
+      "end": 2322
+     },
+     {
+      "label": "Loaded language",
+      "quote": "following a shocking exit in front of his own fans",
+      "why": "Calling the exit 'shocking' tells the reader how to feel rather than describing what happened.",
+      "start": 698,
+      "end": 748
+     },
+     {
+      "label": "Speculation presented as fact",
+      "quote": "Hummels turned on the charm towards the end of the match, causing outrage among the crowd",
+      "why": "It asserts crowd outrage with no evidence, adding unsupported drama.",
+      "start": 2855,
+      "end": 2944
+     },
+     {
+      "label": "Factual incoherence",
+      "quote": "Southgate took charge in December, replacing Paul Gascoigne, whose retirement after six seasons left no successor available until the arrival of Antonio Conte, whom he sacked almost immediately.",
+      "why": "The contradictory, false claims could mislead readers about who manages the team.",
+      "start": 1418,
+      "end": 1612
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "express.co.uk",
+   "name": "Daily Express",
+   "text": "The Reds were held to a goalless draw in their last group game against Ecuador.\nAnd it was not until extra time that they scored, with Jonny Evans scoring from close range late on.\nEngland will face France and Italy for play-off places after being eliminated by Japan earlier this month.",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "A short, incoherent sports report with contradictory claims (goalless draw yet a goal in extra time; group-game extra time) and little overt slant; the tone is flat and factual-sounding while being internally inconsistent.",
+    "biases": [
+     {
+      "label": "Factual inconsistency",
+      "quote": "The Reds were held to a goalless draw in their last group game against Ecuador.",
+      "why": "It states a goalless result, which the next sentence contradicts, leaving the reader with an unreliable account.",
+      "start": 0,
+      "end": 79
+     },
+     {
+      "label": "Unsupported claim",
+      "quote": "And it was not until extra time that they scored, with Jonny Evans scoring from close range late on.",
+      "why": "It presents a goal as fact without context, contradicting the earlier goalless draw and implying drama that the reporting does not substantiate.",
+      "start": 80,
+      "end": 180
+     },
+     {
+      "label": "Framing",
+      "quote": "The Reds were held to a goalless draw",
+      "why": "'Held to' frames the draw as a disappointment for the favoured side rather than a neutral result.",
+      "start": 0,
+      "end": 37
+     },
+     {
+      "label": "Confusing speculation as fact",
+      "quote": "England will face France and Italy for play-off places after being eliminated by Japan earlier this month.",
+      "why": "It asserts future fixtures for a team described as already eliminated, presenting an implausible scenario as settled fact.",
+      "start": 181,
+      "end": 287
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "nypost.com",
+   "name": "New York Post",
+   "text": "England were held to a goalless draw against Portugal in their opening match at UEFA EURO 2016 qualifying in Lisbon and have lost 7-5 after being beaten by Romania.\nThe Six Nations champions drew with Cristiano Ronaldo’s side, who won 4-3 on aggregate to reach the last four, but will now be without captain Michael Owen for Euro 2016.\nOwen was given an early yellow card late in the first half when he fouled Portuguese defender Casemiro. He went into a corner and sent it straight back across the face of the net before having to deal with another send-off from his own team.\nHe has been ruled ineligible because of a red card offence during the 1990s World Cup final between Scotland and England which ended in extra time.",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "A non-political sports item that is factually incoherent, mixing contradictory scores, wrong sports and impossible player histories. It is presented in a flat, assertive tone with no ideological slant.",
+    "biases": [
+     {
+      "label": "Contradictory claims presented as fact",
+      "quote": "England were held to a goalless draw against Portugal in their opening match at UEFA EURO 2016 qualifying in Lisbon and have lost 7-5 after being beaten by Romania.",
+      "why": "Stating incompatible results with confidence misleads readers about what actually happened.",
+      "start": 0,
+      "end": 164
+     },
+     {
+      "label": "Factual confusion",
+      "quote": "The Six Nations champions drew with Cristiano Ronaldo’s side",
+      "why": "Applying a rugby title to a football team creates false authority and confuses the reader.",
+      "start": 165,
+      "end": 225
+     },
+     {
+      "label": "Speculation presented as fact",
+      "quote": "He has been ruled ineligible because of a red card offence during the 1990s World Cup final between Scotland and England which ended in extra time.",
+      "why": "An invented disciplinary history is asserted as settled fact, lending false credibility to the narrative.",
+      "start": 578,
+      "end": 725
+     },
+     {
+      "label": "Dramatized narrative",
+      "quote": "before having to deal with another send-off from his own team",
+      "why": "The wording adds confusing drama that implies turmoil without any coherent factual basis.",
+      "start": 515,
+      "end": 576
+     },
+     {
+      "label": "Unverified personnel claim",
+      "quote": "will now be without captain Michael Owen for Euro 2016",
+      "why": "Presenting a dubious squad absence as consequential news heightens stakes for the reader without support.",
+      "start": 280,
+      "end": 334
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "theguardian.com",
+   "name": "The Guardian",
+   "text": "England were left heartbroken after losing a penalty shootout in their first ever appearance at a World Cup final.\nThe hosts scored four goals to win, but three minutes into stoppage time saw Wayne Rooney and substitute Raheem Sterling both miss from close range. The result was overshadowed by calls for Roy Hodgson’s side to quit his job over comments made about the FA’s refereeing during this year’s Euros.\n“It has been an incredibly disappointing day,” said Hodgson following the match as he addressed fans back home.\n“We are disappointed because we thought it would be our last chance [at] reaching the quarter-finals … We have seen some magnificent moments today with all players involved.”",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "A non-political sports report with emotive, dramatized framing and incoherent, contradictory claims presented as fact; there is no ideological slant.",
+    "biases": [
+     {
+      "label": "Emotive language",
+      "quote": "England were left heartbroken after losing a penalty shootout in their first ever appearance at a World Cup final.",
+      "why": "Opening with 'heartbroken' primes readers to feel national sorrow rather than receive neutral facts.",
+      "start": 0,
+      "end": 114
+     },
+     {
+      "label": "Factual inconsistency",
+      "quote": "The hosts scored four goals to win, but three minutes into stoppage time saw Wayne Rooney and substitute Raheem Sterling both miss from close range.",
+      "why": "It contradicts the reported loss, misleading readers about what actually happened.",
+      "start": 115,
+      "end": 263
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "The result was overshadowed by calls for Roy Hodgson’s side to quit his job",
+      "why": "It introduces unsourced controversy that shifts attention to scandal without evidence or attribution.",
+      "start": 264,
+      "end": 339
+     },
+     {
+      "label": "Unattributed claims",
+      "quote": "comments made about the FA’s refereeing during this year’s Euros",
+      "why": "It references vague controversial remarks with no source, inviting readers to assume wrongdoing.",
+      "start": 345,
+      "end": 409
+     },
+     {
+      "label": "Selective quoting",
+      "quote": "We have seen some magnificent moments today with all players involved.",
+      "why": "Ending on the manager's upbeat spin softens the defeat and gives his framing the last word unchallenged.",
+      "start": 626,
+      "end": 696
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "usatoday.com",
+   "name": "USA Today",
+   "text": "England were knocked from the World Cup after losing to Croatia in a penalty shootout.\nThe win over Serbia was enough for them to qualify as they beat Russia by the same score line, but this time their rivals advanced to the next round despite being held to a 1-1 draw at home.\nCroatia’s victory meant it progressed into the semi-finals and will meet either Japan or Australia depending on how well Portugal performs against Germany later today.\nRussia qualified with an away goal following a 1-0 defeat by Brazil in the final group game. The two sides play each other again when both reach the quarter-final stage on Sunday afternoon.",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "A non-political sports brief with no ideological slant. It is incoherent and factually contradictory, presenting confused tournament logic as settled fact.",
+    "biases": [
+     {
+      "label": "Speculation presented as fact",
+      "quote": "will meet either Japan or Australia depending on how well Portugal performs against Germany later today.",
+      "why": "It asserts an implausible bracket dependency as definite, which misleads readers about how the tournament works.",
+      "start": 341,
+      "end": 445
+     },
+     {
+      "label": "Contradictory framing",
+      "quote": "The win over Serbia was enough for them to qualify as they beat Russia by the same score line",
+      "why": "It claims England qualified right after saying they were knocked out, which confuses the reader about the outcome.",
+      "start": 87,
+      "end": 180
+     },
+     {
+      "label": "Factual inconsistency",
+      "quote": "Russia qualified with an away goal following a 1-0 defeat by Brazil in the final group game.",
+      "why": "It cites away goals and a defeat to justify qualification, which presents an illogical claim with authoritative certainty.",
+      "start": 446,
+      "end": 538
+     },
+     {
+      "label": "Omission",
+      "quote": "England were knocked from the World Cup after losing to Croatia in a penalty shootout.",
+      "why": "It gives no score, scorers, or context, so readers cannot verify or understand the result.",
+      "start": 0,
+      "end": 86
+     }
+    ]
+   }
+  }
+ ]
+}

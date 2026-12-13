@@ -1,0 +1,310 @@
+{
+ "headline": "Government announces rise in fuel duty",
+ "topic": "politics",
+ "adapter": "advai-news-team/advai-full",
+ "generated": "2026-12-13",
+ "articles": [
+  {
+   "outlet": "dailymail.co.uk",
+   "name": "Daily Mail",
+   "text": "The government has announced an increase to the basic rate of fuel duty.\nIt is expected that motorists will see a bill for petrol and diesel cars go up by three pence per litre from April 1st next year, according to The Daily Telegraph.\nThe move follows concerns about energy security - which prompted Prime Minister Theresa May's controversial decision to raise taxes on alcohol sales at this time last year.\nThis week's announcement was made as part of another tax shift aimed at helping households save money.\nA new £5,000 minimum income threshold is set for families. A family with incomes below this level would be exempt from paying council tax if they have their own home or rent privately owned property.\nCouncils must also introduce 'localism' measures such as charging more for local services.",
+   "analysis": {
+    "political": true,
+    "economic": -1.0,
+    "social": 0.0,
+    "summary": "A short, largely neutral-toned report on tax changes, with mild negative framing of government decisions ('controversial') and confusing, unsupported causal links. It leans slightly toward a motorist-burden angle but takes little explicit stance.",
+    "biases": [
+     {
+      "label": "Loaded language",
+      "quote": "Prime Minister Theresa May's controversial decision to raise taxes on alcohol sales",
+      "why": "Labelling the decision 'controversial' without explanation primes readers to view the government's tax policy negatively.",
+      "start": 302,
+      "end": 385
+     },
+     {
+      "label": "Framing",
+      "quote": "motorists will see a bill for petrol and diesel cars go up by three pence per litre",
+      "why": "Centres the story on the cost to drivers, emphasising the burden rather than the policy rationale.",
+      "start": 93,
+      "end": 176
+     },
+     {
+      "label": "Unsupported causal claim",
+      "quote": "The move follows concerns about energy security",
+      "why": "Asserts a motive for the duty rise without sourcing, presenting speculation as fact.",
+      "start": 237,
+      "end": 284
+     },
+     {
+      "label": "Contradictory framing",
+      "quote": "This week's announcement was made as part of another tax shift aimed at helping households save money.",
+      "why": "Pairing a tax increase with a claim of helping households save repeats government spin uncritically.",
+      "start": 410,
+      "end": 512
+     },
+     {
+      "label": "Single sourcing",
+      "quote": "according to The Daily Telegraph",
+      "why": "Relies on one secondary outlet with no official or opposing voices, limiting the reader's ability to assess the claims.",
+      "start": 203,
+      "end": 235
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "mirror.co.uk",
+   "name": "Daily Mirror",
+   "text": "The government has announced a \"significant\" increase in the amount of tax that motorists will pay for petrol and diesel.\nIt comes after MPs have backed an amendment to cut £5 billion from the Department of Energy's budget by bringing it into line with other departments, which is one reason why Theresa May chose not to address the issue at her first meeting as Prime Minister on Thursday evening .\nA spokesperson said: “For many years we've seen huge rises in the cost of living. In this year alone inflation reached its highest level since the war ended.\"\n(Image: Getty)\n(Image: REUTERS)\nBut Chancellor Philip Hammond had earlier told politicians he would be considering raising road taxes due to rising costs including building materials.\nHe also revealed how much money was currently going missing from Britain’s economy each year because of fuel duty.\n(Image: PA)\nThe government has announced a significant increase in the amount of tax that motorists will pay for petrol and diesel\nMr Hammond admitted there were problems around fuel duties but said he didn’t think they needed fixing now - instead saying they should wait until after next month when ministers are back together again.\nAnd while Mr Hammond did say the current figures weren't accurate enough, he acknowledged his own team would do more research before making any final decisions about what changes need to be made.\nWhen asked if any changes could help struggling motorists affected by high fuel prices or low income families, he replied: “I don’t know the details.”\nWhat does 'super' mean? And how can I tell if my car gets superfast?\nAre all cars getting faster than ever thanks to carbon fibre body panels and lighter wheels?\nHow long will the new BMW i4 take to get here?",
+   "analysis": {
+    "political": true,
+    "economic": -3.0,
+    "social": 0.0,
+    "summary": "Incoherent tabloid-style piece framing a fuel tax rise as a burden on ordinary motorists, portraying the Tory Chancellor as evasive and out of touch. Mild populist, cost-of-living slant against the government.",
+    "biases": [
+     {
+      "label": "Scare quotes",
+      "quote": "The government has announced a \"significant\" increase in the amount of tax that motorists will pay for petrol and diesel.",
+      "why": "Quoting \"significant\" while leading with the tax hike primes readers to see the policy as a heavy burden.",
+      "start": 0,
+      "end": 121
+     },
+     {
+      "label": "Unflattering framing",
+      "quote": "When asked if any changes could help struggling motorists affected by high fuel prices or low income families, he replied: “I don’t know the details.”",
+      "why": "Ending on this quote makes the Chancellor appear indifferent to struggling households.",
+      "start": 1389,
+      "end": 1539
+     },
+     {
+      "label": "Emotive language",
+      "quote": "struggling motorists",
+      "why": "Sympathetic wording casts motorists as victims of government policy.",
+      "start": 1426,
+      "end": 1446
+     },
+     {
+      "label": "Unsupported claim",
+      "quote": "In this year alone inflation reached its highest level since the war ended.",
+      "why": "A dramatic, unsourced statistic heightens the sense of crisis without evidence.",
+      "start": 482,
+      "end": 557
+     },
+     {
+      "label": "Vague insinuation",
+      "quote": "He also revealed how much money was currently going missing from Britain’s economy each year because of fuel duty.",
+      "why": "It implies waste or loss without giving any figure, inviting suspicion of the policy.",
+      "start": 743,
+      "end": 857
+     },
+     {
+      "label": "Framing",
+      "quote": "Mr Hammond admitted there were problems around fuel duties but said he didn’t think they needed fixing now",
+      "why": "Words like \"admitted\" and the delay make the government look dismissive.",
+      "start": 989,
+      "end": 1095
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "express.co.uk",
+   "name": "Daily Express",
+   "text": "GETTY Fuel duty is expected to increase by around £3 a tonne\nA spokesman for the Department of Energy and Climate Change (DECC) said \"the government will see this as an opportunity to bring down costs for consumers, businesses, transporters and ultimately households.\"\nIn recent weeks ministers have repeatedly assured the public that they are doing everything possible to minimise any impact on consumers.\nThe latest figures show fuel prices were up 1.7% last week compared with the previous three months - marking the third consecutive weekly rise which has left motorists struggling to afford fuel at home.\nBut it comes after the EU introduced new limits into its emissions regulations, meaning cars using diesel engines must now use either ultra-low sulphur or low emission fuels from next year onwards.\nLast month's price increases include a 4p per litre charge on petrol, but gas users face no rises until November when the levy kicks-in.",
+   "analysis": {
+    "political": true,
+    "economic": 2.0,
+    "social": 1.0,
+    "summary": "A short, somewhat incoherent piece on fuel costs that frames motorists as victims of rising prices and hints at EU regulation as a cause, while largely relaying government reassurances without scrutiny. The tone is mildly populist and consumer-focused, typical of tabloid cost-of-living coverage.",
+    "biases": [
+     {
+      "label": "Emotive language",
+      "quote": "has left motorists struggling to afford fuel at home",
+      "why": "Presents hardship as established fact without evidence, stirring reader grievance over fuel costs.",
+      "start": 556,
+      "end": 608
+     },
+     {
+      "label": "Framing",
+      "quote": "But it comes after the EU introduced new limits into its emissions regulations",
+      "why": "Implicitly links EU rules to rising costs, nudging readers to blame Brussels without demonstrating causation.",
+      "start": 610,
+      "end": 688
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "A spokesman for the Department of Energy and Climate Change (DECC) said \"the government will see this as an opportunity to bring down costs for consumers, businesses, transporters and ultimately households.\"",
+      "why": "Only the government voice is quoted, with no consumer groups, industry or opposition offering a counterview.",
+      "start": 61,
+      "end": 268
+     },
+     {
+      "label": "Uncritical repetition",
+      "quote": "In recent weeks ministers have repeatedly assured the public that they are doing everything possible to minimise any impact on consumers.",
+      "why": "Relays ministerial reassurance without testing it, lending official claims unearned credibility.",
+      "start": 269,
+      "end": 406
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "marking the third consecutive weekly rise",
+      "why": "Emphasises a streak of increases to heighten alarm over a modest 1.7% change.",
+      "start": 508,
+      "end": 549
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "nypost.com",
+   "name": "New York Post",
+   "text": "The US government announced Wednesday a hike in the amount of gasoline and diesel that it levies on consumers.\nThe Department of Energy said it would increase taxes by $5.4 million per month from July 1, which is about an extra penny for each gallon sold — but will see no immediate savings to taxpayers as rising gas prices are already driving sales down.\n“Rising oil prices have put pressure on our revenue base,” spokeswoman Heather Kuhlman told reporters at a news conference where she unveiled a new budget plan designed to help reduce costs and make money through energy efficiency measures.\nKuhlman said the move comes after last year’s record high oil price increased overall revenues by more than $3 billion over the previous four years while putting downward pressure on domestic production, which has been driven lower by tax credits given out during the Bush administration.\n“We’ve also seen significant growth in renewable fuels like ethanol,” Kuhlman added. “We’re taking actions aimed at cutting emissions.”\nOverall revenues rose nearly $7 billion between 2013 and 2017, according to figures released this week. The department projects total annual revenue could grow up to $9 billion if the country achieves its goal to cut carbon pollution by half below current levels by 2030.\nIn addition to increasing petroleum products, there was another change affecting motorists nationwide with the implementation of a new federal program called Renewable Fuel Standard (RFS) or Clean Air Act Flexibility Program Rules. This means some blendstock mixtures used in motor vehicles can be mixed together without penalty under certain conditions.\nAccording to the RFS rules, manufacturers may now use different blends of biofuels made using corn stover rather than soybean meal, reducing costs associated with other components such as protein content and potentially lowering the cost further.",
+   "analysis": {
+    "political": true,
+    "economic": -1.0,
+    "social": 0.0,
+    "summary": "A muddled, largely factual-toned report on a federal fuel tax hike that leans on a single government spokeswoman and frames the increase in revenue terms, with a mild jab at Bush-era tax credits; little overt tabloid slant.",
+    "biases": [
+     {
+      "label": "One-sided sourcing",
+      "quote": "spokeswoman Heather Kuhlman told reporters at a news conference",
+      "why": "Only the government's justification is presented, with no consumer, industry, or opposition voices on the tax hike.",
+      "start": 416,
+      "end": 479
+     },
+     {
+      "label": "Framing",
+      "quote": "which has been driven lower by tax credits given out during the Bush administration",
+      "why": "Blames a prior Republican administration for weak domestic production without supporting evidence.",
+      "start": 802,
+      "end": 885
+     },
+     {
+      "label": "Minimizing language",
+      "quote": "which is about an extra penny for each gallon sold",
+      "why": "Downplays the burden of the tax increase on consumers by stressing how small it seems.",
+      "start": 204,
+      "end": 254
+     },
+     {
+      "label": "Speculation presented as fact",
+      "quote": "The department projects total annual revenue could grow up to $9 billion if the country achieves its goal to cut carbon pollution by half below current levels by 2030.",
+      "why": "Presents an optimistic, conditional projection without scrutiny, lending credibility to the policy.",
+      "start": 1127,
+      "end": 1294
+     },
+     {
+      "label": "Framing",
+      "quote": "but will see no immediate savings to taxpayers",
+      "why": "Hints at a cost to taxpayers while leaving the claim vague and unexplained.",
+      "start": 257,
+      "end": 303
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "theguardian.com",
+   "name": "The Guardian",
+   "text": "The government will raise the tax on petrol and diesel to ease a squeeze on motorists, while also making it harder for people with low incomes or who pay income tax to claim refunds\nThe UK’s biggest oil companies have been fighting a battle with the Department of Energy and Climate Change (DECC) over how much they should be taxed.\nBut today DECC has announced that from next year drivers will see their taxes go up by more than £3 per gallon – an increase of around £47 million each year. It comes after months of negotiations between Shell, BP, Total and Eni that lasted until last month.\nShell is expected to take the lion share of this new revenue, which could potentially fund further cuts to VAT on non-electric vehicles as well as other measures to cut emissions.\nAt the same time, the government wants to make sure that lower-income households are not hit hard by these changes because higher fuel costs would mean less disposable cash.\nTo do so, the department says it will offer refunds for those who were previously given refunds when claiming back the amount of money spent on car fuel.\n“The government understands that families across England and Wales may find themselves struggling financially following recent rises in energy prices,” said DECC minister Ed Davey.\n“People who used to get refunds on paying for cars’ fuel say they now face the prospect of having to pay again, either through a reduction in vehicle taxation or simply out-of-pocket.”\nWhat does this mean? In other words, if you’ve paid your fuel duties but haven’t claimed any refund then you won’t lose anything. However, if you’re currently receiving a refund, like many low-paid workers living in towns such as Leicester, Coventry and Plymouth, where average wages are below the national minimum wage rate (£9.50), you’ll receive no payment at all.\nDavey explained why he felt his approach was necessary:\n“There can be times when we feel there is nowhere else to turn. There has been a very significant spike in energy prices, particularly since Christmas.\n“When I hear about our fellow countrymen and women being impacted negatively by high inflation, soaring mortgage rates and rising rents, it makes me incredibly angry. This hasn’t happened before.”\n‘Fuel duty’ is one way of calculating carbon dioxide emissions; another is ‘carbon price’, calculated by dividing the number of tonnes of CO2 emitted by each litre of fuel burned by its cost. Carbon pricing gives greater weight to fossil fuels, as opposed to taxing them solely on volume sold rather than on their environmental impact. The government decided against implementing a carbon price change due to “unprecedented economic volatility” caused by Brexit.",
+   "analysis": {
+    "political": true,
+    "economic": -3.0,
+    "social": -2.0,
+    "summary": "An incoherent piece on fuel tax changes that leans toward sympathy for low-income motorists and frames the policy as hurting the low-paid, relying almost entirely on a government minister for quotes while hinting at oil company influence.",
+    "biases": [
+     {
+      "label": "Framing",
+      "quote": "while also making it harder for people with low incomes or who pay income tax to claim refunds",
+      "why": "The standfirst frames the policy primarily as a harm to low-income people before any details are given.",
+      "start": 87,
+      "end": 181
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "said DECC minister Ed Davey.",
+      "why": "The only voice quoted is the minister, with no motorists, oil firms, or opposition responding.",
+      "start": 1252,
+      "end": 1280
+     },
+     {
+      "label": "Emotive language",
+      "quote": "it makes me incredibly angry. This hasn’t happened before.",
+      "why": "Emotional, unverified claims are presented without challenge, heightening a sense of crisis.",
+      "start": 2179,
+      "end": 2237
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "you’ll receive no payment at all.",
+      "why": "Stark direct address to readers dramatises the loss for low-paid workers.",
+      "start": 1800,
+      "end": 1833
+     },
+     {
+      "label": "Factual inaccuracy",
+      "quote": "where average wages are below the national minimum wage rate (£9.50)",
+      "why": "An implausible claim exaggerates hardship in named towns to strengthen the sympathetic framing.",
+      "start": 1730,
+      "end": 1798
+     },
+     {
+      "label": "Insinuation",
+      "quote": "Shell is expected to take the lion share of this new revenue",
+      "why": "Suggests oil companies profit from the tax without evidence, casting corporations negatively.",
+      "start": 592,
+      "end": 652
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "usatoday.com",
+   "name": "USA Today",
+   "text": "The U.S. Department of Energy announced a temporary increase to the gasoline tax, as well as diesel and heating oil taxes.\nThis is a one-time price hike effective July 1st which will remain in place until September 30th for all new cars sold domestically that have an EPA rating of less than 40 mpg or are classified as hybrids with less than 59 miles per gallon.\nAccording to the DOE’s announcement:\n“Drivers who purchase vehicles rated below these thresholds would face higher gas prices beginning next month (July 1), while drivers purchasing standard-model vehicles would be unaffected by this change.”\nFor more details on what constitutes a low-mileage vehicle, read our post here\nIt also provides information about how to avoid being subject to the increased tax rate if you drive above the limits described in the notice.\nThe agency has released the following link where consumers can find out when their car was last evaluated using the EPA’s 2017 Fuel Economy Guidebook.\nIf your mileage falls within any of the categories listed on the webpage, it means your vehicle qualifies for additional tax rates based on its classification.\nConsumers interested in receiving regular updates from the government regarding changes affecting them should check back often since this type of news rarely comes without warning.",
+   "analysis": {
+    "political": true,
+    "economic": -2.0,
+    "social": 0.0,
+    "summary": "A confused, largely procedural report of a government tax increase that relies entirely on the agency's own announcement and frames the policy neutrally to mildly accepting, without critical voices or economic context.",
+    "biases": [
+     {
+      "label": "One-sided sourcing",
+      "quote": "According to the DOE’s announcement:",
+      "why": "The only source is the government agency itself, so readers get no perspective from drivers, industry, or critics.",
+      "start": 364,
+      "end": 400
+     },
+     {
+      "label": "Omission",
+      "quote": "This is a one-time price hike effective July 1st which will remain in place until September 30th",
+      "why": "No rationale, cost estimate, or legal authority is given, leaving readers unable to evaluate the policy.",
+      "start": 123,
+      "end": 219
+     },
+     {
+      "label": "Euphemistic framing",
+      "quote": "drivers purchasing standard-model vehicles would be unaffected by this change",
+      "why": "Emphasizing who is unaffected softens the impact of a tax increase.",
+      "start": 527,
+      "end": 604
+     },
+     {
+      "label": "Contradictory/misleading claim",
+      "quote": "this type of news rarely comes without warning",
+      "why": "The phrasing confusingly implies urgency while suggesting predictability, nudging readers to depend on government updates.",
+      "start": 1273,
+      "end": 1319
+     },
+     {
+      "label": "Unsupported instruction",
+      "quote": "it means your vehicle qualifies for additional tax rates based on its classification",
+      "why": "Presents tax liability as a settled fact without explaining criteria, potentially alarming readers.",
+      "start": 1054,
+      "end": 1138
+     }
+    ]
+   }
+  }
+ ]
+}

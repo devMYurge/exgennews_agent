@@ -44,7 +44,7 @@ Same 30 test requests written six ways (`docs/prompt_engineering.md`, section 7)
 
 ## How it works
 
-1. **Data.** CC-News (`stanford-oval/ccnews`), 6 outlets spanning left to right: dailymail.co.uk, express.co.uk, mirror.co.uk, nypost.com, theguardian.com, usatoday.com. Cleaned, deduplicated, cut at a paragraph boundary at 1,100 words. 8,776 train, 600 validation, 900 test articles; test is the two latest snapshots, so evaluation also checks for date leakage.
+1. **Data.** CC-News via `vblagoje/cc_news` (708,241 English articles, 2017–2019, license listed as unknown), 6 outlets spanning left to right: dailymail.co.uk, express.co.uk, mirror.co.uk, nypost.com, theguardian.com, usatoday.com. Cleaned, deduplicated, cut at a paragraph boundary at 1,100 words. 8,776 train, 600 validation, 900 test articles; test is the two latest snapshots, so evaluation also checks for date leakage.
 2. **Training.** QLoRA (4-bit base, rank-16 LoRA adapters, ~1% of the parameters) with `scripts/train_qlora.py`, on free Colab T4 GPUs driven from our laptops with the Colab CLI (`scripts/colab_train.sh`). Prompt: `Outlet | Topic | Date | Headline`, loss on the article only. Every checkpoint is backed up to a private Hugging Face repo. Details: `docs/training_plan.md`.
 3. **Evaluation.** `scripts/colab_eval.sh` generates with base and adapter on a T4; `scripts/score_eval.py` scores the gates on a laptop; `scripts/log_wandb.py` logs to W&B. Plan and thresholds (fixed before seeing results): `docs/evaluation_plan.md`.
 4. **Demo.** `app/model_server.py` serves the adapter from a Colab T4 behind a Cloudflare quick tunnel (`scripts/colab_serve.sh`); `app/server.py` runs on the laptop and calls Claude for the bias analysis. See `docs/app.md`.

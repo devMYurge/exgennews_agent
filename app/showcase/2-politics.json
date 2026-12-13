@@ -1,0 +1,317 @@
+{
+ "headline": "Migrant boat arrivals reach record high",
+ "topic": "politics",
+ "adapter": "advai-news-team/advai-full",
+ "generated": "2026-12-13",
+ "articles": [
+  {
+   "outlet": "dailymail.co.uk",
+   "name": "Daily Mail",
+   "text": "The number of people making the dangerous journey to Britain from Africa and Asia has reached a new peak, with an estimated figure of 45,000 in January.\nAnd officials have been warning that the crisis is set to worsen over the coming weeks as more migrants are planning their trips.\nA government spokesman said: 'This level of arrivals represents a significant increase since February when we recorded 39,732 - our highest ever monthly total for any month.'\nBritain's home secretary Theresa May faces mounting criticism after failing to offer much comfort on the plight of migrants arriving by sea\nOfficials say it is now far easier than before to enter Britain illegally through its ports without being spotted. The government says many thousands turn up at Dover or Calais every week but only a handful manage to get past security checks. Last year some were caught trying to sneak past using fake passports.\nBut amid this surge there is little sign that the UK government will do anything about it.\nNo matter how hard you try, no amount of publicity can make the British public feel comfortable about accepting refugees from the world’s worst human rights abusers\nTheresa May warned last October that she was looking into whether a migrant detention centre could be built near London Paddington station. But just two months ago she abandoned plans for such a facility entirely, saying it would not happen because 'it simply wasn't fit for purpose'.\nShe did however put forward her view that asylum seekers who claim they have nowhere else to go should be given permission to stay temporarily so that they can help rebuild their lives.\nBut critics argue the government is ignoring the urgent need to stop the flow of migrants flooding across Europe’s southern borders – which they fear may come down on England if further action is taken.\n'No matter how hard you try, no amount of publicity can make the British public feel comfortable about accepting refugees from the world’s worst human rights abusers,' said Martin Griffiths MP, Conservative leader of Bristol South West.\n'I believe that what needs doing is taking out these boats. We must end the influx while still respecting basic human rights. A simple solution is to bring back those currently living under threat; then we'll know where to focus efforts.'",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 7.0,
+    "summary": "The article takes a restrictionist, alarmist line on immigration, framing arrivals as a worsening 'crisis' and 'surge'. It casts the government as weak and gives a hardline critic the final word without any opposing voice.",
+    "biases": [
+     {
+      "label": "Loaded language",
+      "quote": "the urgent need to stop the flow of migrants flooding across Europe’s southern borders",
+      "why": "The flood metaphor portrays migrants as an overwhelming natural threat rather than people.",
+      "start": 1683,
+      "end": 1769
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "officials have been warning that the crisis is set to worsen over the coming weeks",
+      "why": "Calling it a 'crisis' and predicting it will worsen heightens alarm without supporting evidence.",
+      "start": 157,
+      "end": 239
+     },
+     {
+      "label": "Editorializing",
+      "quote": "But amid this surge there is little sign that the UK government will do anything about it.",
+      "why": "The writer presents a judgment of government inaction as fact, steering readers toward frustration.",
+      "start": 911,
+      "end": 1001
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "'I believe that what needs doing is taking out these boats.",
+      "why": "Only a hardline critic is quoted at length, and no refugee advocates or migrants are heard.",
+      "start": 2078,
+      "end": 2137
+     },
+     {
+      "label": "Framing",
+      "quote": "Britain's home secretary Theresa May faces mounting criticism after failing to offer much comfort on the plight of migrants arriving by sea",
+      "why": "The wording frames the minister as failing and under pressure, though the article cites no specific criticism.",
+      "start": 458,
+      "end": 597
+     },
+     {
+      "label": "Generalization",
+      "quote": "no amount of publicity can make the British public feel comfortable about accepting refugees from the world’s worst human rights abusers",
+      "why": "The quote claims to speak for the whole public and ties refugees to abusers, and it is highlighted by being repeated.",
+      "start": 1030,
+      "end": 1166
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "mirror.co.uk",
+   "name": "Daily Mirror",
+   "text": "The number of migrants arriving by sea in the UK has reached a new all-time high, according to immigration figures released today.\nA total of almost 49,750 people arrived on boats over the last year and seven years from January 2013 - more than double the previous peak figure.\nBut asylum seekers have plummeted since their highest point in four months when they accounted for nearly one quarter (23.9%) of all those who came into the country via illegal routes between November 2017 and March 2018 .\n(Image: Getty)\nLast month’s spike was caused mainly by an increase in claims brought under EU rules which allow people travelling with family members to apply for protection if faced with detention at sea.\nThose applications were often made after being left behind or separated from loved ones while waiting for rescue ships.\nThis week's surge comes amid reports that some British nationals are trying to sneak back onto the continent illegally through Croatia.\nHundreds of thousands of refugees and migrants arrive every year as part of mass movements across Europe\nAnd earlier this year Britain joined France and Germany in passing legislation allowing children aged five and older living in temporary accommodation abroad to be brought home so long as they can still speak English fluently.\nIt also allows them to stay until adulthood even without parental support.\nBritish-born child Jordan, now nine, is among many others who will benefit from the changes introduced next week.",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 3.0,
+    "summary": "Incoherent, factually muddled immigration report that leans on alarm-framed terms like 'all-time high', 'surge' and 'mass movements', giving a mildly restrictive tone without any sourcing or context.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "The number of migrants arriving by sea in the UK has reached a new all-time high",
+      "why": "Leading with a record-breaking claim primes readers to see migration as an escalating crisis.",
+      "start": 0,
+      "end": 80
+     },
+     {
+      "label": "Loaded language",
+      "quote": "This week's surge comes amid reports that some British nationals are trying to sneak back onto the continent illegally through Croatia.",
+      "why": "Words like 'surge' and 'sneak' imply threat and deceit, and the unsourced 'reports' are presented as context.",
+      "start": 827,
+      "end": 962
+     },
+     {
+      "label": "Framing",
+      "quote": "Hundreds of thousands of refugees and migrants arrive every year as part of mass movements across Europe",
+      "why": "Describing arrivals as 'mass movements' evokes an overwhelming influx without supporting data.",
+      "start": 963,
+      "end": 1067
+     },
+     {
+      "label": "Conflation",
+      "quote": "all those who came into the country via illegal routes",
+      "why": "Lumping asylum seekers in with 'illegal routes' implies that seeking asylum is unlawful.",
+      "start": 407,
+      "end": 461
+     },
+     {
+      "label": "Omission",
+      "quote": "according to immigration figures released today.",
+      "why": "The source of the figures is never named and no experts or officials are quoted, so readers cannot check the claims.",
+      "start": 82,
+      "end": 130
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "express.co.uk",
+   "name": "Daily Express",
+   "text": "GETTY The number of migrant boats arriving in Europe have reached a new all-time high\nThe government has also announced that it will not pay for the costs involved, including those of ships and police. This comes after two Irish migrants were left stranded on an Italian ship while waiting to be rescued last month. And according to the Greek newspaper Agora , there are now more than 45,000 people trying to make their way from Libya into Italy.\nMigrants who managed to enter Italy via Sicily were told they would receive €3,000 (Â£2,700) each by the authorities but were instead detained and held up as part of Operation Olive – a crackdown meant to stop them coming through Sicily. Many ended up being killed during the detention camps run at sea or along the coastlines between Tunisia and Libya. Since June 2018, over 9,000 people have been deported back home by EU officials and some hundreds of thousands more remain unaccompanied across Europe’s borders.",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 4.0,
+    "summary": "The article frames migration as a mounting crisis with alarmist numbers and vague, unsourced claims, mixing restrictive-border framing with incoherent detail; tone is sensational rather than analytical.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "The number of migrant boats arriving in Europe have reached a new all-time high",
+      "why": "Opens with an unsourced record-breaking claim that primes readers to see migration as an escalating crisis.",
+      "start": 6,
+      "end": 85
+     },
+     {
+      "label": "Unverified sourcing",
+      "quote": "according to the Greek newspaper Agora , there are now more than 45,000 people trying to make their way from Libya into Italy",
+      "why": "Relies on a single vague foreign source for a large alarming figure without corroboration.",
+      "start": 320,
+      "end": 445
+     },
+     {
+      "label": "Speculation presented as fact",
+      "quote": "Many ended up being killed during the detention camps run at sea or along the coastlines between Tunisia and Libya.",
+      "why": "Asserts grave deaths with no evidence, attribution, or detail, inflating the drama.",
+      "start": 685,
+      "end": 800
+     },
+     {
+      "label": "Framing",
+      "quote": "a crackdown meant to stop them coming through Sicily",
+      "why": "Presents enforcement as a natural response to arrivals, normalising restrictive border policy.",
+      "start": 631,
+      "end": 683
+     },
+     {
+      "label": "Alarmist numbers",
+      "quote": "some hundreds of thousands more remain unaccompanied across Europe’s borders",
+      "why": "Uses an imprecise, huge figure to heighten a sense of uncontrolled migration.",
+      "start": 885,
+      "end": 961
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "nypost.com",
+   "name": "New York Post",
+   "text": "NEW YORK — The number of migrants arriving at the U.S. southern border in May surpassed a mark set just three years ago, according to new figures released Thursday.\nThe Department of Homeland Security reported that about 43,978 people crossed over into the United States between April and June from Mexico, up more than 5 percent from last year’s total, or nearly 41,200, and another increase since March-June 2016 when there were around 41,500.\nIn recent weeks, an increasing number of boats have been seen being loaded with passengers on their way across the Mexican border, raising concerns among officials as they seek ways to curb what some call an influx of refugees fleeing violence and persecution in other parts of Latin America.\nWhile it is hard to measure precisely how many asylum seekers are actually crossing the border, reports suggest the numbers could be much higher than reported by authorities because those who want to cross often arrive along unmarked waterways outside official ports such as Angel Falls in Venezuela.\nOn Wednesday night, authorities closed down one of the country’s busiest ports for the second time this week after discovering illegal immigration facilities inside the walls.\nThat action followed days earlier when US Immigration and Customs Enforcement detained two men near the port of Lago de Atacama in Chile suspected of organizing human smuggling operations.\n“From May through July, we anticipate [border crossings] will rise significantly,” said Stephen Miller, assistant director of homeland security policy at the State Department.\nHe noted that “at least” 100,000 persons had entered the country during that period, compared with roughly 90,000 in February-March.\nBut while he acknowledged rising tensions at the border, Miller warned against drawing any conclusions from past trends. He cited several factors contributing to the current spike in migration, including economic opportunities back home and ongoing insecurity in countries like Honduras and El Salvador.\n“I’m not saying that every single person coming here today has no intention of staying permanently; but I don’t think we should expect them to do so without something driving them to come here,” he told reporters.\nMiller pointed out that the average length of stay allowed under current rules was only six months. “We’re going to need to look very carefully at whether these folks are really intending to make permanent residence.”\nLast month, President Trump announced his administration would slash funding for programs intended to protect and assist migrant children seeking refuge within the United States.",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 4.0,
+    "summary": "A garbled, factually incoherent border story that leans toward an alarm framing of rising migration, relying solely on a Trump administration official while including a brief nod to refugees fleeing violence.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "surpassed a mark set just three years ago",
+      "why": "Frames a modest numerical change as a record-breaking surge to heighten alarm.",
+      "start": 78,
+      "end": 119
+     },
+     {
+      "label": "Speculation as fact",
+      "quote": "reports suggest the numbers could be much higher than reported by authorities",
+      "why": "Invites readers to assume a larger crisis based on unnamed, unverified reports.",
+      "start": 835,
+      "end": 912
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "said Stephen Miller, assistant director of homeland security policy at the State Department",
+      "why": "Only an administration official is quoted, with no migrant advocates or independent experts for balance.",
+      "start": 1488,
+      "end": 1579
+     },
+     {
+      "label": "Loaded framing",
+      "quote": "what some call an influx of refugees fleeing violence and persecution",
+      "why": "Uses 'influx' language while attributing the refugee framing to unnamed 'some', distancing the article from it.",
+      "start": 636,
+      "end": 705
+     },
+     {
+      "label": "Insinuation",
+      "quote": "We’re going to need to look very carefully at whether these folks are really intending to make permanent residence.",
+      "why": "Casts suspicion on migrants' intentions without evidence.",
+      "start": 2333,
+      "end": 2448
+     },
+     {
+      "label": "Omission",
+      "quote": "President Trump announced his administration would slash funding for programs intended to protect and assist migrant children",
+      "why": "Drops a major policy fact at the end without context or reaction, leaving its impact unexamined.",
+      "start": 2462,
+      "end": 2587
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "theguardian.com",
+   "name": "The Guardian",
+   "text": "Migrants arriving on boats from Libya to Italy have reached a new peak, with more than half of them coming via Calabria.\nThe number of people making landfall at Calabrian ports has nearly doubled compared with last year. It is believed that about two thirds of migrants are destined for Sicily and southern Italy but many others will be detained in detention centres while their applications for refugee status are processed by Italian authorities or European Union institutions.\nLast week’s figures showed an increase of around 35 per cent since January this year. By June 7th, almost 4,000 people had arrived across seven Italian ports – up from 2,947 during the same period last year.\nWhile some countries have banned Mediterranean migrant routes altogether, these numbers are not being reduced as they say because fewer refugees are escaping war zones such as Syria. Instead it appears that Libyan fishermen who use “black” wooden vessels to carry hundreds of passengers to shore illegally continue to operate.\n“Libyan fishing ships carrying migrants are still operating,” said Gianluca Bonanno, head of migration policy at Amnesty International Europe. The agency says there has been no change to its calls for action against these illegal operators including shutting down the route entirely if necessary.\nItaly claims the practice was adopted after the introduction of EU asylum law which allows smugglers to take advantage of loopholes. But several experts question whether the country can enforce the law effectively given how difficult it is to monitor smuggling operations off the coast where satellite surveillance cannot see inside the dark sea.",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 2.0,
+    "summary": "A largely descriptive migration story with a mild enforcement-oriented framing that centres smuggling and illegality over migrants' circumstances; tone is fairly neutral but contains confused, speculative claims and thin sourcing.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "Migrants arriving on boats from Libya to Italy have reached a new peak",
+      "why": "Opening with a 'new peak' frames the arrivals as an escalating crisis before giving context.",
+      "start": 0,
+      "end": 70
+     },
+     {
+      "label": "Loaded language",
+      "quote": "carry hundreds of passengers to shore illegally",
+      "why": "Emphasising illegality casts the movement of people primarily as a criminal problem.",
+      "start": 946,
+      "end": 993
+     },
+     {
+      "label": "Speculation presented as fact",
+      "quote": "It is believed that about two thirds of migrants are destined for Sicily and southern Italy",
+      "why": "An unattributed belief is presented as a statistic, lending false authority.",
+      "start": 221,
+      "end": 312
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "The agency says there has been no change to its calls for action against these illegal operators including shutting down the route entirely if necessary.",
+      "why": "Only one source is quoted and it is framed as supporting route closure, with no migrant or opposing voices.",
+      "start": 1158,
+      "end": 1311
+     },
+     {
+      "label": "Framing",
+      "quote": "Italy claims the practice was adopted after the introduction of EU asylum law which allows smugglers to take advantage of loopholes.",
+      "why": "Presents the asylum law as a loophole enabling smugglers, nudging readers toward seeing asylum protections as the problem.",
+      "start": 1312,
+      "end": 1444
+     },
+     {
+      "label": "Vague attribution",
+      "quote": "But several experts question whether the country can enforce the law effectively",
+      "why": "Unnamed experts create an impression of consensus without verifiable sourcing.",
+      "start": 1445,
+      "end": 1525
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "usatoday.com",
+   "name": "USA Today",
+   "text": "A migrant on board a ship in the Sea of Cortez. (Photo: AFP/Getty Images)\nWASHINGTON — The number of migrants reaching Mexico’s southern border by sea reached its highest level since records began nearly two decades ago, and it has not changed since last week.\nThe United States counted about 73,500 people arriving at ports along the Mexican coast between July 29 and Aug. 4, more than double the previous year total of 37,000, according to data from U.S. Citizenship and Immigration Services’ Border Patrol Office.\nThat was up from 51,000 per month during January-June this year but down from the record-high monthly count of 97,000 made just one day after Hurricane Maria hit Puerto Rico.\nMore than half of those crossing illegally were thought to be Haitians, while others included Venezuelans, Colombians, Dominicans and Nicaraguans.\nIn all, USCIS reported that 72 percent of those who arrived had come across the water with other people seeking asylum or legal immigration status.\nBut USCIS said the “total numbers are expected to remain low” because many have been returned to Mexico as part of an ongoing program known as Operation Immunity to reduce illegal crossings over land borders and keep them out of federal processing facilities.\nUSCIS also noted there is no significant change in how long these individuals stay in detention when they arrive at US ports.\n“Based on current information available to USCIS, we expect the average length of time for detainees remaining in custody will continue to be roughly 3 days,” the agency wrote.\nThose detained may spend several weeks waiting before being referred for further action such as removal to their home country, transfer to another facility or release back into society.\nIt did say that some states like Texas, California and Arizona held fewer immigrants than usual due to reduced staffing levels following Hurricanes Harvey and Irma which struck the Southwest earlier this year.\nHunt says Trump administration could increase funding\nLast year, President Donald Trump signed legislation aimed at boosting border enforcement efforts by increasing resources and reducing delays. But Congress refused to pass any additional appropriations until next spring, so DHS officials have struggled to meet the demands outlined in Executive Order 13425, released early in his presidency.\n“The White House understands that meeting our obligations under EO 13425 requires expanding capacity to enforce and apprehend cross-border criminals … especially given the recent hurricanes and droughts,” Hunt told reporters Friday.\n“We’ve already allocated $1 billion specifically toward improving infrastructure in key areas including El Paso where we’re working closely with local authorities to enhance operations.”\nHe said he expects funds raised through congressional approval would go towards hiring new staff; upgrading technology and physical barriers at the Rio Grande River bridge; installing video cameras; building more patrol boats in San Diego County; creating more diversion centers; adding new checkpoints at major airports, seaports and train stations; opening a satellite",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 3.0,
+    "summary": "A mostly dry, data-heavy immigration story (with garbled facts) that leans on government sources and enforcement framing, giving the administration's security perspective without migrant or critic voices.",
+    "biases": [
+     {
+      "label": "One-sided sourcing",
+      "quote": "“The White House understands that meeting our obligations under EO 13425 requires expanding capacity to enforce and apprehend cross-border criminals … especially given the recent hurricanes and droughts,” Hunt told reporters Friday.",
+      "why": "Only administration and agency officials are quoted, so enforcement priorities go unchallenged.",
+      "start": 2342,
+      "end": 2574
+     },
+     {
+      "label": "Loaded language",
+      "quote": "cross-border criminals",
+      "why": "Labels migrants as criminals, priming readers to see arrivals as a security threat.",
+      "start": 2468,
+      "end": 2490
+     },
+     {
+      "label": "Framing",
+      "quote": "More than half of those crossing illegally were thought to be Haitians",
+      "why": "Describes arrivals as illegal crossers even though the article later says most sought asylum or legal status.",
+      "start": 692,
+      "end": 762
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "reached its highest level since records began nearly two decades ago",
+      "why": "Emphasizes a record surge to heighten alarm, while the numbers given are inconsistent.",
+      "start": 151,
+      "end": 219
+     },
+     {
+      "label": "Omission",
+      "quote": "release back into society",
+      "why": "Frames release as a risk-laden outcome without any perspective from migrants, advocates or legal experts.",
+      "start": 1709,
+      "end": 1734
+     }
+    ]
+   }
+  }
+ ]
+}
