@@ -3,8 +3,10 @@
     conda activate advai-news
     uvicorn app.server:app --port 8000        # then open http://localhost:8000
 
-Reads .env (MODEL_URL, MODEL_KEY, ANTHROPIC_API_KEY, CLAUDE_MODEL). Keys never reach the browser.
+Reads .env (MODEL_URL, MODEL_KEY, GEMINI_API_KEY or ANTHROPIC_API_KEY). Keys never reach the browser.
+Every finished story is saved in app/history/ (this machine only, git-ignored).
 """
+import datetime
 import json
 import os
 from pathlib import Path
@@ -19,6 +21,7 @@ from app import bias
 from app.core import OUTLET_NAMES, OUTLETS, TOPICS, build_prompt, locate_quotes
 
 ROOT = Path(__file__).resolve().parent
+HISTORY = ROOT / 'history'
 
 
 def _load_env(path: Path = ROOT.parent / '.env') -> None:
@@ -56,6 +59,14 @@ class AnalyzeIn(BaseModel):
     article: str = Field(min_length=1, max_length=20000)
     outlet: str
     topic: str
+
+
+class StoryIn(BaseModel):
+    headline: str = Field(min_length=1, max_length=200)
+    topic: Topic
+    adapter: str | None = None
+    base: bool = False
+    articles: list[dict] = Field(min_length=1, max_length=6)
 
 
 def _model():
@@ -108,6 +119,21 @@ async def analyze(body: AnalyzeIn):
 @app.get('/api/showcase')
 async def showcase():
     return [json.loads(p.read_text()) for p in sorted((ROOT / 'showcase').glob('*.json'))]
+
+
+@app.post('/api/history')
+async def save_history(story: StoryIn):
+    HISTORY.mkdir(exist_ok=True)
+    now = datetime.datetime.now()
+    path = HISTORY / f'{now:%Y%m%d-%H%M%S-%f}.json'
+    path.write_text(json.dumps({**story.model_dump(), 'saved': now.isoformat(timespec='seconds')}, ensure_ascii=False))
+    return {'saved': path.name}
+
+
+@app.get('/api/history')
+async def history():
+    files = sorted(HISTORY.glob('*.json'), reverse=True)[:200] if HISTORY.exists() else []
+    return [json.loads(p.read_text()) for p in files]
 
 
 app.mount('/', StaticFiles(directory=ROOT / 'static', html=True), name='static')

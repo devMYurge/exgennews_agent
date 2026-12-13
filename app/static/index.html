@@ -15,7 +15,7 @@
   <header class="top">
     <div>
       <h1>News Style Lab</h1>
-      <p class="tagline">One story, written in each outlet's style by our fine-tuned Qwen3-1.7B. Bias analysis by Claude.</p>
+      <p class="tagline">One story, written in each outlet's style by our fine-tuned Qwen3-1.7B. Bias analysis by Gemini.</p>
     </div>
     <p id="status" class="pill" role="status">Checking model…</p>
   </header>
@@ -48,11 +48,13 @@
         <span>Writing articles on the GPU… this takes about a minute.</span>
       </div>
 
-      <div id="showcase" class="panel showcase" hidden>
-        <h2>Pre-generated examples</h2>
-        <p class="hint">The model server is offline. These were generated earlier with the same pipeline.</p>
+      <details id="saved" class="panel showcase" open>
+        <summary><h2>Saved stories</h2></summary>
+        <h3>Presentation set</h3>
         <div id="showcase-list" class="chips"></div>
-      </div>
+        <h3>History on this computer</h3>
+        <div id="history-list" class="chips"></div>
+      </details>
 
       <div id="articles" class="articles" aria-live="polite"></div>
     </section>

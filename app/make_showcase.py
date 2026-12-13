@@ -1,12 +1,15 @@
-"""Pre-generate the showcase stories used when the model server is offline (e.g. on stage).
+"""Pre-generate the presentation set: every outlet for each story, with the bias analysis.
 
 Needs the model server (scripts/colab_serve.sh) and the app server (uvicorn app.server:app) running:
     python -m app.make_showcase [--url http://localhost:8000]
-Writes app/showcase/<n>-<topic>.json: every outlet, with Claude's analysis. Commit them.
+Writes app/showcase/<nn>-<topic>.json and skips stories already written, so it can be re-run after a
+failure. Delete a file to regenerate that story. Commit them: the app shows them even with no GPU.
 """
 import argparse
 import datetime
 import json
+import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import httpx
@@ -16,9 +19,38 @@ from app.core import OUTLETS
 STORIES = [
     ('politics', 'Government announces rise in fuel duty'),
     ('politics', 'Migrant boat arrivals reach record high'),
+    ('politics', 'Prime Minister faces Tory rebellion over Brexit deal'),
+    ('politics', 'Trump demands funding for border wall'),
+    ('politics', 'Labour pledges to nationalise the railways'),
+    ('politics', 'Knife crime rises as police numbers fall'),
+    ('politics', 'NHS waiting times hit worst level on record'),
+    ('politics', 'Senate vote on Obamacare repeal fails'),
+    ('politics', 'Calls grow for a second Brexit referendum'),
+    ('politics', 'Government to cut foreign aid budget'),
     ('business', 'Energy bills to rise by 10% this winter'),
+    ('business', 'Bank of England raises interest rates for first time in a decade'),
+    ('business', 'High street chain to close hundreds of stores'),
+    ('science_tech', 'Facebook under fire over Cambridge Analytica data scandal'),
+    ('science_tech', 'Scientists warn Arctic sea ice is melting faster than expected'),
+    ('entertainment', 'Royal wedding watched by millions around the world'),
+    ('entertainment', 'Reality TV star quits show after row with co-stars'),
     ('sport', 'England crash out of the World Cup on penalties'),
+    ('sport', 'Manchester United sack manager after poor run'),
+    ('other', 'Heatwave brings record temperatures across Britain'),
 ]
+PER_REQUEST = 2  # ~60 s per request; the Cloudflare quick tunnel drops requests at ~100 s
+
+
+def post(c, path, body, tries=3):
+    for n in range(tries):
+        try:
+            r = c.post(path, json=body)
+            r.raise_for_status()
+            return r.json()
+        except httpx.HTTPError as e:
+            print(f'  {path} failed ({e!r}), {"retrying" if n < tries - 1 else "giving up"}', flush=True)
+            time.sleep(10)
+    raise SystemExit(f'STOP: {path} keeps failing; re-run to continue where it stopped')
 
 
 def main():
@@ -26,23 +58,24 @@ def main():
     ap.add_argument('--url', default='http://localhost:8000')
     a = ap.parse_args()
     out = Path(__file__).parent / 'showcase'
-    with httpx.Client(base_url=a.url, timeout=600) as c:
+    with httpx.Client(base_url=a.url, timeout=600) as c, ThreadPoolExecutor(6) as pool:
         for n, (topic, headline) in enumerate(STORIES, 1):
+            path = out / f'{n:02d}-{topic}.json'
+            if path.exists():
+                continue
+            t0 = time.time()
             articles, adapter = [], None
-            for i in range(0, len(OUTLETS), 3):  # the server takes up to 3 outlets per request
-                r = c.post('/api/generate', json={'headline': headline, 'topic': topic, 'outlets': OUTLETS[i:i + 3]})
-                r.raise_for_status()
-                adapter = r.json()['adapter']
-                articles += r.json()['articles']
-            for art in articles:
-                r = c.post('/api/analyze', json={'article': art['text'], 'outlet': art['outlet'], 'topic': topic})
-                r.raise_for_status()
-                art['analysis'] = r.json()
+            for i in range(0, len(OUTLETS), PER_REQUEST):
+                data = post(c, '/api/generate', {'headline': headline, 'topic': topic, 'outlets': OUTLETS[i:i + PER_REQUEST]})
+                adapter = data['adapter']
+                articles += data['articles']
+            analyses = pool.map(lambda art: post(c, '/api/analyze', {'article': art['text'], 'outlet': art['outlet'], 'topic': topic}), articles)
+            for art, analysis in zip(articles, analyses):
+                art['analysis'] = analysis
             story = {'headline': headline, 'topic': topic, 'adapter': adapter,
                      'generated': datetime.date.today().isoformat(), 'articles': articles}
-            path = out / f'{n}-{topic}.json'
             path.write_text(json.dumps(story, indent=1, ensure_ascii=False))
-            print('wrote', path)
+            print(f'{n}/{len(STORIES)} wrote {path.name} in {time.time() - t0:.0f}s', flush=True)
 
 
 if __name__ == '__main__':

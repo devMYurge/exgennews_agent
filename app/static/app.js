@@ -45,7 +45,7 @@ async function init() {
   box.addEventListener('change', limitOutlets);
   limitOutlets();
   $('#form').addEventListener('submit', onGenerate);
-  if (status.model !== 'online') showShowcase();
+  showSaved();
 }
 
 function limitOutlets() {
@@ -66,10 +66,9 @@ async function onGenerate(event) {
   setBusy(true);
   try {
     const data = await api('/api/generate', req);
-    render({ headline: req.headline, topic: req.topic, articles: data.articles });
+    render({ headline: req.headline, topic: req.topic, base: req.base, adapter: data.adapter, articles: data.articles, fresh: true });
   } catch (err) {
-    showNotice(err.status === 503 ? `${err.message}. Showing the pre-generated examples instead.` : err.message);
-    if (err.status === 503) showShowcase();
+    showNotice(err.status === 503 ? `${err.message}. Pick a saved story below instead.` : err.message);
   } finally {
     setBusy(false);
   }
@@ -81,26 +80,26 @@ function setBusy(on) {
   $('#go').textContent = on ? 'Generating…' : 'Generate';
 }
 
-function showNotice(text) {
+function showNotice(text, info = false) {
   const n = $('#notice');
   n.textContent = text;
+  n.classList.toggle('info', info);
   n.hidden = false;
 }
 
-async function showShowcase() {
-  const items = await api('/api/showcase').catch(() => []);
-  const panel = $('#showcase');
-  const list = $('#showcase-list');
-  list.replaceChildren();
-  if (!items.length) {
-    list.append(el('p', { className: 'hint', textContent: 'No pre-generated examples yet (see docs/app.md).' }));
-  }
-  for (const story of items) {
-    const b = el('button', { type: 'button', className: 'chip', textContent: story.headline });
-    b.addEventListener('click', () => render(story));
-    list.append(b);
-  }
-  panel.hidden = false;
+async function showSaved() {
+  const [showcase, history] = await Promise.all([api('/api/showcase'), api('/api/history')].map((p) => p.catch(() => [])));
+  const fill = (list, items, empty) => {
+    list.replaceChildren(...items.map((story) => {
+      const b = el('button', { type: 'button', className: 'chip', textContent: story.headline });
+      b.title = `${TOPIC_NAMES[story.topic] ?? story.topic} · ${story.articles.map((a) => a.name).join(', ')}`;
+      b.addEventListener('click', () => { $('#notice').hidden = true; render(story); });
+      return b;
+    }));
+    if (!items.length) list.append(el('p', { className: 'hint', textContent: empty }));
+  };
+  fill($('#showcase-list'), showcase, 'None yet (docs/app.md, section 3).');
+  fill($('#history-list'), history, 'Stories you generate are saved here.');
 }
 
 // ---- render -----------------------------------------------------------------------------------
@@ -112,7 +111,7 @@ function render(story) {
   $('#compass').classList.toggle('inactive', story.topic !== 'politics');
   $('#compass-note').textContent = 'Analysing…';
 
-  story.articles.forEach((art, i) => {
+  const done = story.articles.map((art, i) => {
     const color = COLORS[art.outlet];
     const body = el('div', { className: 'body', id: `body-${i}` }, art.text);
     const state = el('p', { className: 'analysis-state', textContent: 'Bias analysis running…' });
@@ -127,7 +126,8 @@ function render(story) {
     const analysis = art.analysis
       ? Promise.resolve(art.analysis)
       : api('/api/analyze', { article: art.text, outlet: art.outlet, topic: story.topic });
-    analysis.then((a) => {
+    return analysis.then((a) => {
+      art.analysis = a;
       state.remove();
       highlight(body, art.text, a.biases, i);
       addBiases(art, a, i, color);
@@ -137,7 +137,14 @@ function render(story) {
       if (!$('#dots').childElementCount) $('#compass-note').textContent = 'Bias analysis unavailable (see the message under each article).';
     });
   });
-  if (story.generated) showNotice(`Pre-generated on ${story.generated} with ${story.adapter}.`);
+  if (story.generated) showNotice(`Pre-generated on ${story.generated} with ${story.adapter}.`, true);
+  else if (story.saved) showNotice(`Saved ${story.saved.replace('T', ' ')}${story.base ? ' · base model' : ''}.`, true);
+  if (story.fresh) {
+    Promise.allSettled(done).then(() => {
+      const { fresh, ...keep } = story;
+      return api('/api/history', keep);
+    }).then(showSaved).catch((err) => console.warn('history not saved', err));
+  }
 }
 
 function highlight(body, text, biases, i) {
@@ -187,7 +194,7 @@ function addDot(art, a, color) {
     note.textContent = 'Not a political story: the compass does not apply. Style bias is listed below.';
     return;
   }
-  note.textContent = 'Each dot is one article, placed by Claude from its wording.';
+  note.textContent = 'Each dot is one article, placed by an LLM judge (Gemini) from its wording.';
   $('#compass').classList.remove('inactive');
   const dot = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
   dot.setAttribute('cx', a.economic);

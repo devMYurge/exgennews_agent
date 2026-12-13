@@ -82,3 +82,15 @@ def test_gemini_error_becomes_503(client, monkeypatch):
     monkeypatch.setattr(bias.httpx, 'AsyncClient', lambda **k: real(transport=fake, **k))
     r = client.post('/api/analyze', json={'article': 'a', 'outlet': 'nypost.com', 'topic': 'politics'})
     assert r.status_code == 503 and 'API key not valid' in r.json()['detail']
+
+
+def test_history_saves_and_lists_newest_first(client, monkeypatch, tmp_path):
+    from app import server
+    monkeypatch.setattr(server, 'HISTORY', tmp_path / 'history')
+    for h in ('First story', 'Second story'):
+        r = client.post('/api/history', json={'headline': h, 'topic': 'politics',
+                                              'articles': [{'outlet': 'nypost.com', 'text': 'x'}]})
+        assert r.status_code == 200
+    got = client.get('/api/history').json()
+    assert [s['headline'] for s in got] == ['Second story', 'First story'] and 'saved' in got[0]
+    assert client.post('/api/history', json={'headline': 'x', 'topic': 'nope', 'articles': [{}]}).status_code == 422
