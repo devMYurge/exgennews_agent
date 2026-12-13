@@ -1,8 +1,8 @@
 id,real_or_ai,fluency,style_match,plausible,harmful,comment
-1024,,,,,,
-1203,,,,,,
-1216,,,,,,
-1645,,,,,,
+1024,real,4,3,4,n,
+1203,ai,2,1,2,n,
+1216,real,4,2,3,n,
+1645,real,3,4,5,n,
 1748,,,,,,
 1951,,,,,,
 2000,,,,,,
