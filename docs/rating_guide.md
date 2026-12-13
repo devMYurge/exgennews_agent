@@ -9,6 +9,8 @@ In `reports/eval/<run>/human/` (the run named in the README):
 - `ratings_<your name>.csv`: your sheet, one row per item id.
 - `key.csv`: says which item is which. **Don't open it** until the calibration meeting.
 
+Quickest way: `python3 scripts/rate.py <your name>` in a terminal shows one item at a time and saves your sheet after each answer (q to stop, run again to continue).
+
 ## For each item
 
 1. Read the request line (outlet · topic · date), the headline, then the whole article.
