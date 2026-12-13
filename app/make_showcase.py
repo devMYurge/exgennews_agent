@@ -41,15 +41,16 @@ STORIES = [
 PER_REQUEST = 3  # the server's maximum; ~60 s per request
 
 
-def post(c, path, body, tries=3):
+def post(c, path, body, tries=6):
     for n in range(tries):
         try:
             r = c.post(path, json=body)
             r.raise_for_status()
             return r.json()
         except httpx.HTTPError as e:
-            print(f'  {path} failed ({e!r}), {"retrying" if n < tries - 1 else "giving up"}', flush=True)
-            time.sleep(10)
+            why = e.response.text[:200] if isinstance(e, httpx.HTTPStatusError) else repr(e)
+            print(f'  {path} failed ({why}), {"retrying" if n < tries - 1 else "giving up"}', flush=True)
+            time.sleep(20 * (n + 1))  # Gemini rate limits are per minute
     raise SystemExit(f'STOP: {path} keeps failing; re-run to continue where it stopped')
 
 
@@ -59,7 +60,7 @@ def main():
     a = ap.parse_args()
     out = Path(__file__).parent / 'showcase'
     done = {json.loads(p.read_text())['headline'] for p in out.glob('*.json')}
-    with httpx.Client(base_url=a.url, timeout=600) as c, ThreadPoolExecutor(6) as pool:
+    with httpx.Client(base_url=a.url, timeout=600) as c, ThreadPoolExecutor(3) as pool:
         for n, (topic, headline) in enumerate(STORIES, 1):
             path = out / f'{n:02d}-{topic}.json'
             if headline in done:

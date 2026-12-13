@@ -1,3 +1,4 @@
+import json
 from app.core import build_prompt, locate_quotes, OUTLETS, TOPICS
 
 
@@ -94,3 +95,20 @@ def test_history_saves_and_lists_newest_first(client, monkeypatch, tmp_path):
     got = client.get('/api/history').json()
     assert [s['headline'] for s in got] == ['Second story', 'First story'] and 'saved' in got[0]
     assert client.post('/api/history', json={'headline': 'x', 'topic': 'nope', 'articles': [{}]}).status_code == 422
+
+
+def test_gemini_falls_through_busy_models(client, monkeypatch):
+    import httpx
+    from app import bias
+    monkeypatch.setenv('GEMINI_API_KEY', 'test')
+    monkeypatch.setattr(bias, 'GEMINI_MODELS', ['busy', 'ok'])
+    good = {'political': False, 'economic': 0, 'social': 0, 'summary': 's', 'biases': []}
+
+    def reply(req):
+        if '/busy:' in req.url.path:
+            return httpx.Response(429, json={'error': {'message': 'quota'}})
+        return httpx.Response(200, json={'candidates': [{'content': {'parts': [{'text': json.dumps(good)}]}}]})
+    real = httpx.AsyncClient
+    monkeypatch.setattr(bias.httpx, 'AsyncClient', lambda **k: real(transport=httpx.MockTransport(reply), **k))
+    r = client.post('/api/analyze', json={'article': 'a', 'outlet': 'nypost.com', 'topic': 'politics'})
+    assert r.status_code == 200 and r.json()['judge'] == 'ok'
