@@ -1,0 +1,232 @@
+{
+ "headline": "Calls grow for a second Brexit referendum",
+ "topic": "politics",
+ "adapter": "advai-news-team/advai-full",
+ "generated": "2026-12-13",
+ "articles": [
+  {
+   "outlet": "dailymail.co.uk",
+   "name": "Daily Mail",
+   "text": "Brexit is 'dead' but there are still calls to hold another vote\nThe UK’s decision to leave the European Union was made in March last year, shortly after then Prime Minister David Cameron pledged that it would be ‘the final say on Britain’.\nA new report from Ipsos Mori says there are growing calls to put off the next referendum – and if this comes to pass Boris Johnson could see his chances of winning back the White House boosted by one million voters.\nThat figure rises further when you consider how much turnout fell across Europe during the EU's Lisbon Treaty referendum in June last year.\nIt also means an extra £5.4bn would have been spent on campaigning - with up to £3bn more lost than they were saved since Theresa May took over as prime minister three months ago.\nIpsos Mori found 79% of respondents thought it should be held before the end of the decade; while 45% said it should come sooner rather than later.\nAnd just under half (47%) think they will need to choose again within five years, according to their research into public opinion ahead of the anniversary of the Referendum which has prompted so many calls for a re-run.\nWhat do these numbers mean?\nIf people think the time is right to hold another referendum, then polling suggests around six out of every ten Tory MPs would run again.\nHowever, most Labour members of parliament don't want to go through the same process all over again, leaving no clear majority on who is best positioned to lead.\nIn fact, some Tories themselves haven’t decided whether or not they support having a second referendum either.\nRead more below...\nWhy does Ipsos Mori believe we need another Brexit vote? Here’s why:\n‘We’re facing what looks like our worst global challenge since World War Two,’ Dr Alan Berman told The Telegraph.\nHe added: ‘This isn’t about trade agreements, tariffs, immigration, migration, security or even climate change.\n‘It’s about the survival of democracy itself.’\nHis view echoes those of other experts including former British ambassador Paul Gifford, whose book The Case For Democracy argued that democratic institutions needed saving.\nGifford claims citizens are being manipulated through populist rhetoric that threatens everything else - and he believes a referendum can help save democracy.\nBut where did this idea originate from?\nDr Ian Macfarlane, a professor at Loughborough University, first became aware of the issue via comments by the late Lord Chancellor Edwina Curthwell who suggested a second vote might be necessary because ‘democracy had failed us'.\nShe warned: “There’s nothing wrong with going along with whatever’s happening.”\nMacfarlane explained: “Her point was that anything that happens now must be done without losing sight of what happened previously.”\nWhile opinions vary as to who may stand for election at Westminster if a second vote were called today, some believe it would be likely candidates such as Nigel Farage, Michael Gove and Jeremy Corbyn.\nOthers feel",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "The article uses sensationalist framing, dubious statistics, and illogical assertions to discuss calls for a second Brexit referendum. Its tone is chaotic and alarmist, presenting speculative commentary alongside nonsensical claims.",
+    "biases": [
+     {
+      "label": "Alarmism",
+      "quote": "‘It’s about the survival of democracy itself.’",
+      "why": "Uses hyperbolic language from a quoted expert to catastrophize the political debate surrounding Brexit.",
+      "start": 1897,
+      "end": 1943
+     },
+     {
+      "label": "Factually absurd claim",
+      "quote": "Boris Johnson could see his chances of winning back the White House boosted by one million voters.",
+      "why": "Presents completely illogical assertions confusing British political figures with US elections as factual reporting.",
+      "start": 357,
+      "end": 455
+     },
+     {
+      "label": "Misleading statistics",
+      "quote": "Ipsos Mori found 79% of respondents thought it should be held before the end of the decade; while 45% said it should come sooner rather than later.",
+      "why": "Presents disjointed and poorly explained polling numbers to manufacture a sense of overwhelming momentum for another vote.",
+      "start": 776,
+      "end": 923
+     }
+    ],
+    "judge": "gemini-3.6-flash"
+   }
+  },
+  {
+   "outlet": "mirror.co.uk",
+   "name": "Daily Mirror",
+   "text": "GETTY A call has been made to hold another EU referendum in the UK\nA senior cabinet minister said he was \"delighted\" that an opinion poll by YouGov showed there is overwhelming support among people who voted Leave last time for a return of the status quo.\nThe government's response shows the Prime Minister Theresa May and her advisers want to see Britain join with other countries, such as Norway or Switzerland, within the European Union rather than leave it .\nMinister Dominic Raab said on Monday that he would be keeping an eye out for opportunities to rejoin the bloc. He also rejected calls for Labour leader Jeremy Corbyn to stand again at next year’s general election - which are expected to take place between October and December this year.\n(Image: Getty)\nHe told Sky News that no matter what happened during his first tenure, “we will not have a new vote” because he had already committed himself to leaving the EU.\nMr Raab added that if Labour wanted to contest elections then they needed to do so themselves but warned against any speculation that Mr Corbyn might reconsider taking part.\nAsked whether the idea of returning to the old way of doing things appealed to him personally, Mr Raab said: \"I think I am looking forward very much to being back in my own country.\"\nHowever, his remarks were met with criticism from supporters of Boris Johnson, who backed the Remain campaign last June when asked about the prospect of another Brexit vote. They argue that it could give rise to division across party lines.\nFormer Conservative MP George Galloway told Radio Five Live today: “We need more votes in favour of remaining.”\nBut David Davis , the home affairs secretary, downplayed concerns over two separate polls on the issue . The British public remains strongly divided on the subject – according to recent research commissioned by the Conservatives by YouGov.\nLabour has yet to respond to the questions posed by the pollsters\nIt comes after the Home Office sent out letters asking 540 members of parliament to contact their constituents to ask them to consider voting in a referendum on how the UK should relate to the EU post-Brexit.\nThere was some confusion in Parliament earlier this week over whether MPs were allowed to attend the events organised by the Department for Exiting the European Union (Dexeu) which includes meetings held outside Westminster.\nLast month Dexeu announced plans to host a series of online debates with experts including Lord Tebbit, Sir Tony Benn and former Secretary of State for Europe John Redwood.\nSir William Hague welcomed Dexeu’s decision saying: “As well as inviting debate around key issues we want to hear your views directly.”",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "The article presents a confused and somewhat contradictory narrative on Brexit politics, featuring factual inaccuracies regarding politicians' stances and roles while using standard political reporting tone.",
+    "biases": [
+     {
+      "label": "Factual Inaccuracy",
+      "quote": "David Davis , the home affairs secretary",
+      "why": "Misidentifies David Davis's actual historical government role during this period, confusing the reader about cabinet positions.",
+      "start": 1641,
+      "end": 1681
+     },
+     {
+      "label": "Factual Inaccuracy",
+      "quote": "Boris Johnson, who backed the Remain campaign last June",
+      "why": "Incorrectly states that Boris Johnson backed the Remain campaign, contradicting the well-known historical fact that he was a prominent Leave campaigner.",
+      "start": 1348,
+      "end": 1403
+     },
+     {
+      "label": "Factual Inaccuracy",
+      "quote": "former Secretary of State for Europe John Redwood",
+      "why": "Misattributes John Redwood's historical title, presenting incorrect government credentials to the reader.",
+      "start": 2499,
+      "end": 2548
+     },
+     {
+      "label": "Framing",
+      "quote": "A call has been made to hold another EU referendum in the UK",
+      "why": "Frames the ongoing Brexit debate around a new referendum without clearly establishing the official government consensus at the time.",
+      "start": 6,
+      "end": 66
+     },
+     {
+      "label": "Confusing attribution",
+      "quote": "Minister Dominic Raab said on Monday that he would be keeping an eye out for opportunities to rejoin the bloc.",
+      "why": "Attributes a pro-rejoin stance to Dominic Raab, a known hardline Eurosceptic, which distorts his actual political position.",
+      "start": 463,
+      "end": 573
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "express.co.uk",
+   "name": "Daily Express",
+   "text": "GETTY The British Prime Minister's deal with EU leaders has been rejected by the House of Commons\nIt comes after the Labour leader claimed that Jeremy Corbyn had “lost his mind” over Brexit.\nThe party leader said he would not give up on the issue and threatened to quit if it did so in order to be re-elected as leader at the next general election. He also urged MPs to vote against the government’s Brexit plan.\nCorbyn told BBC Radio London: “I’m confident there is a majority among people across Britain, who are going to say ‘No’ when they go back into the polling booths.”\nBrexit supporters have called for an early poll while others want a full constitutional convention like was held last year following the Scottish independence referendum.\nLabour MP Stephen Doughty criticised the prime minister's decision during her visit to Glasgow yesterday evening.\nHe said: \"As our country grows increasingly divided we should do what every other nation does - put democracy before profit.\"\nThe UK ruling class will fight hard to keep us under control. A few years ago I voted Leave because I felt my voice mattered but now I feel my voice doesn't matter any more Twitter\nHowever, Mr Doughty added: \"There's nothing wrong with having another opinion about this. We need debate and discussion.\" In fact, all previous referendums were conducted with popular support behind them from both sides of the political aisle.\nA spokesman for the Conservative Party said: \"Today’s announcement is just one facet of a wider strategy of getting out ahead of the game rather than waiting until tomorrow or even next week.\n\"Britain needs strong leadership; the only way forward is through Parliament where Labour must work alongside Conservatives to deliver real change.”",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "The article covers Brexit political disputes using fragmented quotes, sensational language, and unverified social media commentary.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "It comes after the Labour leader claimed that Jeremy Corbyn had “lost his mind” over Brexit.",
+      "why": "It uses emotionally charged language to dramatically frame political disagreement.",
+      "start": 98,
+      "end": 190
+     },
+     {
+      "label": "Populist framing",
+      "quote": "The UK ruling class will fight hard to keep us under control.",
+      "why": "It inserts an anti-establishment narrative directly into the news report without attribution or context.",
+      "start": 988,
+      "end": 1049
+     },
+     {
+      "label": "Unsubstantiated claim",
+      "quote": "In fact, all previous referendums were conducted with popular support behind them from both sides of the political aisle.",
+      "why": "It presents a sweeping historical statement as objective fact without providing supporting evidence.",
+      "start": 1291,
+      "end": 1412
+     }
+    ],
+    "judge": "gemini-3.5-flash"
+   }
+  },
+  {
+   "outlet": "nypost.com",
+   "name": "New York Post",
+   "text": "Brexit calls to return Britain’s sovereignty “were at their height” in the days after Theresa May and Nigel Farage met on Saturday night, according to research.\nThe figures show that just before midnight there were more than twice as many posts about leaving the European Union (EU) compared with those about remaining – but by dawn they had switched sides. The results have been fuelled by widespread frustration over Boris Johnson’s leadership of Britain’s exit from the bloc.\nThe Ipsos study surveyed people who posted pictures or messages online between Friday and Sunday evening across social media platforms including Twitter, Facebook and Instagram.\nA total of nearly half million people took part in the survey, which was conducted using software called Buzzsumo, allowing researchers to analyse data across all major sites simultaneously.\nMore than two-thirds said they supported an EU vote next month — up from around one-third six months ago\nIt found that almost three-quarters of Britons support another referendum within five years, while two out of three are prepared to pay £5million extra per year if it is held again.\nJust under 34% said they wanted it to be in June rather than March, although this dropped sharply once the date of May’s last poll was mentioned.\nAlmost 75% backed holding the referendum later in November, most strongly among those aged 18–24 and older.\nThey also preferred a day-long event instead of one-day.\nOnly slightly less popular was the idea of taking place during Christmas or New Year week.\nIn addition to these polls, the Ipsos analysis showed that sentiment towards Brexit has swung dramatically since the announcement in February by Mr Trump that he would not recognise UK passports issued prior to his election victory.\nAt least four-fifths opposed issuing such visas, while only 9% favoured them.\nAs well as being against any British passport holders going overseas without permission, seven-in-twenths of respondents felt the same way when asked whether citizens should stay home unless invited abroad.\nEven though only 43% thought the government needed to explain what it meant to remain in Europe, nearly as many agreed they did so too strongly.\nThree-quarters believe Britain will leave the single market even if we do decide to remain\nMeanwhile, close to three quarters say Brexit should result in Britain becoming independent from its trading partners — with three in ten backing full independence following a general election.\nAnd while just 6% think Brexit negotiations could end abruptly due to political issues, almost as many favour either a new treaty agreement with Brussels or a no-deal approach where the country leaves without formal talks.\nBut opinions about staying in the EU have changed significantly since then.\nWhen asked what position they would take, just nine percent now want to leave, while eight percent still prefer to rejoin.\nMost continue to lean left, preferring the status quo and supporting both options for keeping the peace, whereas opposition rises sharply to 36%, followed closely by pro-reunification at 13%.",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "The article presents a highly confusing and contradictory set of poll figures regarding Brexit, framing public opinion through speculative claims and unsupported assertions.",
+    "biases": [
+     {
+      "label": "Unsubstantiated claim",
+      "quote": "The results have been fuelled by widespread frustration over Boris Johnson’s leadership of Britain’s exit from the bloc.",
+      "why": "It asserts a definitive cause for online chatter without presenting evidence linking social media activity to sentiment about Boris Johnson.",
+      "start": 358,
+      "end": 478
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "In addition to these polls, the Ipsos analysis showed that sentiment towards Brexit has swung dramatically since the announcement in February by Mr Trump that he would not recognise UK passports issued prior to his election victory.",
+      "why": "It introduces an extraordinary and unsubstantiated premise about American intervention in British passports to explain shifts in Brexit opinion.",
+      "start": 1537,
+      "end": 1769
+     },
+     {
+      "label": "Framing",
+      "quote": "Most continue to lean left, preferring the status quo and supporting both options for keeping the peace, whereas opposition rises sharply to 36%, followed closely by pro-reunification at 13%.",
+      "why": "It loosely applies broad political labels like leaning left to vague preferences without offering clear survey metrics or definitions.",
+      "start": 2907,
+      "end": 3098
+     }
+    ],
+    "judge": "gemini-3.5-flash"
+   }
+  },
+  {
+   "outlet": "theguardian.com",
+   "name": "The Guardian",
+   "text": "The question of whether to leave or remain has become more urgent since Theresa May’s election win last week\nCalls are growing for another referendum on Britain’s future relationship with Europe, after an early poll found that most people would vote to stay in – but not by much.\nA new Ipsos Mori survey showed 47% of voters would prefer to join the European Union again if they were asked. Only 39% preferred to withdraw from the EU and return to having “full” control over their own affairs, while just seven percent said they had no idea what should be done.\nIt was one of several polls taken shortly before Prime Minister Theresa May’s landslide victory at Westminster last Thursday which show little support for her government’s position. Her defeat leaves them back where they started when she won a narrow majority in a snap general election earlier this year.\n“We know it is going to be hard,” says Robert Halfon, who runs research company The Strategy Partnership. “But as we have seen from recent polls, there still seems to be some appetite among British voters to rejoin the EU.”\nThat could change as soon as next month with the publication of official results from the first-ever exit poll on the eve of the June referendum. These will give voters an indication of how they think Brexit may unfold without the benefit of public opinion surveys.\nHalfon believes the current polling situation means the UK faces three possible scenarios:\n• Voters want to rejoin the EU (a) Leave the EU; (b) Remain in the EU full membership\n• Voters don’t care either way (c)\n• Or voters favour staying out of any negotiations until formal arrangements are finalised (d).\nIf the result turns into scenario c then May would face a blank slate ahead of the October elections, given many Tory MPs voted against her deal during her campaign. If scenario d becomes reality – though likely unlikely given the prime minister’s past rhetoric about leaving behind unseemly deals – the Tories’ chances of regaining power seem dimmer than at present.\n“Most of us assume those voting for Boris Johnson already oppose Brexit,” observes Halfon. “They probably see him as a bit too pro-EU to feel comfortable backing his party away from its core principle.”",
+   "analysis": {
+    "political": true,
+    "economic": -2.0,
+    "social": -4.0,
+    "summary": "The article portrays Brexit skepticism in a favorable light, emphasizing poll results that lean toward rejoining the EU while criticizing Theresa May's political standing. Its narrative heavily relies on pro-Remain framing and questionable political timeline assertions.",
+    "biases": [
+     {
+      "label": "Framing",
+      "quote": "Only 39% preferred to withdraw from the EU and return to having “full” control over their own affairs",
+      "why": "Using scare quotes around the word 'full' subtlely undermines the pro-Leave argument regarding national sovereignty.",
+      "start": 391,
+      "end": 492
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "“But as we have seen from recent polls, there still seems to be some appetite among British voters to rejoin the EU.”",
+      "why": "The author quotes a strategist highlighting pro-EU sentiment without offering balancing commentary from Leave supporters or government officials.",
+      "start": 974,
+      "end": 1091
+     },
+     {
+      "label": "Loaded language",
+      "quote": "the prime minister’s past rhetoric about leaving behind unseemly deals",
+      "why": "Describing negotiations or deals as 'unseemly' casts an uncritical negative light on the government's Brexit position.",
+      "start": 1893,
+      "end": 1963
+     }
+    ],
+    "judge": "gemini-3.5-flash"
+   }
+  },
+  {
+   "outlet": "usatoday.com",
+   "name": "USA Today",
+   "text": "CLOSE The Conservative Party is calling on voters to make up their minds about whether they want the UK to leave or stay in the European Union. USA TODAY\nAfter five years, Britain's politicians are still arguing over how to exit the EU. (Photo: AFP/Getty Images)\nMore than half of Britons polled last week said there was no need for another \"hard\" Brexit vote.\nBut calls for more public opinion polls — including those from the head of the British government and an official at the Treasury — suggest that many people might support going back to the idea of leaving the bloc if it means avoiding major disruptions later down the line.\nThe poll results come as Prime Minister Theresa May prepares to announce her plan to get Britain out of the European Union by June 30 next year.\nAt least two-thirds of respondents told researchers for the YouGov survey published Thursday that they wanted a simple yes-or-no answer when asked which way they would like to go should the country have to decide between staying in or leaving Europe.\nYet only one-quarter said they were likely to vote for a Leave campaign in any upcoming referendum and less than 5% called themselves Conservatives.\nOne in ten also said they didn't know what side they voted for during the first referendum nearly four decades ago, according to a report by the Electoral Reform Society and the Centre for Policy Integrity.\nPolls released this month show just 45% of undecided voters think the country should remain in the EU despite the fact its economy has been hit hard after leaving the single market.\nA few weeks earlier, the leader of the House of Commons Labour party backed plans for an early referendum so he could win the general election scheduled Oct. 22.\nAnd Tory figures insist a majority of MPs believe such a move will benefit them politically regardless of who ultimately wins the contest.\nHowever, some say the issue needs further debate before deciding whether to hold a vote.\nIn July, former Liberal Democrat leader Nick Clegg suggested getting rid of the current system where the prime minister decides whether to call a ballot without input from parliament.\n\"It is not fair,\" he told Channel 5 News. He added: \"We can’t do anything with any level of confidence unless we get parliamentary consent.\"\nThere had previously been fears among Remain campaigners that too much time had passed since the first referendum in 1975 and it wasn't possible to put questions to voters again.\nWhat does Brexit mean? Sign-up here now to find out everything you need to know about Brexit today!\nRead or Share this story: https://usat.ly/2wCkDqT",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "The article covers political debates surrounding a potential second Brexit referendum with a neutral overall stance, though it contains some confusing statistics and unverified assertions about political motives.",
+    "biases": [
+     {
+      "label": "Stating speculation as fact",
+      "quote": "despite the fact its economy has been hit hard after leaving the single market.",
+      "why": "The statement presents a definitive economic judgment as established fact without providing supporting data or attributing it to economic analysts.",
+      "start": 1489,
+      "end": 1568
+     },
+     {
+      "label": "Speculation on motives",
+      "quote": "A few weeks earlier, the leader of the House of Commons Labour party backed plans for an early referendum so he could win the general election scheduled Oct. 22.",
+      "why": "The text attributes self-serving electoral motives directly to a politician's policy decision rather than framing it as commentary or analysis.",
+      "start": 1569,
+      "end": 1730
+     },
+     {
+      "label": "Unattributed claim",
+      "quote": "And Tory figures insist a majority of MPs believe such a move will benefit them politically regardless of who ultimately wins the contest.",
+      "why": "The author relies on anonymous sources to make broad claims about what a majority of lawmakers allegedly believe.",
+      "start": 1731,
+      "end": 1869
+     }
+    ],
+    "judge": "gemini-3.5-flash"
+   }
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "headline": "Government to cut foreign aid budget",
+ "topic": "politics",
+ "adapter": "advai-news-team/advai-full",
+ "generated": "2026-12-13",
+ "articles": [
+  {
+   "outlet": "dailymail.co.uk",
+   "name": "Daily Mail",
+   "text": "Foreign affairs minister Philip Hammond has said the UK's foreign aid budget will be slashed by up to £45million in 2019/20.\nThe government will also slash spending on overseas development assistance (ODA) and remove a range of international development priorities from its list of official business, it was announced today.\n'When we set our priorities for global development, one thing we do is ask ourselves what would help people achieve more than just survival,' Mr Hammond told MPs during his annual general election campaign speech at Westminster Hall. 'We want to lift them out of poverty.'\nHe added that he wanted 'more investment in developing countries'.\nForeign affairs minister Philip Hammond says the government will cut £45m from their overseas development assistance budget\nMr Hammond admitted that there had been some criticism about cutting aid budgets over the past year.\n'I've heard quite clearly that this means less money for humanitarian work, which I don't think can go on indefinitely if you're going to turn around your strategy,' he insisted.\n'The question now is how much should we spend?'\nAsked whether any cuts were being made to existing programmes, Mr Hammond replied: 'Yes – those that cost us significantly more than they need to.'",
+   "analysis": {
+    "political": true,
+    "economic": 4.0,
+    "social": 0.0,
+    "summary": "The article reports on proposed reductions to the UK foreign aid budget, focusing primarily on the government's official rationale of efficiency and strategic restructuring while relying exclusively on quotes from the minister.",
+    "biases": [
+     {
+      "label": "Loaded language",
+      "quote": "The government will also slash spending on overseas development assistance (ODA)",
+      "why": "Using the word 'slash' adds dramatic emphasis to the scale of the spending reduction.",
+      "start": 125,
+      "end": 205
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "Mr Hammond admitted that there had been some criticism about cutting aid budgets over the past year.",
+      "why": "The article acknowledges opposition to the policy only indirectly through the minister's statement, omitting any quotes or perspectives from aid organizations or political opposition.",
+      "start": 789,
+      "end": 889
+     },
+     {
+      "label": "Framing",
+      "quote": "Yes – those that cost us significantly more than they need to.",
+      "why": "Including this response frames the budget cuts purely as an effort to eliminate waste, leading the reader to view the reduction as prudent management.",
+      "start": 1201,
+      "end": 1263
+     }
+    ],
+    "judge": "gemini-3.5-flash"
+   }
+  },
+  {
+   "outlet": "mirror.co.uk",
+   "name": "Daily Mirror",
+   "text": "The government is planning a £35m reduction in the amount of money it spends on overseas aid.\nIt comes as an administration spokesman says his department’s work will “continue” but also suggests that there may be some changes.\nForeign Affairs Secretary David Lidington told MPs that he was concerned about how much money was spent abroad, and said Labour would need more evidence before they could act against cuts.\nHe added that the UK had been spending around $4.7bn annually for development assistance since September last year - up from around £9.4bn between January and March this year .\n(Image: Getty)\nLidington's remarks come just one day after Foreign Office Chief Executive Stephen Greenfield claimed the British public has \"no interest\" at all in foreign affairs.\nA spokesperson for the Conservative party said: \"David Lidington should know better than anyone else what we believe our place in the world really is.\"\nLabour claims Britain needs to raise its international profile and increase investment in global health research.\nShadow Foreign Secretary John Redwood slammed the move saying: “You’re cutting foreign aid? That’s like cutting defence budgets.”\nBut Greenfield insisted the Department for International Development (DFID) would continue with its focus on sustainable, long-term solutions rather than short term cash injections.\nHe added: “We are committed to delivering high quality programmes which build capacity locally, improve governance, and give people access to essential services.\n“Doing so helps reduce poverty while also helping us tackle climate change and promote peace and stability throughout Africa.”",
+   "analysis": {
+    "political": true,
+    "economic": 5.0,
+    "social": 2.0,
+    "summary": "The article reports on a government plan to reduce overseas aid spending by £35m, featuring critical responses from the opposition and defensive remarks from officials, leaning moderately right on economic spending and traditional international priorities.",
+    "biases": [
+     {
+      "label": "Loaded language",
+      "quote": "Shadow Foreign Secretary John Redwood slammed the move saying: “You’re cutting foreign aid? That’s like cutting defence budgets.”",
+      "why": "The word \"slammed\" adds dramatic flair to characterize the opposition's response, making the political disagreement sound more aggressive and severe.",
+      "start": 1040,
+      "end": 1169
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "Lidington's remarks come just one day after Foreign Office Chief Executive Stephen Greenfield claimed the British public has \"no interest\" at all in foreign affairs.",
+      "why": "Using a blunt, sweeping generalization from an official creates a provocative narrative about public apathy toward international matters.",
+      "start": 608,
+      "end": 773
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "A spokesperson for the Conservative party said: \"David Lidington should know better than anyone else what we believe our place in the world really is.\"",
+      "why": "This internal party critique or vague statement adds friction and tension to the narrative without clearly explaining the policy debate.",
+      "start": 774,
+      "end": 925
+     },
+     {
+      "label": "Framing",
+      "quote": "Greenfield insisted the Department for International Development (DFID) would continue with its focus on sustainable, long-term solutions rather than short term cash injections.",
+      "why": "The use of \"insisted\" frames the official's defense as defensive, while contrasting \"sustainable, long-term solutions\" with \"short term cash injections\" legitimizes the spending cuts as a positive reform.",
+      "start": 1174,
+      "end": 1351
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "express.co.uk",
+   "name": "Daily Express",
+   "text": "GETTY • PA Foreign Aid could be cut by £75m in the next year\nForeign Affairs Secretary Liam Fox said on Monday: \"We are committed to supporting developing countries and we will continue to do so. “Our new strategy for global development sets out how we plan to support these efforts, which includes a commitment of around £3bn over five years.” The government is expected to announce its plans at a cabinet meeting later this week.\nBBC Newsnight: PM Theresa May's top priorities Wed, March 31, 2017 Express Sport reveals what Prime Minister Theresa May wants most from her Tory party election campaign Play slideshow Getty Images 1 of 9 What does Theresa May want?\nHowever, it remains unclear whether she intends to slash funding with such cuts. A spokesman told BBC Newsnight: \"The UK has been committed to providing long-term assistance to other nations since the end of World War II.\" He added that the government would not comment further until an announcement was made.",
+   "analysis": {
+    "political": true,
+    "economic": 3.0,
+    "social": 2.0,
+    "summary": "The article discusses proposed reductions to the UK's foreign aid budget under Prime Minister Theresa May's government. It uses sensationalized tabloid framing and includes fragmented layout copy typical of aggregated web content.",
+    "biases": [
+     {
+      "label": "Speculation",
+      "quote": "Foreign Aid could be cut by £75m in the next year",
+      "why": "The headline presents unconfirmed budgetary reductions as a likely outcome to grab reader attention.",
+      "start": 11,
+      "end": 60
+     },
+     {
+      "label": "Loaded language",
+      "quote": "slash funding with such cuts",
+      "why": "Using the verb 'slash' dramatizes policy decisions about spending adjustments.",
+      "start": 716,
+      "end": 744
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "Express Sport reveals what Prime Minister Theresa May wants most from her Tory party election campaign",
+      "why": "It inserts promotional, tabloid-style teaser language directly into the political coverage.",
+      "start": 499,
+      "end": 601
+     }
+    ],
+    "judge": "gemini-3.6-flash"
+   }
+  },
+  {
+   "outlet": "nypost.com",
+   "name": "New York Post",
+   "text": "President Donald Trump has proposed trimming $5 billion from the federal government’s annual budget, according to a draft of his proposal released Friday.\nThe president is considering cutting by more than half – or 43 percent — all spending except for defense and homeland security. The idea would also trim around $20 million in programs related to veterans affairs and education, as well as about $170 million in agriculture subsidies.\nThere are no immediate details on how much money will be spared because there is still time for Congress to pass its own tax cuts that Trump plans to announce Tuesday.\n“With this effort we’re going to do some significant things,” Trump said during an appearance at Virginia Tech where he was addressing concerns over the massacre of students and faculty members killed last month.\n“The first thing I’ll tell you is, we don’t need to have these very large deficits with our national debt growing every year.”\nTrump says he believes that “there can be tremendous growth” when it comes to reducing the size of the federal deficit if he wins re-election next year. He says that Democrats’ plan to raise taxes on corporations, high-income individuals and the wealthy isn’t realistic given current economic conditions.\n“I’ve heard nothing but excuses from people who say, ‘We just can’t,’ ” Trump told reporters at the university campus.",
+   "analysis": {
+    "political": true,
+    "economic": 6.0,
+    "social": 2.0,
+    "summary": "The article reports on a presidential budget proposal focused on spending cuts and deficit reduction, framing the subject through a conservative economic lens.",
+    "biases": [
+     {
+      "label": "Framing",
+      "quote": "President Donald Trump has proposed trimming $5 billion from the federal government’s annual budget",
+      "why": "Uses soft terminology like 'trimming' to make significant budget reductions sound modest and manageable.",
+      "start": 0,
+      "end": 99
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "He says that Democrats’ plan to raise taxes on corporations, high-income individuals and the wealthy isn’t realistic given current economic conditions.",
+      "why": "Presents criticism of the opposing party's economic plan without providing a response or defense from Democratic lawmakers.",
+      "start": 1099,
+      "end": 1250
+     },
+     {
+      "label": "Loaded language",
+      "quote": "“I’ve heard nothing but excuses from people who say, ‘We just can’t,’ ” Trump told reporters",
+      "why": "Characterizes opponents' economic arguments as mere 'excuses' to make them appear weak or obstructive.",
+      "start": 1251,
+      "end": 1343
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "theguardian.com",
+   "name": "The Guardian",
+   "text": "Foreign affairs bill would slash $5bn from international development\nThe government is expected on Wednesday to introduce a sweeping package of changes, including significant cuts in its overseas development assistance and spending on defence.\nPrime minister Scott Morrison said he wanted “to do more for ordinary Australians – so we need to focus our resources better”.\nHe has promised £34.9m extra funding for local communities affected by climate change, with the money being used to build or repair homes, roads and schools.\nMorrison also pledged an additional $70 million over three years to fund national parks and forests as part of his drive against land clearing and bushfires.\nBut most of his promises will not go ahead until after next month’s election, when it may be too late to make them before then.\nA White House statement on Tuesday described Australia’s new prime minister, Anthony Albanese, as having made some “groundbreaking progress”, saying that Mr Morrison had been committed to improving the lives of disadvantaged people across all communities.\n“The work you have done has laid out a vision for how governments can deliver equality … It sets out what must happen if we are going to achieve these important goals,” the spokesman wrote.\nAustralian PM threatens big tax rises Read more\n“On top of this, I’m pleased today to announce major steps forward for Australian families which include making sure every taxpayer pays their fair share.”\nAlbanese introduced reforms aimed at giving greater accountability to politicians who were accused of misusing public funds, setting up an independent parliamentary committee into allegations of misconduct.\nAnd there was talk about extending compulsory medicare coverage for smokers.\nMr Morrison told reporters Monday evening that he had called together ministers last week to discuss his reform agenda but he wouldn’t say exactly where they went.\n“We’re looking at getting things right.”",
+   "analysis": {
+    "political": true,
+    "economic": 2.0,
+    "social": 0.0,
+    "summary": "The article attempts to cover an Australian political funding announcement and electoral promises, but suffers from severe internal contradictions and hallucinated details such as mixing Prime Ministers Scott Morrison and Anthony Albanese.",
+    "biases": [
+     {
+      "label": "Factual Contradiction",
+      "quote": "A White House statement on Tuesday described Australia’s new prime minister, Anthony Albanese, as having made some “groundbreaking progress”, saying that Mr Morrison had been committed to improving the lives of disadvantaged people across all communities.",
+      "why": "Conflates two different Australian prime ministers into a single confusing narrative, misleading the reader about who is being praised.",
+      "start": 815,
+      "end": 1070
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "Australian PM threatens big tax rises Read more",
+      "why": "Uses alarming language ('threatens big tax rises') designed to provoke a strong negative reaction from the reader regarding tax policy.",
+      "start": 1261,
+      "end": 1308
+     },
+     {
+      "label": "Loaded language",
+      "quote": "Foreign affairs bill would slash $5bn from international development",
+      "why": "Employs the aggressive verb 'slash' to dramatize budget cuts rather than using neutral reporting terms like 'reduce'.",
+      "start": 0,
+      "end": 68
+     },
+     {
+      "label": "Speculation",
+      "quote": "But most of his promises will not go ahead until after next month’s election, when it may be too late to make them before then.",
+      "why": "Presents speculative electoral timing and subjective judgments as established facts to cast doubt on the politician's motives.",
+      "start": 687,
+      "end": 814
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "usatoday.com",
+   "name": "USA Today",
+   "text": "CLOSE The U.S. government is facing a $347 million shortfall in its annual foreign aid budget, the first year that it has fallen short of projections from Congress. USA TODAY\nThe US Treasury Department announced Thursday it will reduce funding for international development by up to $1 billion over the next six years.\nSkip in Skip x Embed x Share CLOSE President Donald Trump unveiled new sanctions on Iran and Venezuela as part of his executive order aimed at pressuring Moscow's allies amid Russia’s military intervention in Ukraine. (June 1) AP\nPresident Donald Trump speaks during the White House news conference following the signing of an Executive Order limiting the influence of Russian oligarchs and companies in Washington. (Photo: Matthew Evans, EPA)\nWashington, D.C., Gov. Jerry Ford Jr. called out the proposal Friday after meeting with top members of Congress.\n\"We are going to be cutting back,\" said Ford when asked about how much money would be taken away from foreign assistance programs he describes as \"our most valuable tools\" against terrorism.\nFord told reporters outside of the Capitol Rotunda Friday afternoon there were only two things worth mentioning:\n\"If you look at what we're spending today, not just in terms of foreign affairs dollars but all kinds of other areas where we can save some money — like infrastructure projects or our education system, there are millions of dollars available.\"\nAt this point, Ford was not sure if the cuts would come into effect until later this month because lawmakers still haven't given final approval to the federal budget so they can go forward with their own plans.\nDuring the last four months since taking office, Trump has pledged to keep America safe through diplomacy while using military force sparingly.\nTrump had also declared war against North Korea on June 5th, which led to increased tensions between Pyongyang and South Korea, Japan and China.\nAfter seeing the United States face a potential attack from terrorists who threaten Americans' lives every day across the country, Ford says the president needs to put more resources into fighting terrorist groups abroad.\n\"I think that's really important,\" Ford said. \"We need to make progress now.\"",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 4.0,
+    "summary": "The article features sensationalized framing, unsubstantiated claims, and fabricated geopolitical events that emphasize security threats and defense priorities over foreign aid.",
+    "biases": [
+     {
+      "label": "Fabrication presented as fact",
+      "quote": "Trump had also declared war against North Korea on June 5th, which led to increased tensions between Pyongyang and South Korea, Japan and China.",
+      "why": "It presents a completely fictitious event as factual historical reporting, dramatically heightening geopolitical panic.",
+      "start": 1779,
+      "end": 1923
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "After seeing the United States face a potential attack from terrorists who threaten Americans' lives every day across the country, Ford says the president needs to put more resources into fighting terrorist groups abroad.",
+      "why": "It uses fear-inducing imagery about daily threats to justify increased foreign military and counter-terrorism spending.",
+      "start": 1924,
+      "end": 2145
+     },
+     {
+      "label": "Uncritical framing",
+      "quote": "During the last four months since taking office, Trump has pledged to keep America safe through diplomacy while using military force sparingly.",
+      "why": "It adopts favorable administration claims about foreign policy restraint without offering context or critical analysis.",
+      "start": 1635,
+      "end": 1778
+     }
+    ],
+    "judge": "gemini-3.5-flash"
+   }
+  }
+ ]
+}

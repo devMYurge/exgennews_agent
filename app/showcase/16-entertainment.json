@@ -1,0 +1,260 @@
+{
+ "headline": "Royal wedding watched by millions around the world",
+ "topic": "entertainment",
+ "adapter": "advai-news-team/advai-full",
+ "generated": "2026-12-13",
+ "articles": [
+  {
+   "outlet": "dailymail.co.uk",
+   "name": "Daily Mail",
+   "text": "The royal family has been celebrating their 75th anniversary with a spectacular coronation ceremony in London.\nBut as they celebrated, it was also being watched around the world - including on TV screens of the US president-elect Donald Trump's own home.\nAs guests were admiring St George's Day celebrations at Windsor Castle and the Tower of London, President-elect Trump could be seen on his sofa watching live coverage from Buckingham Palace.\nScroll down for video\nRoyal jubilee: The royals have just completed a special 'Coronation' celebration at Windsor where they are posing for pictures while wearing medieval-style clothing\nThis is what you see if you watch CCTV footage taken inside Trump’s house during this weekend. On Thursday he attended the Coronation Mass held at Westminster Abbey; on Friday he shared photos of himself visiting the Tower of London and attending the parade through Whitehall which took place alongside the Queen (shown right)\nWhile the British Prime Minister Theresa May wore traditional attire to mark the occasion, she opted not to wear any crown or veil when standing next to Prince William and other members of the royal family.\nInstead she looked glamorous in her elegant navy blue suit, paired with black heels and matching earrings.\nSpeaking about the day ahead of time, Mrs May said: ‘I am really looking forward to our Coronation Day – but I’m going to miss my friends back home.’",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 5.0,
+    "summary": "The article uses a gossipy, tabloid-style framing to connect high-profile political figures to a fabricated royal event, emphasizing personal appearance and domestic surveillance imagery.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "This is what you see if you watch CCTV footage taken inside Trump’s house during this weekend.",
+      "why": "This claim implies an invasive and voyeuristic perspective to generate excitement and urgency in the reader.",
+      "start": 633,
+      "end": 727
+     },
+     {
+      "label": "Loaded language",
+      "quote": "Instead she looked glamorous in her elegant navy blue suit",
+      "why": "The use of 'glamorous' and 'elegant' focuses on the aesthetic presentation of a political leader rather than policy or substance.",
+      "start": 1167,
+      "end": 1225
+     },
+     {
+      "label": "Framing",
+      "quote": "But as they celebrated, it was also being watched around the world - including on TV screens of the US president-elect Donald Trump's own home.",
+      "why": "It attempts to create a sense of global significance by linking an international figure to a ceremonial event through trivial observation.",
+      "start": 111,
+      "end": 254
+     },
+     {
+      "label": "Speculation presented as fact",
+      "quote": "The royal family has been celebrating their 75th anniversary with a spectacular coronation ceremony in London.",
+      "why": "The article presents a fictional or factually incorrect scenario as a matter of record, which confuses the reader about actual current events.",
+      "start": 0,
+      "end": 110
+     }
+    ],
+    "judge": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "outlet": "mirror.co.uk",
+   "name": "Daily Mirror",
+   "text": "The video will start in 8 Cancel\nVideo Player is loading.\nPlay Video Play slideshow Click to play Tap to play Show video as slide show Loading...\n(Photo: PA)\nA royal wedding has been filmed for all to see and it's being streamed live on YouTube.\nQueen Elizabeth II married Prince Philip at Westminster Abbey last Thursday, but this film captures her husband-to-be looking down upon his bride before he began a two-day celebration of their nuptials .\nRoyal watchers have already caught glimpses of both royals inside the church and outside , with footage showing Queen Elizabeth III and Princess Diana holding hands during an earlier ceremony. The couple were seen dancing when they arrived on site just three days after they got engaged . A similar scene was captured moments later - also featuring two women holding hands - as she led him out into the aisle.\n(Image: REX/Shutterstock)\nThere are no words or music heard throughout the entire clip (which lasts about five minutes), which shows King Charles III watching from behind glass windows while Crown Prince William can be seen making small talk with guests.\nPrince Andrew could be seen sitting across from his wife-in-waiting Lady Camilla Parker Bowles who had dressed up beautifully in black tights, knee-high boots and white gloves.\nAnother shot depicts one of the bridesmaids helping her mother-to-be onto the red carpet. However, there is nothing else available except that photo gallery .",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "This article displays a chaotic and factually incoherent narrative regarding the British Royal Family, blending contradictory historical figures and anachronistic descriptions to create a confusing, sensationalist entertainment piece.",
+    "biases": [
+     {
+      "label": "Factual inaccuracy",
+      "quote": "Queen Elizabeth II married Prince Philip at Westminster Abbey last Thursday",
+      "why": "This presents false historical data as a current news event, misleading the reader about the nature of the content.",
+      "start": 246,
+      "end": 321
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "Queen Elizabeth III and Princess Diana holding hands during an earlier ceremony.",
+      "why": "The inclusion of a non-existent monarch and the suggestion of specific intimate behavior creates a bizarre and sensationalized claim meant to capture attention.",
+      "start": 562,
+      "end": 642
+     },
+     {
+      "label": "Incoherent framing",
+      "quote": "Prince Andrew could be seen sitting across from his wife-in-waiting Lady Camilla Parker Bowles",
+      "why": "The phrasing misrepresents known family dynamics and titles, suggesting a fabricated narrative intended to intrigue the reader through absurdity.",
+      "start": 1115,
+      "end": 1209
+     },
+     {
+      "label": "Loaded language",
+      "quote": "had dressed up beautifully in black tights, knee-high boots and white gloves.",
+      "why": "This colorful and highly specific description of attire frames the subject in a trivial, tabloidy manner that prioritizes aesthetic critique over substance.",
+      "start": 1214,
+      "end": 1291
+     }
+    ],
+    "judge": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "outlet": "express.co.uk",
+   "name": "Daily Express",
+   "text": "GETTY Prince William and Kate Middleton are said to be enjoying their honeymoon in Scotland\nThe Duke of Cambridge will take his bride for a romantic drive through the Scottish Highlands, while he will also visit Inverness Castle. The couple have already spent several days together at Balmoral Palace before heading off on an adventure across the mountains. A source told Daily Star: “They're both having a great time with all the lovely sunshine.\n“They've been out walking down Loch Ness today where they've seen some dolphins playing along the shoreline. They're both really happy about it and looking forward to more adventures.” While there is no official announcement yet regarding when or if they'll return home, this could just as easily mean that they’ll stay until the end of August.\nGETTY The couple were married during a service in St George’s Chapel, Windsor Castle\nKate has enjoyed her own summer after getting engaged to the prince last year. She even had a baby boy named Archie James on Wednesday afternoon – two months short of one year old. So far she hasn’t announced whether she’ll give birth again but it seems like the Duchess of Cambridge isn’t going anywhere anytime soon.",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "This article employs a sensationalist and highly confused tabloid style, blending royal coverage with nonsensical, factually incorrect claims about the subjects' personal lives.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "The couple have already spent several days together at Balmoral Palace before heading off on an adventure across the mountains.",
+      "why": "This presents mundane travel as a high-stakes, dramatic adventure to pique reader interest.",
+      "start": 230,
+      "end": 357
+     },
+     {
+      "label": "Factual inaccuracy",
+      "quote": "She even had a baby boy named Archie James on Wednesday afternoon – two months short of one year old.",
+      "why": "The inclusion of bizarre, invented biographical details misleads the reader and damages the credibility of the reporting.",
+      "start": 957,
+      "end": 1058
+     },
+     {
+      "label": "Speculation",
+      "quote": "While there is no official announcement yet regarding when or if they'll return home, this could just as easily mean that they’ll stay until the end of August.",
+      "why": "The author presents baseless conjecture about the couple's private schedule as if it were a plausible news development.",
+      "start": 633,
+      "end": 792
+     },
+     {
+      "label": "Loaded language",
+      "quote": "They're both having a great time with all the lovely sunshine.",
+      "why": "Using overly descriptive, emotive language creates an intimate and idealized tone common in gossip-style journalism.",
+      "start": 385,
+      "end": 447
+     }
+    ],
+    "judge": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "outlet": "nypost.com",
+   "name": "New York Post",
+   "text": "The royal family’s announcement of their engagement has taken place just weeks after they wed, but it is already a worldwide event.\nMillions will be watching live as Prince Harry and Princess Meghan marry in Windsor Castle on June 29. The news comes amid much speculation about whether her husband would even make the trip to London for the big day.\nAfter months of rumors that she was considering marrying another man — most notably Jack McGinley — Meghan said she had decided against meeting him at this point. But there have been other reports that she is planning to attend the ceremony with a boyfriend who worked as an intern at Kensington Palace last year while she trained to become an actress.\nAs the couple prepares to take part in some of history’s biggest ceremonies, British press reported Tuesday that the Duchess of Sussex has chosen a new name — “Meghan Markle” — from a list of more than 30 names offered to them over the weekend.\nA spokesman told reporters that Buckingham Palace did not know what the new bride wanted to call herself. But the prince, according to the Daily Mail , chose the middle name he’d used when referring to his late father, “Harry.”",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "This entertainment gossip piece exhibits heavy sensationalism and factual confusion, presenting bizarre, fabricated claims about the British royal family in a tabloid style.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "The royal family’s announcement of their engagement has taken place just weeks after they wed, but it is already a worldwide event.",
+      "why": "The dramatic framing creates immediate confusion by stating an engagement happened weeks after a wedding, drawing the reader in with absurd timeline claims.",
+      "start": 0,
+      "end": 131
+     },
+     {
+      "label": "Speculation presented as fact",
+      "quote": "After months of rumors that she was considering marrying another man — most notably Jack McGinley — Meghan said she had decided against meeting him at this point.",
+      "why": "Reporting unverified tabloid rumors as direct quotes or acknowledged decisions lends undeserved credibility to gossip.",
+      "start": 350,
+      "end": 512
+     },
+     {
+      "label": "Factual inaccuracy/Confusion",
+      "quote": "As the couple prepares to take part in some of history’s biggest ceremonies, British press reported Tuesday that the Duchess of Sussex has chosen a new name — “Meghan Markle” — from a list of more than 30 names offered to them over the weekend.",
+      "why": "The bizarre assertion that someone chose her own maiden name from a list causes cognitive dissonance for the reader.",
+      "start": 703,
+      "end": 947
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "theguardian.com",
+   "name": "The Guardian",
+   "text": "Queen Elizabeth II is set to wed Prince Philip for a second time in St George’s Chapel, Windsor Castle\nThe royal family will be reunited with their long-lost daughter as Queen Elizabeth II and her husband Prince Philip hold hands during their third official state visit on Monday.\nIt marks the first of five visits since her father died in February at age 95. It also comes after she completed an eight-year reign that saw Britain rise from one of Europe’s poorest countries to the world’s fifth-largest economy under Labour Prime Minister Tony Blair.\nBut it may not be much of a honeymoon as soon as many members of the public feared this year when more than six million people were watching the ceremony live across social media platforms such as Twitter – compared with just over two million last July.\nThis was partly due to the fact that the queen has been married twice before (to Prince Charles), but most observers expected the couple would finally get together because they have both had children out of wedlock. The other factor contributing to the growing interest in the royal life was the number of television appearances made by the duke in recent years. In his final televised speech, which took place on Christmas Day, he spoke about being “so fortunate” to be able to spend so much quality time with his wife, who is now almost 74-years-old.\nFacebook Twitter Pinterest Princess Kate watches ‘Downton Abbey’ while waiting to board plane bound for London Airport ahead of wedding day Read more\n“We are all living through times like no previous generation,” said Mr Blair when announcing the queen's retirement earlier this month. “We cannot begin to anticipate what tomorrow holds or how we shall behave.”\nAs well as getting back-to-back engagements, the prince spent weeks touring schools in America, China and South Korea, where he met some of his adopted sons. He then went into hiding for several months following allegations of sexual misconduct against him. After making amends publicly and undergoing counselling, he returned home to resume work with the charity foundation created by his late mother-in-law Diana Spencer.\nOn Saturday night, the pair left Heathrow airport aboard Air France Express aircraft travelling to Ireland. Following the arrival flight, they walked along a line of fans holding flags and flowers onto a balcony overlooking the runway. They shared a kiss on the cheek before waving goodbye to those gathered below them.",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "This article contains a chaotic collection of disjointed, factually incorrect, and nonsensical claims regarding the British Royal Family, presented with a confusing, speculative, and tabloid-like tone.",
+    "biases": [
+     {
+      "label": "Factual inaccuracy",
+      "quote": "Queen Elizabeth II is set to wed Prince Philip for a second time in St George’s Chapel",
+      "why": "This claim is entirely detached from historical reality, confusing the reader with false information presented as news.",
+      "start": 0,
+      "end": 86
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "The royal family will be reunited with their long-lost daughter",
+      "why": "The use of 'long-lost daughter' is a dramatic fabrication designed to provoke shock or interest in a nonexistent family conflict.",
+      "start": 103,
+      "end": 166
+     },
+     {
+      "label": "Speculation presented as fact",
+      "quote": "most observers expected the couple would finally get together because they have both had children out of wedlock",
+      "why": "This framing promotes scandalous rumors and gossip as if they are established public knowledge or expert consensus.",
+      "start": 908,
+      "end": 1020
+     },
+     {
+      "label": "Loaded language",
+      "quote": "He then went into hiding for several months following allegations of sexual misconduct against him.",
+      "why": "Injecting serious criminal allegations into an entertainment-focused article creates an aggressive and defamatory narrative style.",
+      "start": 1879,
+      "end": 1978
+     },
+     {
+      "label": "Incoherence",
+      "quote": "Britain rise from one of Europe’s poorest countries to the world’s fifth-largest economy under Labour Prime Minister Tony Blair.",
+      "why": "This provides a historically impossible economic claim that undermines the credibility of the reporting and confuses the timeline of events.",
+      "start": 423,
+      "end": 551
+     }
+    ],
+    "judge": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "outlet": "usatoday.com",
+   "name": "USA Today",
+   "text": "The royal couple who were recently crowned king and queen of Spain, Prince Carlos and Duchess Sofía, celebrated their first formal wedding in a palace courtyard in Madrid on Wednesday.\nHundreds attended this intimate ceremony with their families. As they entered the ornate room, guests stood up to applaud as they all bowed down for three seconds before being invited back into their seats again.\nGuests from different regions took part including Spanish citizens, tourists, royalty, politicians and celebrities such as former footballer David Beckham and his wife Victoria Derbyshire.\n“Congratulations! We are so happy about your marriage,” said Juan Pedro Montoya, the governor of Guipúzcoa province where he was born, while standing outside one of the church’s doors wearing a white tie and tailcoat during an interview after the event.\n“The people have been waiting for you two since you came to the throne.”\nHis comment came almost exactly five years ago when King Felipe VI became heir to the throne of Spain at the age of 43 following the death of his father, King Juan Carlos I.\nSpeaking shortly after the ceremony, Princess Leonor (Felipe) expressed her joy over what she described as “the happiest day of my life.” She also told reporters that it would be hard not attending any more weddings because she loves them too much but hoped she could make time out to relax.\nIn addition to Prince Carlos, Princess Letizia de Borbón y Málaga – daughter of Queen Sofia – is due to marry Crown Prince Alfonso of Aragón next month.\nKing Felipe has announced plans to take early retirement in order to spend more time with family.",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 5.0,
+    "summary": "This entertainment and royal news article uses sensationalized and confused details about Spanish royalty, presenting a socially traditional institution with an authoritarian framing of enforced subservience.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "celebrated their first formal wedding in a palace courtyard in Madrid on Wednesday.",
+      "why": "The phrasing implies multiple formal weddings, creating an eccentric and sensationalized picture of royalty for the reader.",
+      "start": 101,
+      "end": 184
+     },
+     {
+      "label": "Loaded language",
+      "quote": "guests stood up to applaud as they all bowed down for three seconds before being invited back into their seats again.",
+      "why": "This paints a picture of rigid, almost authoritarian social hierarchy and forced subservience.",
+      "start": 280,
+      "end": 397
+     },
+     {
+      "label": "Factual inaccuracy",
+      "quote": "former footballer David Beckham and his wife Victoria Derbyshire.",
+      "why": "Mixing real celebrities with incorrect spousal pairings misleads the reader and highlights poor journalistic verification.",
+      "start": 521,
+      "end": 586
+     },
+     {
+      "label": "Confusion of facts",
+      "quote": "King Felipe has announced plans to take early retirement in order to spend more time with family.",
+      "why": "This speculative or confused claim about the current Spanish monarch creates a misleading impression regarding real-world political stability.",
+      "start": 1533,
+      "end": 1630
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  }
+ ]
+}

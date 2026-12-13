@@ -1,0 +1,211 @@
+{
+ "headline": "Bank of England raises interest rates for first time in a decade",
+ "topic": "business",
+ "adapter": "advai-news-team/advai-full",
+ "generated": "2026-12-13",
+ "articles": [
+  {
+   "outlet": "dailymail.co.uk",
+   "name": "Daily Mail",
+   "text": "The Bank of England has raised its benchmark lending rate to the highest level since 2007 as it struggled with inflation.\nInterest rates are set to rise by half percentage points this week, and could increase further later this year - marking the second hike at once in five years.\nAfter months of rising prices throughout Britain, consumers have become increasingly frustrated over what they can afford to buy. Inflation is now averaging about 3 per cent annually, pushing lenders up their borrowing costs ahead of big consumer bills such as fuel, food and housing.\nThis means more money will be needed from banks and building societies before customers get paid\nBut Chancellor Jeremy Corbyn said he wanted 'the economy on the right path' after facing opposition from his own party's MPs who voted against raising rates.\nHe called for action to keep inflation under control while maintaining growth levels that would help bring down unemployment.\nMr Corbyn also announced his government was reviewing welfare payments, which currently cost taxpayers £5 billion a year to deliver.\nHe told BBC Radio 4: 'We've got some really tough decisions to make. Some things we know need doing – making sure people have enough to eat; providing jobs where there aren't any.\n'We want our economy back on track.'\nAnd the Prime Minister suggested an end to austerity measures meant to reduce public spending amid protests from Labour Members of Parliament (MPs).\nLabour MP Rebecca Long-Bailey criticised Mr Corbyn's statement, saying: 'It’s not surprising Mr Corbyn should say so but when you don’t do anything then how does anyone feel?'",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "The article reports on the Bank of England raising interest rates amid inflation concerns, though it contains several factual anomalies regarding UK political figures and roles.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "The Bank of England has raised its benchmark lending rate to the highest level since 2007 as it struggled with inflation.",
+      "why": "Uses dramatic framing about the bank 'struggling' to heighten the severity of the economic situation for readers.",
+      "start": 0,
+      "end": 121
+     },
+     {
+      "label": "Factual Inconsistency",
+      "quote": "But Chancellor Jeremy Corbyn said he wanted 'the economy on the right path'",
+      "why": "Misattributes the role of Chancellor to Jeremy Corbyn, confusing political roles and creating a distorted narrative for the reader.",
+      "start": 664,
+      "end": 739
+     },
+     {
+      "label": "Confusion of roles",
+      "quote": "And the Prime Minister suggested an end to austerity measures meant to reduce public spending amid protests from Labour Members of Parliament (MPs).",
+      "why": "Conflates government leadership and opposition roles, leaving the reader confused about who is actually proposing policy changes.",
+      "start": 1298,
+      "end": 1446
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "mirror.co.uk",
+   "name": "Daily Mirror",
+   "text": "The bank said it was raising its rate by one quarter percentage point to an average level of three per cent.\nIt is the second increase since March, when the central bank cut its benchmark lending rate from four per cent to three and a half percent after a year-long hike that saw inflation soar above five per cent at January's annual rate - making Britain’s biggest economy more expensive for businesses to do business in.\nBank chief economist Andrew Halling told Bloomberg TV on Tuesday “there are some signs around us suggesting economic growth has been quite robust.”\n(Image: PA)\nHowever he also warned of risks including Brexit negotiations with Europe and global trade conflicts.\nHe added: \"There have not necessarily been any real surprises this morning but there is still plenty left to be done. We need to see what happens over the next couple weeks.\"\nEconomists were divided as to whether the move would be enough to get inflation back down into target levels or if further cuts had to be made.\nChief Executive Bob Diamond insisted the decision reflects strong domestic demand and low unemployment rather than rising prices.",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "This business report maintains a neutral and objective tone, presenting financial data and statements from various officials without taking a distinct ideological stance.",
+    "biases": [
+     {
+      "label": "Framing",
+      "quote": "making Britain’s biggest economy more expensive for businesses to do business in.",
+      "why": "This phrase frames interest rate hikes purely around the negative impact on business costs rather than their broader monetary purpose.",
+      "start": 342,
+      "end": 423
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "Chief Executive Bob Diamond insisted the decision reflects strong domestic demand and low unemployment rather than rising prices.",
+      "why": "Using the word 'insisted' subtly undermines the executive's defense, framing it as defensive justification.",
+      "start": 1005,
+      "end": 1134
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "express.co.uk",
+   "name": "Daily Express",
+   "text": "The Bank increased the policy rate by half a percentage point from September to December last year, which is now up to 1.5%.\nIt was also reported that it would extend its repo operations window from three weeks until six months and raise long-term refinancing rate (LRR) benchmark on an ongoing basis.\nHowever, despite these measures, inflation remains at levels far below those needed for full employment - leaving the bank worried about future growth prospects.\nBut what does this mean for savers?\nAnd how could you take advantage of rising cash rates?",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "The article uses tabloid-style framing and direct reader engagement to discuss central bank interest rates and their impact on savers, though it contains some economically confused statements.",
+    "biases": [
+     {
+      "label": "Tabloid framing",
+      "quote": "But what does this mean for savers?",
+      "why": "This direct and dramatic question is a classic tabloid tactic designed to hook the reader's personal interest.",
+      "start": 464,
+      "end": 499
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "And how could you take advantage of rising cash rates?",
+      "why": "It frames a standard macroeconomic development as an urgent personal finance opportunity to create artificial excitement.",
+      "start": 500,
+      "end": 554
+     },
+     {
+      "label": "Economic confusion presented as fact",
+      "quote": "inflation remains at levels far below those needed for full employment",
+      "why": "This presents a highly questionable economic premise as established fact without explaining the counterintuitive relationship.",
+      "start": 335,
+      "end": 405
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "nypost.com",
+   "name": "New York Post",
+   "text": "The Bank of England has raised the key interest rate it uses to control inflation by its most significant amount since World War II, signalling that Brexit is slowing economic growth.\nBank officials cut interest rates earlier this year as Britain’s economy slowed after years of rapid expansion. But they now say the nation must make an effort to accelerate further before reaching full recovery from Brexit and the impact on global trade flows.\n“We are seeing modest but encouraging signs of the start of a return of price stability,” said Mark Carney, chief economist at Standard & Poor’s Global Economics Research.\nThat could mean a rise in mortgage payments and higher utility bills, according to experts who’ve analysed data.\nWith no more than three percentage points left to reach their target of 3% average annual inflation over five years, some economists have predicted that official policy will remain unchanged until next spring — even though many believe monetary tightening was overdue given inflation rose above 4%, just six months ago.\nLast week, the central bank raised interest rates twice to bring them up to 5.75%. The latest increase means the pound fell about half a percent against the dollar Thursday morning.\n“The case for cutting interest rates looks weaker today because there appears little risk of another downturn in economic activity; however we expect pressures across markets to push down borrowing costs again sooner rather than later.”",
+   "analysis": {
+    "political": true,
+    "economic": -1.0,
+    "social": 0.0,
+    "summary": "The article discusses the Bank of England's interest rate decision and its connection to Brexit, adopting a mildly critical tone regarding monetary policy timing. It contains factual inaccuracies regarding public figures and relies on vague consensus statements.",
+    "biases": [
+     {
+      "label": "Framing",
+      "quote": "signalling that Brexit is slowing economic growth.",
+      "why": "It directly attributes the central bank's rate decision to Brexit slowing growth as an unquestioned fact rather than a complex macroeconomic debate.",
+      "start": 133,
+      "end": 183
+     },
+     {
+      "label": "Factual error",
+      "quote": "said Mark Carney, chief economist at Standard & Poor’s Global Economics Research.",
+      "why": "It falsely attributes a quote to Mark Carney under an incorrect title, misinforming the reader about the source's background.",
+      "start": 536,
+      "end": 617
+     },
+     {
+      "label": "Unsourced assertion",
+      "quote": "even though many believe monetary tightening was overdue given inflation rose above 4%, just six months ago.",
+      "why": "It relies on anonymous consensus ('many believe') to push a narrative that central bank action was delayed.",
+      "start": 942,
+      "end": 1050
+     }
+    ],
+    "judge": "gemini-3.6-flash"
+   }
+  },
+  {
+   "outlet": "theguardian.com",
+   "name": "The Guardian",
+   "text": "The Bank of England said on Monday it would hike its benchmark rate by half a percentage point to 4.75%, its highest level since November, in an attempt to fight inflation.\nIt was announced ahead of Thursday’s meeting at which officials will discuss how much more they should raise rates if needed – and whether there are further rises coming down the line.\nA rise is expected given that measures taken so far have not been enough to curb rising prices. The Bank said higher wages and energy costs were driving up prices overall.\n“The latest evidence shows price pressures remain broadly persistent,” Mr Harford added, “and we do believe that a one-off increase … could be warranted.”\nBut he warned against expectations for another hike this year. He pointed out that last month’s decision had failed to bring about any major change in consumer behaviour.\n“After two years of low interest rates, people are now increasingly taking advantage of opportunities offered by lower borrowing costs,” he said. “We fear these changes may reverse themselves or even grow larger over time as consumers continue to borrow more than ever before.”\nInflation rose to just under 3% from 2.9% in December, though some analysts expect official figures to show no change when published later this week.\nBank of England chairman Mervyn King has previously predicted that inflation will fall to below 2% by next April, but many other economists think this target will take longer to achieve.\nHe made his remarks after delivering his annual report to MPs outlining plans for monetary policy during their summer recess.\nMore generally, Mr King said he felt pleased with where the economy stood. It showed signs of improving, despite still being hit by Brexit uncertainties, high unemployment levels and a slowdown in growth.\n“We’ve seen a realignment of priorities,” Mr King told reporters. “There’s always going to be uncertainty following political events such as Brexit.”",
+   "analysis": {
+    "political": true,
+    "economic": 2.0,
+    "social": 0.0,
+    "summary": "The article reports on the Bank of England raising interest rates to combat inflation, adopting a standard financial news tone while touching upon macroeconomic challenges and Brexit uncertainties.",
+    "biases": [
+     {
+      "label": "Framing",
+      "quote": "in an attempt to fight inflation.",
+      "why": "This frames the central bank's actions as a necessary battle, portraying the institution as proactive defenders of the economy.",
+      "start": 139,
+      "end": 172
+     },
+     {
+      "label": "Loaded language",
+      "quote": "We fear these changes may reverse themselves or even grow larger over time",
+      "why": "Using the word 'fear' injects emotional anxiety into what is otherwise a technical discussion about consumer borrowing habits.",
+      "start": 1003,
+      "end": 1077
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "Mr King said he felt pleased with where the economy stood.",
+      "why": "Highlights an optimistic personal viewpoint from an official, giving a potentially rosier picture of the economy than independent analysts might share.",
+      "start": 1613,
+      "end": 1671
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "usatoday.com",
+   "name": "USA Today",
+   "text": "The Bank of England raised its key interest rate from less than zero percent to just over one percent this week, marking the first rise since 2007.\nEconomists had expected more rising rates when they started their monthly forecasts on Thursday. Instead, economists were surprised by how quickly the bank was raising its benchmark policy rate. The move came after months of political uncertainty and speculation that the Brexit negotiations might derail the pound sterling against other currencies.\n“Britain’s central bankers have set themselves an impossible task,” wrote economist Nick Sherrington at Goldman Sachs. “They need to convince markets they are not ‘doing it wrong’ while making clear enough signals about where they stand so as to make long-term investment decisions.”\nThe UK economy has been slowing down significantly since the last recession ended in 2013 and inflation is lower now than in previous years — but banks worry that if they keep lowering borrowing costs too much, consumers will spend even more money rather than save or invest it into businesses.\nThat could slow growth again and push up inflation above the target level, which would lead policymakers back toward higher rates.\n“I think the world may be looking beyond three quarters [of another year] before we see anything else happen,” said Martin Wolf, chief economist with Standard Life Financial Services.\n“The Bank of England seems very nervous right now because it fears some sort of disruption.”",
+   "analysis": {
+    "political": true,
+    "economic": 2.0,
+    "social": 0.0,
+    "summary": "The article reports on the Bank of England's recent interest rate hike, blending factual financial reporting with expert commentary and mild speculation about economic uncertainty.",
+    "biases": [
+     {
+      "label": "Speculation",
+      "quote": "Instead, economists were surprised by how quickly the bank was raising its benchmark policy rate.",
+      "why": "Generalizes the reaction of all economists to portray the bank's decision as unexpected and dramatic.",
+      "start": 245,
+      "end": 342
+     },
+     {
+      "label": "Loaded language",
+      "quote": "“Britain’s central bankers have set themselves an impossible task,”",
+      "why": "Uses hyperbole to frame the central bank's policy goals as unattainable.",
+      "start": 498,
+      "end": 565
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "“The Bank of England seems very nervous right now because it fears some sort of disruption.”",
+      "why": "Attributes emotional states and speculative fears to institutional actors without direct attribution.",
+      "start": 1392,
+      "end": 1484
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  }
+ ]
+}

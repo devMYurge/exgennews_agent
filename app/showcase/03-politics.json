@@ -1,0 +1,226 @@
+{
+ "headline": "Prime Minister faces Tory rebellion over Brexit deal",
+ "topic": "politics",
+ "adapter": "advai-news-team/advai-full",
+ "generated": "2026-12-13",
+ "articles": [
+  {
+   "outlet": "dailymail.co.uk",
+   "name": "Daily Mail",
+   "text": "Brexit is a hot topic in Parliament with Conservative leaders on the brink of revolt.\nBut it's not just Theresa May who has been under pressure to change her plans after new figures showed she had let down her constituents.\nThe Tories have called for the prime minister to drop out of talks and launch an emergency election, while Labour wants more time to reach a compromise with Brussels before they decide what happens next.\nAnd now some MPs are calling for Nigel Farage - Britain's longest-serving MEP since his first stint as leader of the Conservatives in Europe - to come back from sabbatical so he can take charge of the negotiations.\nOne MP told The Guardian: 'We need someone like him. He’s got the experience.'\nBrexit is a hot topic in Parliament with Conservative leaders on the brink of revolt\nLabour has also raised concerns that there will be no agreement without another vote on Article 50, which would force the UK into triggering its own divorce process if no settlement was reached within two years.\nHowever, Mr Corbyn insists he won't allow this unless British interests dictate otherwise and says he will continue to seek a negotiated solution to the crisis.\nAsked about potential changes to the rules following the French referendum decision, which triggered the EU to enter into full divorce proceedings last month, the PM said: ‘If we go ahead with our current plan then I hope other countries do too.’",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 3.0,
+    "summary": "The article uses dramatic tabloid framing to portray Westminster in a state of chaos over Brexit, criticizing Theresa May's leadership while favorably highlighting Nigel Farage as an experienced alternative.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "Conservative leaders on the brink of revolt.",
+      "why": "Uses hyperbolic phrasing to amplify political disagreement into an imminent, dramatic uprising.",
+      "start": 41,
+      "end": 85
+     },
+     {
+      "label": "Unsubstantiated claim",
+      "quote": "new figures showed she had let down her constituents.",
+      "why": "States as fact that the Prime Minister failed her constituents without naming the data or explaining the metric used.",
+      "start": 170,
+      "end": 223
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "'We need someone like him. He’s got the experience.'",
+      "why": "Provides an anonymous, uncritical endorsement that promotes Nigel Farage without presenting any opposing perspective.",
+      "start": 669,
+      "end": 721
+     },
+     {
+      "label": "Loaded language",
+      "quote": "negotiated solution to the crisis.",
+      "why": "Frames ongoing diplomatic and legislative negotiations as a full-blown emergency to heighten urgency.",
+      "start": 1145,
+      "end": 1179
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "mirror.co.uk",
+   "name": "Daily Mirror",
+   "text": "The prime minister has been criticised for not announcing a full list of the UK's trade deals before leaving the EU .\nBut Mr Johnson says he is happy to announce his plans after all.\nHe said he wanted to \"avoid any misunderstanding\" as ministers prepare to leave next year, and will do so when they can confirm their positions on economic negotiations with other countries.\n(Image: Getty)\nMr Johnson faced criticism yesterday from business leaders who warned that if Britain leaves without a deal it could be hit by tariffs imposed by its trading partners.\nIn an interview in the Telegraph newspaper , he insisted that was unlikely.\n\"It won't happen. I am sure we are going to have some sort of deal.\"\n(Image: Rex Features)\nAsked what kind of deal there might be, he replied: “There’s no question of us having a tariff-free agreement; you cannot have one where you’re still within the EU.”\nIt comes despite reports suggesting the government had considered including talks about Irish border arrangements - which were scrapped last week ahead of a general election - into the terms of the treaty.\n(Image: AFP/Getty Images)\nSpeaking today at Downing Street, however, Mr Johnson dismissed the idea that Ireland would ever get involved in such discussions.\n“We’ve got everything sorted out,” he said.",
+   "analysis": {
+    "political": true,
+    "economic": -1.0,
+    "social": 0.0,
+    "summary": "The piece frames Boris Johnson through the lens of external criticism and warnings from business leaders, highlighting his breezy dismissals of Brexit trade risks.",
+    "biases": [
+     {
+      "label": "Framing",
+      "quote": "The prime minister has been criticised for not announcing a full list of the UK's trade deals before leaving the EU .",
+      "why": "It opens the story by framing Johnson negatively around criticism before identifying who is raising the concern.",
+      "start": 0,
+      "end": 117
+     },
+     {
+      "label": "Vague sourcing",
+      "quote": "Mr Johnson faced criticism yesterday from business leaders who warned that if Britain leaves without a deal it could be hit by tariffs imposed by its trading partners.",
+      "why": "It references an anonymous, collective group of 'business leaders' to challenge the prime minister's position without citing specific individuals or organisations.",
+      "start": 389,
+      "end": 556
+     },
+     {
+      "label": "Subjective tone",
+      "quote": "In an interview in the Telegraph newspaper , he insisted that was unlikely.",
+      "why": "The verb 'insisted' subtly frames Johnson's assertion as defensive pushback against grounded warnings.",
+      "start": 557,
+      "end": 632
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "express.co.uk",
+   "name": "Daily Express",
+   "text": "The PM has been criticised for failing to explain how the country will leave and is facing a backlash in parliament, with senior Conservatives warning of “deep divisions” within their party.\nBut Downing Street says it remains committed to negotiating the UK’s exit from the European Union as agreed last month by Theresa May at EU summit in Brussels on Tuesday. The prime minister said she was confident that her government would deliver its key terms – including an end to free movement between Britain and Europe.\nSpeaking after meeting with Conservative MPs, Mr Corbyn said he had expressed his concerns about the Government's position before leaving the House of Commons .\nMr Corbyn added: \"It's clear there are some very deep divisions within our own party which I think we need to resolve.”\nPrime Minister’s Speech Rebuffs Tories Fri, June 1, 2018 At the weekend's cabinet meeting, Theresa May appeared ready to take back control but was beaten again - this time over Brexit Read more\nTheresa May has already faced criticism from MPs who have raised questions about what the country could expect when it leaves the bloc following negotiations next year.\nIn particular, many want assurances that they can maintain access to vital services such as healthcare or passport-free travel.\nHowever, David Davis MP told the BBC that Labour still believes its members should vote against any agreement until all concerns have been addressed.\nHe said: \"They've got no confidence in us yet.\"\nLabour leader Jeremy Corbyn also wants a referendum on whether Britain should remain in the single market and customs union.",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 1.0,
+    "summary": "The piece uses conflict-driven framing and sensationalist language to highlight political infighting and chaos surrounding Brexit negotiations. Its tone is adversarial, emphasizing government vulnerability and parliamentary division.",
+    "biases": [
+     {
+      "label": "Conflict framing",
+      "quote": "The PM has been criticised for failing to explain how the country will leave and is facing a backlash in parliament, with senior Conservatives warning of “deep divisions” within their party.",
+      "why": "It frames the political process primarily around conflict, failure, and division rather than substantive policy details.",
+      "start": 0,
+      "end": 190
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "Theresa May appeared ready to take back control but was beaten again - this time over Brexit",
+      "why": "It employs dramatic, combat-oriented language to portray political discussions as humiliating personal defeats.",
+      "start": 888,
+      "end": 980
+     },
+     {
+      "label": "Vague sourcing",
+      "quote": "In particular, many want assurances that they can maintain access to vital services such as healthcare or passport-free travel.",
+      "why": "It uses the ambiguous term 'many' to make broad claims without identifying who specifically holds those concerns.",
+      "start": 1160,
+      "end": 1287
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "nypost.com",
+   "name": "New York Post",
+   "text": "The Tories have faced a revolt from their own party after it was discovered that Mr May’s draft agreement on leaving the European Union is missing key clauses, according to MPs.\nIt emerged today that the prime minister had written an initial version of her blueprint for Britain’s departure without even consulting colleagues at Downing Street or in other departments – and with no one reading through his work before sending it out.\nA source said he’d sent it off “as if it were his signature,” but as Conservative MP Liam Fox pointed out there are “a number” of issues which need attention.",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "The piece adopts a critical and dramatic tabloid tone, depicting the Prime Minister as isolated, reckless, and facing internal mutiny over Brexit negotiations.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "The Tories have faced a revolt from their own party",
+      "why": "It uses heightened, dramatic conflict phrasing to characterize internal party disagreement as an open rebellion.",
+      "start": 0,
+      "end": 51
+     },
+     {
+      "label": "Unverified sourcing",
+      "quote": "A source said he’d sent it off “as if it were his signature,”",
+      "why": "It relies on an anonymous quote containing vivid personal criticism without providing verifiable context or corroboration.",
+      "start": 434,
+      "end": 495
+     },
+     {
+      "label": "Framing",
+      "quote": "without even consulting colleagues at Downing Street or in other departments – and with no one reading through his work before sending it out.",
+      "why": "It presents the drafting process in absolute terms of total negligence to emphasize procedural incompetence.",
+      "start": 291,
+      "end": 433
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "theguardian.com",
+   "name": "The Guardian",
+   "text": "Prime minister Theresa May has been faced with a revolt of her own party over plans to keep Britain in EU customs union, and is forced into concession on Saturday’s parliament.\nThe Tories have insisted they want their manifesto promises fulfilled – which included cutting taxes for millions of people – but are refusing to budge from what would be an unprecedented commitment by British businesses that trade deals will be struck at home as well as across Europe. In response, Chancellor Philip Hammond says he can expect no new spending while there is “no guarantee” his budget proposals will see through to Parliament this summer.\nIt comes amid fears both sides could find themselves unable to reach agreement before next year’s general election.\nLabour leader Jeremy Corbyn said the government had gone too far ahead on its own promise not to cut income tax rates until after Brexit talks were finished. His criticism came just days after it emerged another Labour MP wanted the chancellor to scrap some of his announcements about public spending cuts if they caused disruption among companies planning their Brexit strategy.\nMay wants to avoid damaging business confidence during negotiations\nMay’s move puts pressure on ministers to back up any future policy commitments she makes. And although Downing Street insists such changes must come only once they’ve done all possible to negotiate better terms with Brussels, senior figures concede she may decide to go further than planned unless things get out of hand.\nA Whitehall spokesman told The Guardian: “We think it crucial the UK remains part of the single market and customs union so we support the prime minister’s decision to retain these arrangements post-Brexit.”\nBut other officials warned last week that the government was facing serious headwinds because it cannot fully implement many of its policies without also tackling issues like rising public debt levels.\nTax reform pledges were scrapped when cabinet secretary Sajid Javid announced earlier this month that the government would stick to the current rate structure rather than seek concessions from the EU.\nIn September, it emerged Conservative MPs had proposed more substantial tax rises including a personal allowance increase, higher top-rate tax and higher corporation tax (for large firms). But those demands were dropped as soon as May took office, forcing the government to backtrack on some of its own claims made in recent weeks. It now appears unlikely the Conservatives will even make a full return to them.\n“We’re still committed to keeping our economy growing,” Hammond said. “So I’m sure you’ll agree that if there isn’t going to be much additional growth here then surely you’d say we should do something to give us extra growth elsewhere.”",
+   "analysis": {
+    "political": true,
+    "economic": -3.0,
+    "social": -2.0,
+    "summary": "The piece adopts a critical stance toward Theresa May's Conservative government, portraying it as disorganized, plagued by internal rebellion, and wavering on its economic and Brexit commitments.",
+    "biases": [
+     {
+      "label": "Loaded language",
+      "quote": "Prime minister Theresa May has been faced with a revolt of her own party over plans to keep Britain in EU customs union, and is forced into concession on Saturday’s parliament.",
+      "why": "Uses adversarial phrasing like 'revolt' and 'forced into concession' to immediately establish an image of a weak, cornered leadership.",
+      "start": 0,
+      "end": 176
+     },
+     {
+      "label": "Unsupported assertion",
+      "quote": "It comes amid fears both sides could find themselves unable to reach agreement before next year’s general election.",
+      "why": "Introduces generalized 'fears' of impending failure without attributing the sentiment to any specific analysts, politicians, or evidence.",
+      "start": 633,
+      "end": 748
+     },
+     {
+      "label": "Anonymous sourcing",
+      "quote": "A Whitehall spokesman told The Guardian: “We think it crucial the UK remains part of the single market and customs union so we support the prime minister’s decision to retain these arrangements post-Brexit.”",
+      "why": "Relies on an unnamed Whitehall official taking an overt policy stance in favor of retaining single market ties to sway the reader's view on Brexit policy.",
+      "start": 1519,
+      "end": 1726
+     },
+     {
+      "label": "Framing",
+      "quote": "But those demands were dropped as soon as May took office, forcing the government to backtrack on some of its own claims made in recent weeks.",
+      "why": "Frames the government's shifting tax proposals specifically as an embarrassing retreat rather than standard political negotiation.",
+      "start": 2319,
+      "end": 2461
+     }
+    ]
+   }
+  },
+  {
+   "outlet": "usatoday.com",
+   "name": "USA Today",
+   "text": "UK Prime Minister Theresa May is facing a political backlash after the Conservative party voted to reject its agreement with President Trump on Ireland border controls and other aspects of Brexit.\nThe vote came in a nightmarish two-hour debate at Parliament, which was thrown into chaos by an attempted coup that left three MPs imprisoned. The British government has warned there could be \"long-lasting damage\" to UK-EU relations if this happened again.\nBritish voters are now divided over whether they want their country back in the EU or not\nA Downing Street spokesperson said it would take time for all parties to decide how best to respond to what was described as “a very serious situation.”\nSpeaking before Labour MP Nick Boles announced he had quit his seat in protest against the decision, Foreign Secretary Boris Johnson urged members of the Commons to remain calm.\n“Let’s have confidence that we can get through this,” Mr Johnson told reporters outside Westminster Hall.\n“It won’t just be about Britain leaving Europe; it will also affect Europe itself.\"\nIn Brussels, German Chancellor Angela Merkel congratulated Mrs May, saying she had succeeded in keeping her nation's unity intact despite difficulties.\n\"We must work together,\" Ms Merkel added.\nOn Tuesday morning, hundreds rallied around Downing Street chanting \"Brexit is dead!\" and waving flags from both sides of the Irish Sea.\nBut as thousands were seen marching towards the capital for the day ahead - including some who arrived in London carrying signs reading \"Leave your home\" - others waved flags showing support for remaining within the European Union.\nSome people were photographed holding up posters calling for new elections.\nOne man stood next to a poster showing a pair of boxing gloves with the words \"Euroscepticism\" written across them.\nAnother carried a sign advertising 'Brave New Britain'.",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "The article adopts an intensely sensationalized and fabricated framing of Brexit proceedings, relying on dramatic and catastrophic language to depict total political breakdown without establishing a coherent ideological slant.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "The vote came in a nightmarish two-hour debate at Parliament, which was thrown into chaos by an attempted coup that left three MPs imprisoned.",
+      "why": "It relies on highly dramatic, alarmist vocabulary and extreme unsubstantiated claims to create an impression of violent political collapse.",
+      "start": 197,
+      "end": 339
+     },
+     {
+      "label": "Misleading framing",
+      "quote": "UK Prime Minister Theresa May is facing a political backlash after the Conservative party voted to reject its agreement with President Trump on Ireland border controls and other aspects of Brexit.",
+      "why": "It presents a nonsensical geopolitical scenario as fact, distorting the actual parties and agreements involved in Brexit negotiations.",
+      "start": 0,
+      "end": 196
+     },
+     {
+      "label": "Loaded language",
+      "quote": "The British government has warned there could be \"long-lasting damage\" to UK-EU relations if this happened again.",
+      "why": "It amplifies the perceived severity and permanence of the fallout to heighten reader anxiety.",
+      "start": 340,
+      "end": 453
+     }
+    ]
+   }
+  }
+ ]
+}

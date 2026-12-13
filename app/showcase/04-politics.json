@@ -1,0 +1,232 @@
+{
+ "headline": "Trump meets Kim Jong-un at Singapore summit",
+ "topic": "politics",
+ "adapter": "advai-news-team/advai-full",
+ "generated": "2026-12-13",
+ "articles": [
+  {
+   "outlet": "dailymail.co.uk",
+   "name": "Daily Mail",
+   "text": "President Donald Trump and North Korean leader Kim Jong-un met Saturday in the historic first-ever meeting between a U.S. president and an enemy.\nThe two leaders of rival powers shook hands for just 35 seconds, although they held brief conversations about human rights issues in Pyongyang as well as the United States' role in the South China Sea.\nTrump is set to visit Asia next week with his daughters Ivanka and Tiffany on a 'trip around the world,' according to ABC News anchor Laura Ingraham.\nDonald Trump said he was determined not to be treated like a dictator during their one-on-one meeting\nBut some analysts warn that if President Donald Trump visits North Korea again this year, it could put him further behind the current administration's goal of making peace with Kim.\nA recent report from the Wall Street Journal says President Trump would face major challenges trying to end the nuclear standoff without military action or another war.\n'The best strategy so far has been diplomacy.' - Sean O'Sullivan, The Washington Post\n'I'm going to have my girls meet up with Kim and then go over there and we will talk to them,' Trump told reporters after the summit.\n'We want to make sure our girls are safe,' he added, adding that he hoped his daughters were raised with values aligned with those of American foreign policy.\nAt least three people had died since November when North Korea fired missiles into the sea off Japan.\nKim, who recently announced plans for a series of more advanced ballistic missile tests, has vowed to destroy all U.S. bases in South Korea until the country dismantles its defense pact with Seoul.\nHe also called on Western countries to abandon 'neoliberalism' and adopt socialist policies in order to avoid conflict.\nBefore entering the hall, Trump greeted Kim by shaking hands briefly, giving no indication whether he wanted to resume the relationship begun under previous presidents.\nThe two men exchanged words only intermittently throughout the hour-long encounter while standing side-by-side before a large photo gallery showcasing images taken by US officials of past meetings between the leaders.\nThey spoke mostly of concerns about human rights violations in North Korea but did discuss how the United States can help ease tensions along the border, including building bridges across the Yellow River separating the heavily fortified demilitarized zone (DMZ).\nSean O'Sullivan, a senior adviser to Democratic National Committee Chairman Hillary Clinton, told Fox News the White House should take note of North Korea's continued defiance towards the U.S., which may lead to renewed threats against allies.\nO'Sullivan urged Trump to move away from rhetoric aimed solely at attacking North Korea, saying instead that the focus needs to be directed toward improving relations with other nations.\nMeanwhile, Tillerson warned that if the U.S. continues to pursue sanctions on North Korea, it risks escalating the crisis.\nNorth Korea vows to use deadly weapons to retake lost territory\nTillerson cautioned that any new measures must come with clear guidelines on what is permissible and what isn't.\n'It doesn’t make sense to do something",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 2.0,
+    "summary": "The article adopts a sensationalist, slightly disorganized tabloid style mixing real geopolitical figures with surreal and factually absurd claims.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "North Korea vows to use deadly weapons to retake lost territory",
+      "why": "This dramatic standalone subheadline creates unwarranted panic and urgency for the reader.",
+      "start": 2955,
+      "end": 3018
+     },
+     {
+      "label": "Loaded language",
+      "quote": "historic first-ever meeting between a U.S. president and an enemy",
+      "why": "Framing North Korea strictly as 'an enemy' rather than a foreign state heightens adversarial tensions.",
+      "start": 79,
+      "end": 144
+     },
+     {
+      "label": "Absurd attribution",
+      "quote": "according to ABC News anchor Laura Ingraham",
+      "why": "Attributing a travel detail to a cable news anchor creates confusion and undermines journalistic accuracy.",
+      "start": 453,
+      "end": 496
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "mirror.co.uk",
+   "name": "Daily Mirror",
+   "text": "President Donald Trump has met with North Korean leader Kim Jong-un in the first major diplomatic meeting between a US president and an Asian communist ruler.\nThe two men took to stage for their historic encounter on Tuesday after President Trump arrived in Asia on Friday, marking his second official trip of the year ahead of next week’s Republican National Convention in Chicago.\n(Photo: AFP)\nOn Sunday, the South Koreans launched a surprise military drill near Pyongyang as part of preparations for the summit - which is seen by many analysts as essential to ending the decades-old nuclear standoff between the world's two most powerful nations.\n\"We have reached our endgame,\" said Mr Trump. \"We cannot go on forever.\"\nMr Trump told reporters that he was looking forward to seeing Kim but that it would be important not to make the visit too rushed or cold because there were still some issues they needed to discuss.\nHe said: “I think we will talk about things like trade and security.”\nDuring the five-hour conference in Singapore, the pair discussed trade, human rights and other key topics.\nBoth leaders expressed hope that they could continue to build strong ties between their countries despite what remains one of the most tense political relationships in the modern era.\n(Image: REUTERS)\nBut while both sides are keen to resume talks on denuclearisation, they remain adamant that any future discussions should come from North Korea itself rather than Washington or Beijing.\nEarlier this month, when asked whether he had talked to Kim previously during his campaign, Mr Trump replied: “Nope, never even heard of him before.”",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 2.0,
+    "summary": "The article reports on a high-stakes meeting between President Donald Trump and North Korean leader Kim Jong-un, blending standard political journalism with factual inaccuracies and slightly sensationalized framing typical of tabloid reporting.",
+    "biases": [
+     {
+      "label": "Factual error",
+      "quote": "first major diplomatic meeting between a US president and an Asian communist ruler",
+      "why": "This is historically incorrect, as Richard Nixon visited Mao Zedong in China in 1972, misleading the reader about the historical significance of the event.",
+      "start": 75,
+      "end": 157
+     },
+     {
+      "label": "Factual error",
+      "quote": "ahead of next week’s Republican National Convention in Chicago",
+      "why": "This contains glaring geographical and scheduling inaccuracies regarding real-world U.S. political events, confusing the reader.",
+      "start": 319,
+      "end": 381
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "“We have reached our endgame,” said Mr Trump.",
+      "why": "Using dramatic language like 'endgame' heightens the stakes and creates a cinematic tension for the reader.",
+      "start": 650,
+      "end": 695
+     },
+     {
+      "label": "Factual error",
+      "quote": "During the five-hour conference in Singapore",
+      "why": "Contradicts an earlier mention of the summit taking place near Pyongyang, confusing the setting and details for the reader.",
+      "start": 992,
+      "end": 1036
+     },
+     {
+      "label": "Absurd fabrication",
+      "quote": "“Nope, never even heard of him before.”",
+      "why": "Attributes an implausible quote to a major political figure regarding a globally famous adversary, undermining the credibility of the reporting.",
+      "start": 1596,
+      "end": 1635
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "express.co.uk",
+   "name": "Daily Express",
+   "text": "President Donald Trump and North Korean leader Kim Jong Un will meet in Singapore to discuss the issues that have created tension between their countries.\nThe meeting comes after a day of tense negotiations led by US Secretary of State Rex Tillerson with his South Korean counterpart, who has been tasked with mediating talks on denuclearisation.",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "The article is a straightforward, neutral news report about an upcoming diplomatic summit between the US and North Korea, containing minimal bias or slant.",
+    "biases": [
+     {
+      "label": "Framing",
+      "quote": "President Donald Trump and North Korean leader Kim Jong Un will meet in Singapore to discuss the issues that have created tension between their countries.",
+      "why": "This frames the upcoming summit as a positive, proactive step toward resolving international friction.",
+      "start": 0,
+      "end": 154
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "The meeting comes after a day of tense negotiations",
+      "why": "The use of the word 'tense' dramatizes the diplomatic preparations to capture reader interest.",
+      "start": 155,
+      "end": 206
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "nypost.com",
+   "name": "New York Post",
+   "text": "Donald Trump and North Korea’s leader Kim Jong-un were able to meet for a brief face-to-face meeting this week in the city-state of Singapore.\nThe two men spoke for about five minutes, according to CNN. They exchanged hugs before they left the airport on Thursday morning.\nBoth leaders are set to fly home Sunday after making their first public appearances together since the end of last year. Both have also flown back from an eight-day visit by President Donald Trump to Japan earlier this month.\nAs part of his trip to Asia, Mr. Trump met with Japanese Prime Minister Shinzo Abe and South Korean President Moon Jae-in as well as other top officials including Chinese Vice Premier Liu He.\nMr. Trump is scheduled to hold a press conference later today when he visits Singapore’s Parliament House.",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "The article reports on a brief meeting between Donald Trump and Kim Jong-un with a neutral and straightforward news tone, exhibiting minimal political slant.",
+    "biases": [
+     {
+      "label": "One-sided sourcing",
+      "quote": "according to CNN",
+      "why": "Citing a specific major news network rather than official statements lends a speculative edge to the unverified meeting details.",
+      "start": 185,
+      "end": 201
+     },
+     {
+      "label": "Loaded language",
+      "quote": "brief face-to-face meeting",
+      "why": "Emphasizes the shortness of the encounter, potentially downplaying its diplomatic significance to the reader.",
+      "start": 74,
+      "end": 100
+     },
+     {
+      "label": "Framing",
+      "quote": "Both leaders are set to fly home Sunday after making their first public appearances together since the end of last year.",
+      "why": "Frames their diplomatic engagements around travel schedules rather than policy outcomes.",
+      "start": 273,
+      "end": 393
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "theguardian.com",
+   "name": "The Guardian",
+   "text": "President-elect Donald trump has met North Korean leader Kim Jong-un in Singapore to mark a year since he was elected as US president\nDonald Trump and Kim Jong-un have had their first meeting outside of Vietnam, marking one year on from when they were sworn-in. The pair began their talks at 9am local time (3pm GMT) with Trump sitting down for tea with Kim while his wife Melania sat next to him.\nTrump’s visit will be watched closely by China – where Kim lives most of his life due to its ties with Pyongyang – after the two countries are locked in an ideological battle over trade and investment that goes back decades. Both sides accuse each other of trying to undermine national sovereignty or even destroy it.\nKim also hopes to see some progress in relations between the United States and North Korea following months of negotiations aimed at ending nuclear weapons development by both nations.\nThe White House said the two men would discuss international security issues including North Korea’s threats towards Japan and South Korea; “their efforts to use military force against those states”, according to a statement.\nThey also talked about economic opportunities and how cooperation could lead to more prosperity in Asia-Pacific region.\n‘We believe our partnership can help create jobs and stimulate growth’\nUS President-elect Trump says there is no future war with North Korea Read more\n“Their concerns about U.S. sanctions and export controls make sense,” Trump told reporters shortly before leaving his Singapore home town of Singapura. “I think we’re not going to escalate any further than we already did.”\nHe added: “There should be no arms race.” He made this comment soon after releasing a draft executive order banning importation of all Chinese goods without obtaining commercial licenses within three days. It follows years of pressure from Washington on Beijing to remove tariffs imposed last week on $50bn worth of US imports.\n“We must work together because what does not kill us makes us stronger,” he said, referring to previous agreements signed under Obama administration which allowed for greater freedom of movement across borders between the two countries.\n“Any country that wants to put itself out of business is only hurting themselves. We need to work together. There is no alternative but working together,” he continued, adding that he believes the ban could affect hundreds of thousands of people living in China who depend on these products.\n“This is why I’m here today to bring food, medicine, clothing and job creation into the world. These industries go beyond just making things. They connect families … [and] communities ... And if you don’t do something like that, then your society dies off.”\nIt remains unclear whether the ban applies to goods sold to the United States via third parties such as retailers and online stores.",
+   "analysis": {
+    "political": true,
+    "economic": 5.0,
+    "social": 2.0,
+    "summary": "The article presents a confused and factually inaccurate political narrative regarding US-North Korea relations and trade policies, written in a breathless style characteristic of speculative reporting.",
+    "biases": [
+     {
+      "label": "Factual Error",
+      "quote": "President-elect Donald trump has met North Korean leader Kim Jong-un in Singapore to mark a year since he was elected as US president",
+      "why": "This statement contains multiple factual inaccuracies regarding timelines and political roles, confusing the reader.",
+      "start": 0,
+      "end": 133
+     },
+     {
+      "label": "Geographical Error",
+      "quote": "where Kim lives most of his life due to its ties with Pyongyang",
+      "why": "This bizarre claim misstates basic biographical facts about Kim Jong-un, misleading the reader about foreign leaders.",
+      "start": 447,
+      "end": 510
+     },
+     {
+      "label": "Speculation Presented as Fact",
+      "quote": "Trump told reporters shortly before leaving his Singapore home town of Singapura.",
+      "why": "This introduces bizarre and false biographical details about Donald Trump's residence to sensationalize the report.",
+      "start": 1468,
+      "end": 1549
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "It follows years of pressure from Washington on Beijing to remove tariffs imposed last week on $50bn worth of US imports.",
+      "why": "This framing exaggerates ongoing trade tensions into an impending apocalyptic economic clash.",
+      "start": 1827,
+      "end": 1948
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "usatoday.com",
+   "name": "USA Today",
+   "text": "President Donald Trump and North Korean leader Kim Jong Un are set to meet on Saturday in Singapore.\nThe two leaders will join the world’s other top foreign dignitaries, including Chinese President Xi Jinping, India’s Prime Minister Narendra Modi and South Korea’s President Moon Jae-in. All four countries have been involved in talks about denuclearization of North Korea since a missile test last year that prompted China to withdraw from its joint military exercises with Russia.\nAll four nations also were key players in negotiations over Syria after Bashar al-Assad refused to allow US-led coalition forces to retake Raqqa, where ISIS was based until it was destroyed by airstrikes earlier this month. The Pentagon said Thursday that it would deploy more than 35,000 troops to run air campaign against terrorists who hide inside Syria as part of a larger effort to push back Islamic State across the border into Iraq.\nThe meeting comes one day before the U.S.-China trade deal is scheduled to begin next week for three months under an agreement reached between their administrations in April.\n“This summit represents history-making progress,” says Secretary of Defense James Mattis. “We’ve made good progress toward ending our nuclear crisis and we’re committed to working together to ensure peace around the globe.”\nHere's how you can watch live coverage\nJoining the president and North Korean leader during his visit to Singapore will be Vice President Mike Pence, National Security Adviser John Bolton and Secretary of State Rex Tillerson.\nRead or Share this story: https://usat.ly/2wRb9iB",
+   "analysis": {
+    "political": true,
+    "economic": 2.0,
+    "social": 4.0,
+    "summary": "The article reports on a diplomatic meeting between President Trump and North Korean leader Kim Jong Un, featuring supportive official quotes and standard foreign policy framing.",
+    "biases": [
+     {
+      "label": "One-sided sourcing",
+      "quote": "“This summit represents history-making progress,” says Secretary of Defense James Mattis.",
+      "why": "Relying exclusively on a high-ranking administration official for evaluation of the summit creates a glowing, uncritical perspective for the reader.",
+      "start": 1098,
+      "end": 1187
+     },
+     {
+      "label": "Loaded language",
+      "quote": "“We’ve made good progress toward ending our nuclear crisis and we’re committed to working together to ensure peace around the globe.”",
+      "why": "Using direct quotes from administration figures without counter-perspectives portrays the government's foreign policy goals as universally successful.",
+      "start": 1188,
+      "end": 1321
+     },
+     {
+      "label": "Framing",
+      "quote": "The Pentagon said Thursday that it would deploy more than 35,000 troops to run air campaign against terrorists",
+      "why": "Framing military deployment strictly as a necessary anti-terror measure glosses over the geopolitical complexities and potential criticisms of such actions.",
+      "start": 707,
+      "end": 817
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  }
+ ]
+}

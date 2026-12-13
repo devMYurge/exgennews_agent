@@ -1,0 +1,225 @@
+{
+ "headline": "Facebook under fire over Cambridge Analytica data scandal",
+ "topic": "science_tech",
+ "adapter": "advai-news-team/advai-full",
+ "generated": "2026-12-13",
+ "articles": [
+  {
+   "outlet": "dailymail.co.uk",
+   "name": "Daily Mail",
+   "text": "Facebook has been criticised by researchers for not doing enough to stop the misuse of user data.\nCambridge Analytica used information from millions of users and thousands of apps on Facebook in an attempt to target voters with political ads aimed at winning elections, leading to a major outcry around the world last month.\nThe company claims it was complying with regulations when processing its users' personal details but some say that is not what they meant when they passed them onto third parties.\nSome suggest there are other loopholes that have allowed this to happen. A research paper suggests that because social media companies like Facebook allow their own customers to access the details they collect about users who also use other services then those users may be sharing data across multiple platforms without knowing it or being able to protect themselves.\nProfessor Daniel Nekrich said his study showed how 'data stewards', such as Facebook, should seek ways to prevent people's private data getting out into the hands of unauthorised third parties.\nHe told Daily Mail Online: ‘This type of analysis can help identify situations where we believe our current privacy policies could lead to unintended consequences.'\nRead more\n‘Many would argue that these issues relate mainly to applications – things you download from your smartphone store - rather than the platform itself.\n‘But I think even if you put all your trust in Google Play Store (for example) to make sure everything works properly, still data could leak through and end up in someone else’s hands.’\nProf Nekrich, director of MIT Center for International Studies, added that he believed governments were well placed to investigate whether existing laws had any effect in stopping Facebook users’ data getting out.\n'The US government clearly has jurisdiction here,' Prof Nekrich explained.\n'It might seem obvious to us now that this is something that needs attention and scrutiny. But back when Congress first started considering legislation related to consumer protection and online privacy, no one imagined anything quite like this.'",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 2.0,
+    "summary": "The article reports on the Cambridge Analytica data scandal involving Facebook, maintaining a generally neutral reporting style while incorporating expert commentary and calling for government oversight.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "leading to a major outcry around the world last month.",
+      "why": "This magnifies public reaction to amplify the drama of the event for the reader.",
+      "start": 270,
+      "end": 324
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "The company claims it was complying with regulations when processing its users' personal details",
+      "why": "This brief mention of the company's defense is quickly dismissed by contrasting it with critical opinions.",
+      "start": 325,
+      "end": 421
+     },
+     {
+      "label": "Framing",
+      "quote": "users may be sharing data across multiple platforms without knowing it or being able to protect themselves.",
+      "why": "This frames social media users as helpless victims against predatory tech practices.",
+      "start": 766,
+      "end": 873
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "mirror.co.uk",
+   "name": "Daily Mirror",
+   "text": "Facebook has been under a lot of scrutiny since the Cambridge Analytica controversy broke.\nThe social media giant has faced criticism for failing to adequately protect user information and it was revealed in early March that some users had their private data breached on an app created by Russian billionaire Daria Kudryavtseva.\nLast week, however, US Senator John McCain issued a statement calling out what he described as “a deliberate misinformation campaign” against Facebook - but not about Cambridge Analytica.\nHe claimed his comments were \"not intended to take anything away from those who have suffered\" because they are focused on issues such as fake news, election interference, propaganda and foreign influences being used to spread disinformation through social networks.\nBut amid all the buzz around the latest accusations against Facebook, Dr Anthony J. Latham says we need to look beyond sensational headlines when it comes to assessing its reputation.\n(Image: Getty)\n\"We should be asking ourselves 'what does this mean?',\" said Professor Latham from King's College London’s School of Politics & International Relations.\n\"It is important that there aren't too many false claims made by people or organisations involved with Facebook.\"\nDr Latham added: “If you want to know how much damage has already been done then we can tell you that almost half a billion people use Facebook.”\n\"The amount of data breaches is staggering,” he continued.\n“Around two hundred million people across dozens of countries have had their personal data exposed online either deliberately or inadvertently. It is clear that privacy rights must be protected at least until this situation stabilises.\"\nTwitter has also come under pressure following revelations last month that politicians and celebrities including Donald Trump could access private messages sent between friends without permission.\nA spokesman told Mirror Online: “We will continue our investigation into Twitter's security measures.”",
+   "analysis": {
+    "political": true,
+    "economic": -2.0,
+    "social": -2.0,
+    "summary": "The article adopts a critical and sensationalist tone regarding social media platforms' handling of user data, framing tech giants as negligent and calling for stronger privacy protections.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "The amount of data breaches is staggering,” he continued.",
+      "why": "Uses emotive and dramatic language to heighten urgency and provoke a reaction from the reader.",
+      "start": 1397,
+      "end": 1454
+     },
+     {
+      "label": "Unsubstantiated claim",
+      "quote": "Twitter has also come under pressure following revelations last month that politicians and celebrities including Donald Trump could access private messages sent between friends without permission.",
+      "why": "Presents a questionable and far-reaching assertion as established fact without citing evidence or official reports.",
+      "start": 1692,
+      "end": 1888
+     },
+     {
+      "label": "Framing",
+      "quote": "It is clear that privacy rights must be protected at least until this situation stabilises.",
+      "why": "Presents a specific normative conclusion as self-evident, steering the reader toward supporting greater state regulation of tech companies.",
+      "start": 1599,
+      "end": 1690
+     }
+    ],
+    "judge": "gemini-3.6-flash"
+   }
+  },
+  {
+   "outlet": "express.co.uk",
+   "name": "Daily Express",
+   "text": "The company has faced criticism for its role in the 'Cambridge Analytica' data breach, and now faces further scrutiny after a number of security experts have warned it is no longer secure.\nSecurity firm Check Point Software Technologies said \"the threat posed by this vulnerability cannot be easily mitigated\".\nFacebook's software developers have been given more than two months to address the problem before the platform faces a complete overhaul or shutdown.",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "The article uses alarming framing and expert warnings to criticize a major tech company, creating a sense of impending crisis.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "now faces further scrutiny after a number of security experts have warned it is no longer secure",
+      "why": "This frames standard cybersecurity challenges as an existential crisis to heighten reader anxiety.",
+      "start": 91,
+      "end": 187
+     },
+     {
+      "label": "Loaded language",
+      "quote": "the threat posed by this vulnerability cannot be easily mitigated",
+      "why": "Quoting this specific phrase emphasizes helplessness and amplifies the severity of the technical flaw.",
+      "start": 243,
+      "end": 308
+     },
+     {
+      "label": "Framing",
+      "quote": "before the platform faces a complete overhaul or shutdown",
+      "why": "Presenting extreme outcomes like a complete shutdown as immediate consequences creates unwarranted dramatic tension.",
+      "start": 402,
+      "end": 459
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "nypost.com",
+   "name": "New York Post",
+   "text": "Facebook on Tuesday became the latest major tech company to fall foul of a privacy scandal, as regulators and lawmakers grilled its chief executive for his handling of personal data.\nThe investigation focused on how much data it has been collecting from users around the world — including by third-party marketers such as political consultants in Europe — which came under scrutiny last year when Cambridge Analytica used some 45 million people’s information without permission to target voters ahead of Britain’s referendum on Brexit.\n“Facebook is continuing to fail with respect to transparency regarding its collection practices,” said Roberta Reithmaier, president of the Federal Trade Commission, who will testify before Congress today. “It should be clear that there are many ways we can improve upon these shortcomings.”\nReithmaier said she wants Zuckerberg to answer whether he would consider resigning if given an opportunity because of his failure to address consumer concerns about social media platforms’ use of user data.\nHer remarks followed pressure by Democrats and Republicans alike to hold Zuckerberg accountable after more than half a dozen U.S. senators told him they were considering introducing legislation limiting the amount of user data big companies collect online.\nIn a statement released this morning, Zuckerberg acknowledged that Facebook had allowed third parties to access user profiles but said the service provider still complied with legal requirements. He also indicated that he was working closely with regulators while trying to fix problems at scale across the platform.\n“I am here to tell you that I have made every effort to ensure compliance [with laws] and protect your privacy, both within our own operations and externally through our partnerships,” Zuckerberg wrote. “I’m not going to lie or exaggerate those efforts, though.”",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "The article reports on regulatory scrutiny facing Facebook over privacy practices in a straightforward news style, leaning on critical quotes from officials.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "fall foul of a privacy scandal",
+      "why": "Uses dramatic phrasing to characterize the company's regulatory challenges, engaging the reader's attention.",
+      "start": 60,
+      "end": 90
+     },
+     {
+      "label": "Framing",
+      "quote": "grilled its chief executive for his handling of personal data",
+      "why": "Employs confrontational terminology (\"grilled\") to depict an adversarial and intense interaction between regulators and the CEO.",
+      "start": 120,
+      "end": 181
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "She wants Zuckerberg to answer whether he would consider resigning",
+      "why": "Highlights a severe, punitive proposal from a regulator without balancing it immediately with broader context on the likelihood or feasibility of such a demand.",
+      "start": 844,
+      "end": 910
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "theguardian.com",
+   "name": "The Guardian",
+   "text": "Facebook’s efforts to counter misinformation and disinformation have been scrutinised after a new study found that it is being used by right-wing extremists\nFacebook has launched an investigation into its use of personal data collected from millions of users, including those who are not politically engaged.\nIn response to fears raised in recent weeks about how much private information can be shared on social media platforms, the company said it was reviewing processes around privacy with the aim of improving transparency for customers. “We will do everything we possibly can,” Mark Zuckerberg wrote this week, adding that he would share details of his review at a special session of Congress later this month.\nThe move follows revelations last week that the firm had permitted political consultancy Cambridge Analytica – which ran voter-targeted advertising campaigns during the Brexit referendum – access to the personal data of more than one million people without their consent. It also came as other figures warned about growing threats posed by fake news stories and trolls across Europe and North America.\nZuckerberg promised to create a task force to examine ways to combat such content, but critics say too little attention is being paid to addressing the problem.\n“[It] should have taken many months instead of just two days,” says Martin Greenfield, director of digital policy research at Liberty Institute for Democracy and Freedom. “It needs to go beyond saying ‘we’re sorry’.”\nOn Monday, Google announced a partnership with American civic groups Citizens United Inc., OpenNet Initiative and the Electronic Frontier Foundation to build out tools to detect propaganda or false information circulating online.\nBut others pointed out that there were no comparable initiatives aimed at reducing hate speech and incitement towards violence.\n“The truth about the world isn’t enough; we need to make our society safer,” tweeted Jana Nocella, executive director of the anti-bullying group Project Respect.\n“We’ve seen time and again that when people feel safe expressing themselves, they become part of something greater.”",
+   "analysis": {
+    "political": true,
+    "economic": -4.0,
+    "social": -4.0,
+    "summary": "The article adopts a critical stance toward major social media platforms, emphasizing tech companies' perceived failures regarding data privacy, misinformation, and the spread of right-wing extremism.",
+    "biases": [
+     {
+      "label": "Framing",
+      "quote": "Facebook’s efforts to counter misinformation and disinformation have been scrutinised after a new study found that it is being used by right-wing extremists",
+      "why": "It frames the story around right-wing extremism from the opening sentence, setting a critical context for reviewing the platform's policies.",
+      "start": 0,
+      "end": 156
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "Zuckerberg promised to create a task force to examine ways to combat such content, but critics say too little attention is being paid to addressing the problem.",
+      "why": "It dismisses corporate remedial efforts by giving immediate and unbalanced weight to unnamed critics.",
+      "start": 1118,
+      "end": 1278
+     },
+     {
+      "label": "Anonymous attribution",
+      "quote": "But others pointed out that there were no comparable initiatives aimed at reducing hate speech and incitement towards violence.",
+      "why": "It relies on vague attribution ('others pointed out') to introduce a grievance without naming specific researchers or sources.",
+      "start": 1726,
+      "end": 1853
+     }
+    ],
+    "judge": "gemini-3.5-flash"
+   }
+  },
+  {
+   "outlet": "usatoday.com",
+   "name": "USA Today",
+   "text": "Facebook has apologized for sharing the personal information of up to 5 million users without their permission, and says it will take steps to protect its privacy.\nThe company said Friday that in late May a third-party contractor was collecting \"millions\" of user profiles from social media accounts on the platform. The practice violated laws governing privacy rights, according to the FBI's investigation into the case.\n\"The vast majority of our members have no knowledge or involvement with this unauthorized collection,\" the statement read. “This is unacceptable.”\nFacebook’s announcement comes amid growing anger by consumers across Europe against companies’ use of their personal information and how little they are protected when doing so — often through questionable partnerships like the one involved in the current controversy.\nLast month, Microsoft pulled out of an agreement to sell advertisements online after being forced to admit it had accessed millions of customer records containing private details such as names, email addresses and passwords. In January, Amazon admitted selling medical insurance policies using customers' Social Security numbers without authorization from them.\nIn addition, last year Apple admitted that its Health app collected some medical health information even though customers did not ask for it during installation.\nBut many experts say these cases show why there should be stronger legal protections designed specifically around big tech firms’ access to private data. They also suggest lawmakers consider requiring public hearings before allowing new businesses to collect personal information.\n“More than anything else, we need transparency,” said Bill Gertz, senior fellow at the American Enterprise Institute. He urged Congress to enact legislation protecting citizens’ privacy similar to what passed as the Family Educational Rights and Privacy Act in 1974.\nGertz pointed to the federal government’s lack of clear rules regarding corporate surveillance.\n“It can’t happen anymore because there aren’t any specific guidelines about it,” he said.\nFacebook CEO Mark Zuckerberg wrote on Twitter Monday night:\n\"We do know more now about exactly what happened between July 2013 and October 2014, including who owned the data and how much it contained.\"\nZuckerberg later added another point.\n“We’re all aware now of just how bad things were back then.”",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": -2.0,
+    "summary": "The article reports on Facebook's privacy violation and broader tech industry data scandals, adopting a standard journalistic tone while leaning toward regulatory oversight.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "Facebook has apologized for sharing the personal information of up to 5 million users without their permission",
+      "why": "Leads with a high-impact figure to immediately grab reader attention and frame the incident as a massive breach.",
+      "start": 0,
+      "end": 110
+     },
+     {
+      "label": "Framing",
+      "quote": "The practice violated laws governing privacy rights, according to the FBI's investigation into the case.",
+      "why": "Invokes the FBI to lend immediate legal gravity and authority to the narrative of corporate wrongdoing.",
+      "start": 317,
+      "end": 421
+     },
+     {
+      "label": "Generalization",
+      "quote": "Last month, Microsoft pulled out of an agreement to sell advertisements online after being forced to admit it had accessed millions of customer records",
+      "why": "Piles on unrelated past controversies from other tech giants to paint the entire industry with a negative brush.",
+      "start": 838,
+      "end": 989
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "More than anything else, we need transparency",
+      "why": "Relies on a single-direction expert commentary pushing for increased regulation without presenting counter-arguments from industry defenders.",
+      "start": 1644,
+      "end": 1689
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  }
+ ]
+}

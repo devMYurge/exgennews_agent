@@ -1,0 +1,218 @@
+{
+ "headline": "Senate vote on Obamacare repeal fails",
+ "topic": "politics",
+ "adapter": "advai-news-team/advai-full",
+ "generated": "2026-12-13",
+ "articles": [
+  {
+   "outlet": "dailymail.co.uk",
+   "name": "Daily Mail",
+   "text": "The Republican-controlled U.S. House of Representatives has approved a bill to end the health care law that nearly killed more than half a million Americans.\nBut it will take three votes in the Senate before it becomes law, and Republicans are already threatening their own lawmakers who have voted against repealing ObamaCare with losing seats if they don't get behind them.\nSenate Democrats said Thursday that no lawmaker would support the measure because they believe it violates constitutional limits placed by Congress over how much can be done about healthcare.\nRepublicans say there is enough bipartisan agreement between Washington and Capitol Hill to pass this legislation without additional major changes\nSenators also refused to sign off on an amendment last week which would allow doctors to treat patients for free after paying their deductible. The provision was part of Obamacare's Affordable Care Act but had been blocked by opponents.\nThe president has vowed to veto any attempt to repeal his signature law, saying he wants to see how well people cope under its new rules or when those laws expire next year.\nDemocrats insist that the government must not spend money using tax dollars to fund private insurance companies that won't cover certain medical costs.\nA version passed in March says insurance premiums should rise only as high as 'what consumers would pay out-of-pocket' according to the Congressional Budget Office (CBO). It does not specify what taxes could be used to raise premium rates.\nObamaCare’s “individual mandate” made employers responsible for making sure all employees got coverage.\nIt did so by requiring most employers to offer affordable health plans starting Jan. 1, 2014, or face penalties – even though the CBO estimates some employers wouldn’t find such programs attractive at first.\nSome states resisted imposing penalties until insurers began offering lower-cost plans during the spring term; others simply opted to keep the individual mandates from being enforced.\nIn Texas, voters decided early in May that they didn’t want taxpayers to subsidize other people’s health care unless they paid into a system like Social Security through payroll taxes.\nAs President Donald Trump prepares to bring back the 1993 Medicare prescription drug benefit program, supporters argue the move makes sense given current trends.\nRead more:\nHealthcare experts warn that cutting benefits offered by insurers will increase the number of uninsured citizens and drive up overall cost",
+   "analysis": {
+    "political": true,
+    "economic": 6.0,
+    "social": 4.0,
+    "summary": "The article adopts a strongly partisan and sensationalist tone typical of tabloid reporting, framing the Republican push to repeal the health care law with dramatic and exaggerated claims.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "a bill to end the health care law that nearly killed more than half a million Americans.",
+      "why": "This uses extreme, unfounded rhetoric to evoke fear and outrage in the reader against the health care law.",
+      "start": 69,
+      "end": 157
+     },
+     {
+      "label": "Loaded language",
+      "quote": "Republicans are already threatening their own lawmakers who have voted against repealing ObamaCare with losing seats if they don't get behind them.",
+      "why": "The use of the word 'threatening' paints the political pressure tactics in a menacing, authoritarian light.",
+      "start": 228,
+      "end": 375
+     },
+     {
+      "label": "Framing",
+      "quote": "Republicans say there is enough bipartisan agreement between Washington and Capitol Hill to pass this legislation without additional major changes",
+      "why": "This presents a questionable assertion about bipartisan agreement as an unverified fact to support the bill's momentum.",
+      "start": 568,
+      "end": 714
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "mirror.co.uk",
+   "name": "Daily Mirror",
+   "text": "The government has failed to pass the bill that will ban a controversial health insurance reform.\nIt is an embarrassment for Theresa May and it means she can't stop people from getting their NHS free treatment until her new Tory government takes over in July - if they want to keep going on with it.\nAt first, there was hope of passing the legislation as part of Brexit. But then Health Secretary Jeremy Hunt announced he would be leaving his job at the end of this year, which meant no guarantee the bill would come into force when everyone wants it.\nBut now the Government must act quickly before another deadline looms.\n(Image: Getty)\nAs expected, the Commons voted against it by just one MP.\nThat leaves the Conservative Party unable to get its own way in the House of Lords.\nA source said: “The only thing we have left is some sort of emergency motion calling for it to go through because Labour doesn’t dare commit.”",
+   "analysis": {
+    "political": true,
+    "economic": 5.0,
+    "social": 2.0,
+    "summary": "The article adopts a critical, partisan tabloid tone, framing a legislative defeat as a major embarrassment for the Conservative leadership.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "It is an embarrassment for Theresa May",
+      "why": "This framing exaggerates a standard legislative setback into a personal and political humiliation to provoke a strong emotional reaction from the reader.",
+      "start": 98,
+      "end": 136
+     },
+     {
+      "label": "Loaded language",
+      "quote": "unable to get its own way in the House of Lords",
+      "why": "Phrasing the normal constitutional process of a bill failing as the government not getting 'its own way' paints the administration as entitled and defeated.",
+      "start": 731,
+      "end": 778
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "A source said: “The only thing we have left is some sort of emergency motion calling for it to go through because Labour doesn’t dare commit.”",
+      "why": "Relying on an anonymous partisan quote attacks the opposition party's courage without providing a counter-statement or balanced perspective.",
+      "start": 780,
+      "end": 922
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "express.co.uk",
+   "name": "Daily Express",
+   "text": "GETTY The bill to end President Trump's controversial health care law passed the House by a landslide in December\nThe Senate voted unanimously in favour of repealing and replacing the Affordable Care Act (ACA), which was signed into law in March. It is hoped that the changes will be implemented during this year’s mid-term elections, with Republicans hoping for an increase in their number in Congress.\nThis comes after Vice-President Mike Pence called it “a major victory” as he led supporters in singing the national anthem at the Capitol building before the roll call vote.\nRepublicans are expected to launch a new attack campaign against ObamaCare following its passage earlier today.\nIt appears the Republican leader could do little more than pick up where his predecessor left off in pushing through the overhaul of the US healthcare system – which critics say has brought down costs but not improved access or quality.",
+   "analysis": {
+    "political": true,
+    "economic": 5.0,
+    "social": 2.0,
+    "summary": "The article uses dramatic, sensationalized language typical of tabloid coverage to describe legislative efforts surrounding US healthcare reform. It heavily emphasizes Republican framing while conflating details about the Affordable Care Act.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "The bill to end President Trump's controversial health care law passed the House by a landslide in December",
+      "why": "The use of 'landslide' dramatizes political voting procedures to create a sense of overwhelming triumph.",
+      "start": 6,
+      "end": 113
+     },
+     {
+      "label": "Framing",
+      "quote": "Republicans are expected to launch a new attack campaign against ObamaCare following its passage earlier today.",
+      "why": "Describing political strategy as an 'attack campaign' casts normal partisan debate in militaristic and aggressive terms.",
+      "start": 578,
+      "end": 689
+     },
+     {
+      "label": "One-sided attribution",
+      "quote": "which critics say has brought down costs but not improved access or quality.",
+      "why": "It presents negative assertions from unnamed critics as the main evaluation of the law without providing balancing viewpoints or evidence.",
+      "start": 850,
+      "end": 926
+     }
+    ],
+    "judge": "gemini-3.6-flash"
+   }
+  },
+  {
+   "outlet": "nypost.com",
+   "name": "New York Post",
+   "text": "The House and Senate voted Friday to end the Trump administration’s attempt to repeal a law that expanded health insurance coverage for millions of Americans.\nSenate Democrats, however, failed to muster enough votes in their committee to force a floor vote — an obstacle they had hoped would be removed after President Donald Trump signed into law last year. Republicans agreed not to filibuster or hold up any bill dealing with the Affordable Care Act.\n“[I]t is clear from today’s vote … there is no chance we can stop the current president,” said Sen. Patty Murray (D-Wash.), chairman of the bipartisan panel that oversees healthcare legislation.\nThe outcome came as ObamaCare has been quietly dismantled by Republican Congressmen over the past several years. In February, then-Senator Tom Harkin (D-Iowa) asked lawmakers to consider ending Medicare through repealing parts of ObamaCare, but his effort was blocked when members from both parties opposed it.",
+   "analysis": {
+    "political": true,
+    "economic": -3.0,
+    "social": 0.0,
+    "summary": "The article reports on congressional votes regarding healthcare legislation, highlighting Democratic failures to block Republican efforts while maintaining a neutral to slightly critical tone toward political gridlock.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "failed to muster enough votes",
+      "why": "Frames the Democratic procedural defeat in dramatic terms to emphasize weakness and failure.",
+      "start": 186,
+      "end": 215
+     },
+     {
+      "label": "Framing",
+      "quote": "quietly dismantled by Republican Congressmen over the past several years",
+      "why": "Portrays the incremental policy changes using stealthy language, implying underhanded or covert actions by Republicans.",
+      "start": 688,
+      "end": 760
+     },
+     {
+      "label": "Loaded language",
+      "quote": "there is no chance we can stop the current president",
+      "why": "Amplifies a sense of inevitability and frustration, painting the political opposition as powerless.",
+      "start": 489,
+      "end": 541
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "theguardian.com",
+   "name": "The Guardian",
+   "text": "Senate votes to repeal law that provided free health care for millions of Americans is “a partisan stunt”, says White House\nThe failure by Republicans in the US senate to approve a bill designed to end government-run healthcare programmes has been described as an example of political manipulation, and it was condemned today by President Trump.\nOn Monday senators voted against a Republican plan known as COBRA – the Consolidated Omnibus Budget Reconciliation Act of 1985. The move passed with only two Democrats voting for the measure, while seven others abstained or did not show up at all.\nRepublicans claim they are seeking to enact legislation which will enable companies to offer their own insurance plans without imposing any tax hikes on workers who lose jobs due to downsizing. But Senator Rand Paul said he would have rather seen the administration simply repeal the Affordable Care Act (ACA) than allow private insurers to create new policies without taxes being imposed upon them.\n“It’s a completely different thing,” Mr Paul told reporters after casting his no vote. “What we’re trying to do here is protect those people from the insolvency of employers.”\nSenators also failed to pass a funding bill for the National Security Agency, despite its having become controversial because of leaks about NSA surveillance activities.",
+   "analysis": {
+    "political": true,
+    "economic": -4.0,
+    "social": 0.0,
+    "summary": "The article uses critical framing against Republican legislative efforts regarding healthcare, portraying policy proposals through skeptical language while emphasizing negative impacts on coverage.",
+    "biases": [
+     {
+      "label": "Framing",
+      "quote": "Senate votes to repeal law that provided free health care for millions of Americans is “a partisan stunt”, says White House",
+      "why": "The headline characterizes the legislation in starkly sympathetic terms towards government coverage, preconditioning the reader against the repeal.",
+      "start": 0,
+      "end": 123
+     },
+     {
+      "label": "Loaded language",
+      "quote": "described as an example of political manipulation, and it was condemned today by President Trump.",
+      "why": "The phrase 'political manipulation' colors the reader's view of the legislative process without attributing the claim clearly in the main text.",
+      "start": 248,
+      "end": 345
+     },
+     {
+      "label": "Skeptical attribution",
+      "quote": "Republicans claim they are seeking to enact legislation",
+      "why": "Using the word 'claim' subtly casts doubt on the validity or sincerity of the Republicans' stated policy goals.",
+      "start": 594,
+      "end": 649
+     }
+    ],
+    "judge": "gemini-3.6-flash"
+   }
+  },
+  {
+   "outlet": "usatoday.com",
+   "name": "USA Today",
+   "text": "The Senate is failing to end President Trump’s “Obamacare” plan. The GOP was expected to approve a bill that would repeal the law, but so far only one member has voted for it.\nSenate Republicans are trying to pass an overhaul of the Affordable Care Act — better known as “Obamacare.” But despite initial optimism about making progress with their bills, the Senate failed to make any headway Wednesday on its efforts at repealing and replacing the health care law.\nRepublicans introduced three separate pieces of legislation over the weekend, each designed to undo various provisions in the ACA passed by Congress nearly two years ago. All three failed to get enough votes.\nBut House Speaker Paul Ryan made some political noise early Monday morning when he said his party could not agree on which version of Obamacare should be repealed or replaced. He called Republican leaders’ attempt to work out differences between bills proposed by Sens. Mike Lee (R-Utah), Rand Paul (R-Ky.) and Roy Blunt (R-Mo.), all members of the House GOP leadership, a waste of time because they were unable to reach agreement.\n“There have been no compromises,” Ryan told reporters after speaking at a press conference hosted by the White House’s Office of Management and Budget. “I don’t know what you’re talking about.”\nEarlier this week, Sen. John Cornyn, R-Texas, took credit for rallying support among conservatives from across the country to pressure congressional Democrats into supporting a repeal effort led by Reps. Steve Scalise (D-Louisiana) and Tom Cole (R-Arkansas). As part of his campaign against the Democrats’ plans for tax reform, Cornyn has threatened to use federal funds if lawmakers fail to push forward quickly enough with a replacement for the ACA.\nCornyn also noted last week that many state officials who had campaigned against Obamacare believed strongly that such a repeal was necessary before voting to accept new rules under the Trump administration.\nDemocrats remain committed to passing a bill that will replace the entire ACA, regardless of whether there is bipartisan backing behind a specific approach.\n“We stand ready to move ahead,” Representative Elijah Cummings, D-Maryland, said during Thursday’s floor debate regarding the first piece of legislation. “There can be compromise, even though we disagree fundamentally.\"\nAnother version of ObamaCare faces an uphill battle when it comes to gaining support from the Senate. It includes a provision allowing states to keep Medicaid programs operating longer than originally planned due to fears surrounding potential cuts to funding levels.\nRep. Chris Smith, R-NJ., authored another bill aimed at addressing issues raised by Florida Governor Rick Scott while serving as president pro tempore of the U.S. Senate. His proposal proposes lowering insurance mandates for employers based on payroll size and eliminating the requirement to buy coverage through private insurers instead opting to purchase government-mandated policies directly from a single insurer.\nSen. Rob Portman wrote up a third draft of a repeal plan earlier today that would eliminate most federal subsidies given to small businesses purchasing healthcare coverage",
+   "analysis": {
+    "political": true,
+    "economic": 3.0,
+    "social": 0.0,
+    "summary": "The article reports on the struggles of Senate Republicans to pass a repeal of the Affordable Care Act, highlighting intra-party disagreements and procedural hurdles.",
+    "biases": [
+     {
+      "label": "Framing",
+      "quote": "The Senate is failing to end President Trump’s “Obamacare” plan.",
+      "why": "Frames the legislative gridlock immediately as a failure on the part of the Senate, setting a critical tone for the rest of the piece.",
+      "start": 0,
+      "end": 64
+     },
+     {
+      "label": "Loaded language",
+      "quote": "He called Republican leaders’ attempt to work out differences between bills proposed by Sens. Mike Lee (R-Utah), Rand Paul (R-Ky.) and Roy Blunt (R-Mo.), all members of the House GOP leadership, a waste of time because they were unable to reach agreement.",
+      "why": "Amplifies internal party conflict by using a strong derogatory quote from Paul Ryan to characterize his colleagues' efforts.",
+      "start": 849,
+      "end": 1104
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "As part of his campaign against the Democrats’ plans for tax reform, Cornyn has threatened to use federal funds if lawmakers fail to push forward quickly enough with a replacement for the ACA.",
+      "why": "Employs terms like 'threatened' to heighten the adversarial nature of intra-government negotiations for the reader.",
+      "start": 1558,
+      "end": 1750
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  }
+ ]
+}

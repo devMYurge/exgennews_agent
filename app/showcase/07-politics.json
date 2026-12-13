@@ -1,0 +1,211 @@
+{
+ "headline": "Theresa May unveils £20bn funding boost for the NHS",
+ "topic": "politics",
+ "adapter": "advai-news-team/advai-full",
+ "generated": "2026-12-13",
+ "articles": [
+  {
+   "outlet": "dailymail.co.uk",
+   "name": "Daily Mail",
+   "text": "The government has unveiled a record funding increase to support hospital services and improve health care, with Prime Minister Theresa May declaring that 'we must invest more than ever before' in the national service.\nMay announced her plan at an event attended by senior figures from across all parts of the health system, including Health Secretary Jeremy Hunt, Chief Medical Officer Dame Sally Davies and Cabinet Office minister Dominic Raab.\nShe said there would be significant investments aimed at improving emergency departments, urgent medical appointments and patient waiting times during surgery.\nHealth secretary Jeremy Hunt (left) delivered his keynote speech on Wednesday's Whitehall investment day\nPrime Minister Theresa May delivered her key announcement as she outlined plans for public sector spending\n'These are just some of the measures we will take today. We also have major increases to address long-term issues such as increasing our cancer treatments capacity,' she added.\nThe budget proposals include a commitment to deliver new equipment which is crucial to saving lives – a £39m investment in anaesthetic machines alone and £74 million worth of additional heart pumps - alongside improvements in beds.\nMore than half of patients still wait too long outside hospitals before being seen by doctors or admitted into ward beds after waking up from a night-time operation, while others suffer delays due to staff shortages.\nLabour leader Keir Starmer said he was pleased to see the prime minister taking action against this ongoing crisis but called upon the government to go further by investing even more money in primary care.\nHe told BBC Radio 4's Today programme: 'We need to put greater focus on preventative care; make sure GP practices can respond better quickly to problems when they arise.'\nTheresa May urged ministers to work together to tackle inequalities within society",
+   "analysis": {
+    "political": true,
+    "economic": 2.0,
+    "social": 0.0,
+    "summary": "The article reports on a government funding increase for the National Health Service in a generally supportive tone typical of tabloid journalism, incorporating photo captions and brief opposition input.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "The government has unveiled a record funding increase to support hospital services",
+      "why": "Using terms like 'record funding increase' frames the government's announcement in the most dramatic, positive light possible to capture reader attention.",
+      "start": 0,
+      "end": 82
+     },
+     {
+      "label": "Visual framing",
+      "quote": "Health secretary Jeremy Hunt (left) delivered his keynote speech on Wednesday's Whitehall investment day",
+      "why": "The use of specific photo captions focusing on key figures directs the reader's attention to the personalities involved rather than just the policy details.",
+      "start": 607,
+      "end": 711
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "Labour leader Keir Starmer said he was pleased to see the prime minister taking action against this ongoing crisis",
+      "why": "By highlighting the opposition's praise first before mentioning their call for more spending, the text subtly validates the government's initial approach.",
+      "start": 1445,
+      "end": 1559
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "mirror.co.uk",
+   "name": "Daily Mirror",
+   "text": "Theresa May has unveiled a huge increase in funding to bolster health services following an inquiry into the cost of care.\nThe government said it would deliver more than Â£4.5billion extra over five years, boosting spending on healthcare by at least seven per cent each year from now until 2023/24 .\nIt is expected that the chancellor will announce further details about how he intends to raise tax revenue and spend money during his Budget speech later today .",
+   "analysis": {
+    "political": true,
+    "economic": 2.0,
+    "social": 0.0,
+    "summary": "The article reports on Theresa May's announcement of increased healthcare funding with a generally neutral, straightforward tone characteristic of standard news reporting.",
+    "biases": [
+     {
+      "label": "Loaded language",
+      "quote": "Theresa May has unveiled a huge increase in funding",
+      "why": "The word 'huge' dramatizes the funding increase to make it sound exceptionally generous.",
+      "start": 0,
+      "end": 51
+     },
+     {
+      "label": "Framing",
+      "quote": "bolster health services",
+      "why": "Frames the government's financial decision as a necessary and protective measure for the healthcare system.",
+      "start": 55,
+      "end": 78
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "express.co.uk",
+   "name": "Daily Express",
+   "text": "GETTY Theresa May has unveiled a major increase in support to the NHS\nTheresa May revealed that there would be an additional £20 billion of public spending over six years on health services. She announced that the government will spend “a further £3.5billion” on new hospital beds, and also more than £4 billion on medicines research and development.\nThe Chancellor said he had made it his priority to get rid of free prescriptions from hospitals as well as the number of people with social care needs who are forced out of work because they can’t afford long-term care due to their condition.\nSpeaking at the first ever global conference of patient representatives, she added: \"We have committed our entire future savings over time to the NHS so we must not allow any cuts or reductions now.\"\nGETTY The Conservative prime minister said this was her \"priority\"\nThe Treasury said its budget forecast showed the chancellor's plans were enough to put England ahead of Scotland - which is currently grappling with a crisis caused by reduced resources and staff numbers.\nBut Labour leader Jeremy Corbyn criticised Prime Minister May’s decision. He told ITV News: \"I think what she did today was quite disappointing but if you want to talk about cutting back then that should happen in every country under all circumstances I just don't think it's sensible.”\nCorbyn also pointed out that no other governments in Europe had been able to achieve such levels of investment into healthcare since World War Two.\n• A further £3.5bn extra across six years to build up capacity in the NHS • Over £4bn spent on drugs R&D during these same six years",
+   "analysis": {
+    "political": true,
+    "economic": 2.0,
+    "social": 1.0,
+    "summary": "The article reports on Theresa May's announcement of increased NHS funding while including defensive and critical framing from both the government and opposition, leaning toward a favorable presentation of Conservative spending.",
+    "biases": [
+     {
+      "label": "Framing",
+      "quote": "Theresa May has unveiled a major increase in support to the NHS",
+      "why": "This opening line frames the announcement in a very positive, generous light before detailing the actual policy.",
+      "start": 6,
+      "end": 69
+     },
+     {
+      "label": "Loaded language",
+      "quote": "which is currently grappling with a crisis caused by reduced resources and staff numbers",
+      "why": "The use of the word 'crisis' dramatizes the situation in Scotland to make the Conservative government's funding plans look comparatively superior.",
+      "start": 976,
+      "end": 1064
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "The Conservative prime minister said this was her \"priority\"",
+      "why": "Highlighting the prime minister's personal dedication reinforces a strong leadership image.",
+      "start": 800,
+      "end": 860
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "nypost.com",
+   "name": "New York Post",
+   "text": "The Prime Minister unveiled a new fund to help improve health services and tackle rising costs.\nIt will be worth more than £3.5 billion over five years, with some of it allocated to emergency spending in hospitals – including an extra £79m each year to deal with patient flow problems at intensive care units.\nIn addition, she pledged to cut back on non-reimbursed medical equipment so that patients can save money by using cheaper alternatives when possible.\nShe also announced measures to increase staff numbers for people who have caring responsibilities as well as plans to make sure all young adults leave school healthy.\nSpeaking after unveiling her plan for a “health revolution” last night, the PM said:\n“The future is about making sure everyone stays fit, strong and active, not just getting better from illness or injury. That’s why I’m launching this Health Revolution Fund — one which includes investment into preventative services like cancer screening and mental health support.”\n“It’s important we ensure our most vulnerable are supported too, helping children get ahead through early interventions. And it’s vital we equip every child with skills they need later life.”",
+   "analysis": {
+    "political": true,
+    "economic": 2.0,
+    "social": -1.0,
+    "summary": "The article reports favorably on the Prime Minister's new health funding initiative, adopting an uncritical and promotional tone regarding the announced measures.",
+    "biases": [
+     {
+      "label": "Framing",
+      "quote": "unveiled a new fund to help improve health services and tackle rising costs",
+      "why": "Accepts the government's framing of the spending package entirely at face value without introducing critical perspectives or skepticism.",
+      "start": 19,
+      "end": 94
+     },
+     {
+      "label": "Loaded language",
+      "quote": "health revolution",
+      "why": "Uses grandiose, campaign-style rhetoric to describe a standard policy announcement, framing the initiative as monumental.",
+      "start": 668,
+      "end": 685
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "Speaking after unveiling her plan for a “health revolution” last night, the PM said:",
+      "why": "Relies solely on direct quotes from the Prime Minister to promote the policy, omitting any opposition or expert critique.",
+      "start": 627,
+      "end": 711
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "theguardian.com",
+   "name": "The Guardian",
+   "text": "Theresa May has announced a staggering £20.3 billion spending increase to bolster her crumbling public services as she prepares for an election that could see no Conservative government since Margaret Thatcher’s departure from power\nThe prime minister unveiled plans on Wednesday evening to create one of the biggest and most controversial ever health budgets, with money being spent in areas where Labour would like it not.\nShe said it was vital for people “to have access to affordable care” and promised more than £90 million will be used by the NHS to pay for drugs.\nLabour leader Jeremy Corbyn praised the announcement but warned he expected some criticism after Ms May made clear that there were going to be cuts across other departments such as education and policing over the next parliament.\nAt least three Tory MPs resigned before Thursday morning to protest at what they called “the lack of transparency”, saying they had been forced into hiding their identities due to concerns about personal security.\nA senior adviser told me later yesterday that those resignations – which came just hours after Mr Corbyn revealed his own fears about being subject to a political vendetta if elected – might be connected and meant that the party now faced a major challenge ahead of the general election.\nMr Corbyn also tweeted he was disappointed because the prime minister did not say how much extra cash was needed or whether it would come through raising taxes rather than cutting benefits and services.\n“More than £20billion is required,” Ms May declared earlier this week, adding: “That may sound large – perhaps even shocking.”\nBut today she insisted “it is absolutely necessary”. She added that while ministers need time to make decisions based on detailed research, many issues are urgent enough that they should be dealt with immediately.\nHealth secretary Jeremy Hunt described the move as “a huge step forward” and claimed the new budget showed a commitment to delivering world class care to patients, helping to tackle inequality and improving outcomes.\nHe said the changes included investing £450m to support home care workers who risked losing jobs during Brexit negotiations; doubling investment in mental health so the system can respond better to serious crises; increasing investment in primary care and cancer screening; introducing universal basic income payments for vulnerable adults aged between 75 and 85 years old.\nHe said: “I want to ensure we invest every penny available in our hospitals, schools, police forces and councils … [and] help them deliver high quality services to all children, young people, elderly citizens, disabled adults and pensioners.”",
+   "analysis": {
+    "political": true,
+    "economic": 2.0,
+    "social": 1.0,
+    "summary": "The article reports on Theresa May's announcement of a major NHS funding increase balanced against cuts elsewhere, using dramatic framing and loaded language to highlight political tension within the Conservative party.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "a staggering £20.3 billion spending increase to bolster her crumbling public services",
+      "why": "The use of 'staggering' and 'crumbling' exaggerates the situation to evoke a strong emotional reaction from the reader regarding the state of public services.",
+      "start": 26,
+      "end": 111
+     },
+     {
+      "label": "Loaded language",
+      "quote": "one of the biggest and most controversial ever health budgets",
+      "why": "Characterizing the budget as 'most controversial ever' without objective measurement frames the policy as inherently unstable and divisive.",
+      "start": 298,
+      "end": 359
+     },
+     {
+      "label": "Framing",
+      "quote": "saying they had been forced into hiding their identities due to concerns about personal security.",
+      "why": "Associating political resignations with fears for personal security creates a dramatic narrative of fear and turmoil within the governing party.",
+      "start": 917,
+      "end": 1014
+     },
+     {
+      "label": "Speculation presented as fact",
+      "quote": "might be connected and meant that the party now faced a major challenge ahead of the general election.",
+      "why": "Treating a source's speculation about a connection between disparate resignations as a serious analytical conclusion misleads the reader.",
+      "start": 1200,
+      "end": 1302
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "usatoday.com",
+   "name": "USA Today",
+   "text": "Theresa May unveiled a fresh £20 billion investment in Britain’s health service on Monday. The announcement came as Labour leader Jeremy Corbyn said that he was “more than happy” with it.\nThe UK government announced this morning that it will invest an extra £20billion into the National Health Service (NHS) over the next five years, starting from April 2019.\n“The Government is announcing today that we are investing more money to improve services across the country,” Prime Minister Theresa May told reporters at a news conference held by Downing Street.\n“This investment will help everyone who needs treatment and care – including those living far away or not having private insurance.”\nThe fund includes £500 million per year for community-based projects like support groups where people can share experiences with others suffering from cancer or dementia.\n£3 billion of the total fund has gone directly into building new hospitals and adding capacity to existing ones.\nAdditionally, there will be £40million invested each year into research through the newly established Patient Experience Fund which aims to tackle issues such as waiting times for non-life-saving operations.\nAnd lastly, the programme includes around £700million allocated towards supporting older people and their families.\nCorbyn said in response: “I’m absolutely delighted about this latest round of investments because they’re going to really make a difference to our communities.\n“Those in hospital need things done quicker; patients need better aftercare; and children need access to life-changing treatments and therapies.”",
+   "analysis": {
+    "political": true,
+    "economic": -3.0,
+    "social": 0.0,
+    "summary": "The article presents a neutral, factual account of a government spending announcement, focusing on the bipartisan agreement between political rivals.",
+    "biases": [
+     {
+      "label": "Framing",
+      "quote": "The announcement came as Labour leader Jeremy Corbyn said that he was “more than happy” with it.",
+      "why": "This framing emphasizes consensus and stability, potentially minimizing the adversarial nature typically expected between political opponents.",
+      "start": 91,
+      "end": 187
+     },
+     {
+      "label": "Loaded language",
+      "quote": "“This investment will help everyone who needs treatment and care – including those living far away or not having private insurance.”",
+      "why": "By specifically mentioning the lack of private insurance, the text highlights the social benefit of the public system, subtly promoting state-funded healthcare.",
+      "start": 557,
+      "end": 689
+     }
+    ],
+    "judge": "gemini-3.1-flash-lite"
+   }
+  }
+ ]
+}

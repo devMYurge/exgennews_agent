@@ -1,0 +1,218 @@
+{
+ "headline": "Heatwave brings record temperatures across Britain",
+ "topic": "other",
+ "adapter": "advai-news-team/advai-full",
+ "generated": "2026-12-13",
+ "articles": [
+  {
+   "outlet": "dailymail.co.uk",
+   "name": "Daily Mail",
+   "text": "The sun is shining and the temperature of up to 34 degrees Celsius (93.2 Fahrenheit) have been recorded in some parts of Scotland, Wales and Northern Ireland.\nAt one point in northern England a temperature soared to 35C - higher than last year's maximum of 34C on June 1st which was set for an area between Stoke-on-Trent and Sheffield.\nThere were also several reports of hot weather in Western Europe with France reporting a mean high of around 32 C over the weekend as well as Portugal where temperatures exceeded 32 C.\nBritain has had its hottest summer since records began in 1873\nRecord highs were reached all across Britain during Saturday afternoon heatwaves that affected many areas of England, including London.\nIn Birmingham, 32C was the highest ever recorded at any time this summer while Leeds saw it rise past 34C.\nHighs have been seen throughout most of mainland Britain over the course of the week following a period of heavy rain earlier in the month.\nThis led to more than 15 million homes being flooded by water from flash flooding caused by torrential downpours.\nA total of eight people died after suffering severe injuries or drowning during the floods\nMore than two dozen deaths took place in those regions alone due to the deluge, leading officials to believe there may be hundreds if not thousands dead nationwide.\nAround £35m worth of damage was reported within weeks of the disaster but the cost could end up far beyond that figure according to experts who say major infrastructure such as roads, bridges and rivers will need extensive repair work.\nThe heat has brought about new signs of life amid the devastation\nMany families are still struggling to rebuild their lives and restore normality",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "The article uses dramatic and sensational language to report on extreme weather, combining recent high temperatures with the devastating impact of prior flooding.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "temperature soared to 35C",
+      "why": "Using the word 'soared' instead of a neutral verb creates a dramatic, exaggerated tone to describe standard weather data.",
+      "start": 194,
+      "end": 219
+     },
+     {
+      "label": "Emotional manipulation",
+      "quote": "leading officials to believe there may be hundreds if not thousands dead nationwide.",
+      "why": "This speculation amplifies fear and panic by citing extreme unconfirmed estimates without solid sourcing.",
+      "start": 1253,
+      "end": 1337
+     },
+     {
+      "label": "Loaded language",
+      "quote": "The heat has brought about new signs of life amid the devastation",
+      "why": "Framing the weather transition in cinematic terms of tragedy and renewal adds an overly emotional, tabloid-style slant.",
+      "start": 1574,
+      "end": 1639
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "mirror.co.uk",
+   "name": "Daily Mirror",
+   "text": "Heat waves are once again bringing fears of heatstroke to the UK.\nTemperatures hit a new high for many areas on Tuesday, with some regions set records as well.\nThe Met Office warned that in some parts of England and Wales, temperatures could reach up to 34C - which is more than five degrees hotter than normal this time of year. Some places even recorded a temperature of over 37C.\n(Image: Getty Images)\nIn Scotland, temperatures soared above average too with one area recording an unprecedented 39C reading.\nGlasgow's highest temperature ever was also reached by the city when it rose to 35C on Monday before dropping back down into the mid-30s today.\nAnd the weather agency said the country would be experiencing another \"heat wave\" between July 1st and August 15th next week.\nThey say people should stay cool at home but avoid strenuous exercise during the hottest hours of the day.\n(Image: PA Wirestock)\nMeanwhile the UK’s official health service NHS has issued warnings about dangers posed by extreme heat conditions including dehydration, sunburn and heart attacks.\nNHS England chief executive Sir Liam Donaldson told BBC Radio 4 he had been “very worried” after seeing reports of several deaths in France associated with excessive humidity due to climate change.",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 2.0,
+    "summary": "The article uses sensationalist weather reporting to instill fear about rising temperatures, eventually tying the heat wave to climate change warnings and health risks.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "Heat waves are once again bringing fears of heatstroke to the UK.",
+      "why": "Frames standard summer weather through a lens of fear and alarm.",
+      "start": 0,
+      "end": 65
+     },
+     {
+      "label": "Loaded language",
+      "quote": "temperatures soared above average too with one area recording an unprecedented 39C reading.",
+      "why": "Uses dramatic verbs like 'soared' to exaggerate the severity of the temperature.",
+      "start": 418,
+      "end": 509
+     },
+     {
+      "label": "One-sided sourcing",
+      "quote": "NHS England chief executive Sir Liam Donaldson told BBC Radio 4 he had been “very worried” after seeing reports of several deaths in France associated with excessive humidity due to climate change.",
+      "why": "Introduces foreign deaths and climate change anxieties to heighten panic without providing balanced context on historical UK weather patterns.",
+      "start": 1073,
+      "end": 1270
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "express.co.uk",
+   "name": "Daily Express",
+   "text": "The Met Office said the heatwave would bring \"record highs\" from Saturday night and continue to Sunday. The forecast is for an average temperature of 19°C, which will be more than four degrees above normal.\nGETTY Record temperatures have been recorded around the UK during this period\nThis morning's weather was the warmest since June 24 when it reached a high of just over 37C at Southend on Sea in Essex. This followed record-high temperatures of almost 35C that were set last week. According to the Meteorological Office, the next two days are expected to hold steady with maximum temperatures staying between 19C and 20C before they drop slightly by Wednesday evening.\nRecord-breaking heatwaves affect areas across Europe Tue, April 28, 2018 Temperatures soared as a result of strong winds Thursday, leading to extreme heat waves affecting parts of Europe Play slideshow AFP/Getty Images 1 of 12 Extreme heat waves hit eastern Europe",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "This is a non-political weather report that uses sensationalized framing to emphasize high temperatures, aligning with tabloid reporting styles.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "The Met Office said the heatwave would bring \"record highs\" from Saturday night and continue to Sunday.",
+      "why": "Frames standard seasonal warming as an alarming extreme event to capture reader attention.",
+      "start": 0,
+      "end": 103
+     },
+     {
+      "label": "Loaded language",
+      "quote": "Temperatures soared as a result of strong winds Thursday, leading to extreme heat waves affecting parts of Europe",
+      "why": "Uses dramatic verbs like 'soared' to evoke a sense of crisis regarding normal weather fluctuations.",
+      "start": 746,
+      "end": 859
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "Extreme heat waves hit eastern Europe",
+      "why": "Applies a dramatic caption to media content to heighten the perceived severity of the weather.",
+      "start": 900,
+      "end": 937
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "nypost.com",
+   "name": "New York Post",
+   "text": "A heatwave has left thousands of Britons with their houses ablaze and raised concerns over whether the weather could have been predicted.\nThe British Weather Channel issued a warning last night about “dangerous” levels of air pollution in some parts of London, Manchester and Birmingham after hot weather conditions were forecast for much of the country. And local authorities warned people to keep children out of cars as high winds were expected this evening.\nMeanwhile on Saturday afternoon, dozens of fires erupted around Liverpool, which saw up to four incidents start at one time.\nIn Sheffield there was an explosion that destroyed part of a pub but firefighters managed to save everything else. In Brighton it was another fire that destroyed more than £350,000 worth of property. There are fears that this will only be a small price to pay for what is being described as the hottest June ever recorded here in England — according to The Independent newspaper.\nOne man said he had seen his house go up in flames when driving home from work in Northamptonshire. It took him less than half-an-hour to get back to the safety of his car because he couldn’t see any smoke coming out of it, witnesses told the BBC News website.",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "This sensationalized news report uses dramatic language and alarming imagery to describe a heatwave causing fires across England.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "A heatwave has left thousands of Britons with their houses ablaze",
+      "why": "Exaggerates the scale of the fires to evoke immediate shock and panic in the reader.",
+      "start": 0,
+      "end": 65
+     },
+     {
+      "label": "Speculation presented as fact",
+      "quote": "There are fears that this will only be a small price to pay for what is being described as the hottest June ever recorded here in England",
+      "why": "Amplifies unproven dread about future catastrophes based on current weather reports.",
+      "start": 787,
+      "end": 924
+     },
+     {
+      "label": "Emotional anecdote",
+      "quote": "One man said he had seen his house go up in flames when driving home from work in Northamptonshire.",
+      "why": "Employs personal tragedy to heighten the emotional weight of the piece rather than focusing purely on objective reporting.",
+      "start": 967,
+      "end": 1066
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "theguardian.com",
+   "name": "The Guardian",
+   "text": "Record-high temperature of almost 37°C recorded in Wales and Scotland\nTemperatures have risen a further two degrees above normal, with London recording an average high of 30.5C this week.\nThe Met Office said some areas are likely to be affected by extreme heat – including north-east England where temperatures reached near 34C on Monday.\nSome residents were forced into evacuation centres because of unsafe conditions at home, it added.\nExtreme weather warnings issued earlier in the day had been for “heatwaves” which could cause serious harm if not treated early enough, warned Dr Helen Cooper, who is head of public health at the Royal College of Physicians (RCP).\nShe said there was already evidence that people’s health suffered as a result of last year’s heat wave but said now we know more about how to prevent illnesses from developing.\n“This means that in future when we do experience another heatwave like we did in July last year, I’m confident we can respond better,” she told BBC Newsnight.\nA spokeswoman for RCP said they would also support the Government’s new heat action plan launched recently.\n(Image: PA)\n“We will advise our colleagues working in emergency services to prepare ahead and keep patients well informed so that any potential problems arise before symptoms appear.”\nDr John Morrissey, professor of epidemiology at King’s college London and chief medical officer of Public Health England, has advised all adults over 65 take steps such as staying indoors during peak times; drinking plenty of water and avoiding alcohol or fizzy drinks.\nHe said it may seem unlikely most older people need extra protection against heat but he pointed out that dehydration causes death among vulnerable groups.\n“People forget that many diseases caused by infections or falls occur due to poor nutrition and hydration status,” he explained.\n“Older age increases risk of frailty which reduces mobility and makes it harder to get away from danger.”\nThe National Health Service (NHS) has urged people to look after their health in advance of hot weather.\nIt says taking simple measures every day can help reduce the chance of getting sick or suffering acute illness.\nThis includes eating regular meals, walking regularly and doing daily stretches to warm up muscles, joints and bones.\nKeeping cool throughout the day should include using light-coloured clothing and covering hair, skin and arms.\nOther suggestions included limiting activities between noon and fivepm and ensuring you stay hydrated especially if you drink alcohol.\nHeatwave risks increase even in summer months Read more\nIf needed seek shade outdoors, wear a hat or use sunscreen and avoid strenuous exercise in full sun.",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "This is a straightforward news report on record-high temperatures and public health warnings, adopting a slightly alarming tone regarding extreme weather risks and preventative health measures.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "Record-high temperature of almost 37°C recorded in Wales and Scotland",
+      "why": "Leads the article with an alarming headline to draw immediate attention to the severity of the weather event.",
+      "start": 0,
+      "end": 69
+     },
+     {
+      "label": "Loaded language",
+      "quote": "Some residents were forced into evacuation centres because of unsafe conditions at home, it added.",
+      "why": "Uses the strong word 'forced' to emphasize the disruptive and severe impact of the heat on vulnerable populations.",
+      "start": 339,
+      "end": 437
+     },
+     {
+      "label": "Emotional framing",
+      "quote": "which could cause serious harm if not treated early enough",
+      "why": "Instills a sense of urgency and medical fear in the reader regarding the health impacts of the heatwave.",
+      "start": 514,
+      "end": 572
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  },
+  {
+   "outlet": "usatoday.com",
+   "name": "USA Today",
+   "text": "A heat wave is expected to bring a high of more than 35 degrees Celsius (94.2F) in the United Kingdom for many areas, according to forecasts from Met Office.\nThe forecast calls for all but the coldest regions such as Northern Ireland and parts of Scotland to see highs around or above this figure throughout much of Monday morning through Tuesday afternoon .\nIn places like Wales, most of England’s Midlands region and even some of the southernmost counties, it could be even hotter with maximums reaching up to 37C on Saturday.\nBut not everyone will experience these conditions – one area where summer-like weather isn’t so hot is Yorkshire, which has been hit by torrential rain that prompted authorities to close schools last week over fears of mudslides.\nRead More\nIt was reported at least two children were killed after they became trapped under fallen trees during heavy downpours that started earlier today.\nHeavy showers are also predicted in Kent and Sussex while strong winds have caused damage elsewhere including in Edinburgh and Newcastle upon Tyne.\nAnd there seems little doubt that the UK will enter another period of extreme weather this year – the second half of July typically sees storms brewing before the arrival of hurricane season, although this time we may face a different kind of threat.",
+   "analysis": {
+    "political": false,
+    "economic": 0.0,
+    "social": 0.0,
+    "summary": "This weather reporting article uses slightly sensationalized phrasing to cover stark weather contrasts across the UK, though it remains non-political.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "one area where summer-like weather isn’t so hot is Yorkshire, which has been hit by torrential rain that prompted authorities to close schools last week over fears of mudslides.",
+      "why": "This phrasing plays on words regarding the heat wave while exaggerating the severity of local weather conditions to draw reader interest.",
+      "start": 581,
+      "end": 758
+     },
+     {
+      "label": "Emotional appeal",
+      "quote": "It was reported at least two children were killed after they became trapped under fallen trees during heavy downpours that started earlier today.",
+      "why": "Injecting a tragic fatality into a general weather forecast heavily elicits reader emotion and shifts the tone from informative to alarming.",
+      "start": 769,
+      "end": 914
+     },
+     {
+      "label": "Speculation presented as fact",
+      "quote": "And there seems little doubt that the UK will enter another period of extreme weather this year",
+      "why": "Stating that there is 'little doubt' about future weather patterns elevates long-term meteorological speculation into an absolute certainty.",
+      "start": 1063,
+      "end": 1158
+     }
+    ],
+    "judge": "gemini-flash-lite-latest"
+   }
+  }
+ ]
+}

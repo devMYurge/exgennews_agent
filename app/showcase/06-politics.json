@@ -1,0 +1,239 @@
+{
+ "headline": "Knife crime rises as police numbers fall",
+ "topic": "politics",
+ "adapter": "advai-news-team/advai-full",
+ "generated": "2026-12-13",
+ "articles": [
+  {
+   "outlet": "dailymail.co.uk",
+   "name": "Daily Mail",
+   "text": "The number of knife attacks in the UK has risen by 54% since last year, with two-thirds of them being committed on Sunday.\nPolice Scotland said that it was taking an unprecedented five-month break from frontline policing to concentrate resources and staff on tackling serious crimes such as murder and sexual offences. The force is also spending more money on other priority areas like youth offending.\nBut a spokesperson for Police Scotland said: 'There are still over 35,000 active officers across all forces – this doesn’t mean we can be idle. We’re working hard at getting our people back out into communities where they are needed most.'\n'Knife crime continues to rise alarmingly,' it added.\nPolicing's role\nAccording to figures released by Scottish Borders Council, there were 97 knife-related incidents between January 2016 and June 2017 compared to just 55 during the same period last year.\nA total of 176 knives have been found stolen or lost inside homes across the county while the council reported finding four others in public places.\nDuring the past year, 10 men aged under 18 have died after stabbing wounds, along with another seven who have suffered life-threatening injuries due to knife attacks.\n'The police need to look after young people - especially those who do not get much support at home'\nNick Maclean, chief executive of Youth Justice Board (YJB), which provides services to young offenders, told BBC Radio Scotland that knife crime affects everyone but particularly vulnerable groups including children and teenagers.\nHe says many youths see cutting themselves as a way of coping with stress and anxiety. He adds: 'I think you’ve got some really good initiatives going around the country trying to tackle substance abuse and mental health issues, so I’m looking forward to seeing how these projects work together.'\nScottish Conservative party MP Alison Smith, who chairs the government’s justice committee, asked whether the cuts made to law enforcement will lead to increased violence in Glasgow.\nSmith said: ‘It seems quite clear that police funding has gone down and therefore it would seem very sensible if their effectiveness went up too.’",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 5.0,
+    "summary": "The article uses alarmist framing and questionable statistical claims to highlight rising knife violence and police funding issues in the UK, reflecting a classic sensationalist law-and-order tabloid focus.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "Police Scotland said that it was taking an unprecedented five-month break from frontline policing to concentrate resources and staff on tackling serious crimes such as murder and sexual offences.",
+      "why": "It presents an extraordinary and unlikely claim about police stepping away from frontline duty as factual, creating public panic around public safety.",
+      "start": 123,
+      "end": 318
+     },
+     {
+      "label": "Emotive language",
+      "quote": "'Knife crime continues to rise alarmingly,' it added.",
+      "why": "The inclusion of loaded words like 'alarmingly' injects subjective fear into what is framed as official reporting.",
+      "start": 643,
+      "end": 696
+     },
+     {
+      "label": "Unsubstantiated statistics",
+      "quote": "The number of knife attacks in the UK has risen by 54% since last year, with two-thirds of them being committed on Sunday.",
+      "why": "It asserts precise, dramatic statistics without linking them to an official data source or statistical agency.",
+      "start": 0,
+      "end": 122
+     },
+     {
+      "label": "Political framing",
+      "quote": "Smith said: ‘It seems quite clear that police funding has gone down and therefore it would seem very sensible if their effectiveness went up too.’",
+      "why": "It highlights a politician's opinion that minimizes the impact of public service budget cuts by demanding more output with less funding.",
+      "start": 2026,
+      "end": 2172
+     }
+    ],
+    "judge": "gemini-3.6-flash"
+   }
+  },
+  {
+   "outlet": "mirror.co.uk",
+   "name": "Daily Mirror",
+   "text": "Police figures released by the Home Office today show that there has been a rise in knife crime and an increase of people being jailed.\nThe number of people who have been sentenced to prison for committing violent crimes involving knives rose from 3,549 between April and June last year to just under 4,000 this month - up nearly three per cent on the previous period.\nA total of more than one million prisoners are held within England's jails or remand houses. There were also around 7,140 offenders committed to secure custody prisons during May.\n(Image: Getty Images)\nThis is despite the fact that the policing workforce fell by about nine thousand officers over the past five years .\nAccording to statistics published today, the average size of a force dropped by six hundred officers since February 2014.\nThe latest data suggests that almost two-thirds (62%) of forces had cut their staff numbers by at least 1% compared with those recorded in December 2014.\nBetween January and March 2018, eight forces reported they reduced their officer strength below the national target for 2014/15 which was set out after a major investigation into cuts to frontline policing conducted by MPs.\nIt comes amid growing criticism of how many victims of violence face long-term physical disabilities following serious injuries sustained while fighting back against criminals.\nVideo Loading Video Unavailable Click to play Tap to play The video will start in 8 Cancel Play now\nIn July last year the Rethink Violence campaign launched its 'I Can't Stop' Appeal encouraging men and women affected by the devastating impact of violence to share personal stories and raise awareness of the effects it has on them.\nSince then thousands of survivors across the UK have come forward to tell us what happened to them and how they've coped with the aftermath of experiencing fear, anxiety, depression, anger, grief and loneliness.\nLast week we heard from survivor Jane, whose heart stopped when she was hit by a man wielding a carving knife outside her home in London:\n\"I can’t stop myself thinking about my experience every day because I’m still scared of walking alone late at night.\"\nAs well as sharing his own story, John and Paul have both told us how having access to specialist support helps them recover emotionally and rebuild their lives.\nJohn said : \"For me, mental health has been important throughout recovery . In order to help get through tough times , I’ve taken part in group therapy sessions where I could talk openly about things like panic attacks, nightmares, stress and sleep problems\"\nPaul added : \"If you’re feeling overwhelmed try taking time off work or joining online forums such as Reddit’s r/mensmentalhealth where other men can offer advice.”\nWe hope that these voices from survivors give others living with the effects of traumatic experiences something to draw upon should they find themselves facing similar situations.",
+   "analysis": {
+    "political": true,
+    "economic": -2.0,
+    "social": 2.0,
+    "summary": "The article reports on rising knife crime statistics and imprisonment rates, linking them to historical cuts in police officer numbers. It transitions into emotive personal accounts of violent crime victims to highlight the emotional and mental health impacts of violence.",
+    "biases": [
+     {
+      "label": "Framing",
+      "quote": "This is despite the fact that the policing workforce fell by about nine thousand officers over the past five years .",
+      "why": "This phrase explicitly connects crime and prison statistics to government austerity cuts in public policing workforce.",
+      "start": 571,
+      "end": 687
+     },
+     {
+      "label": "Factual inaccuracy",
+      "quote": "A total of more than one million prisoners are held within England's jails or remand houses.",
+      "why": "It presents a wildly inaccurate, inflated prison population figure as fact, exaggerating the scale of the prison crisis.",
+      "start": 369,
+      "end": 461
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "whose heart stopped when she was hit by a man wielding a carving knife outside her home in London:",
+      "why": "It employs vivid, shocking details of violent trauma to provoke strong feelings of horror and vulnerability in the reader.",
+      "start": 1949,
+      "end": 2047
+     },
+     {
+      "label": "Emotive language",
+      "quote": "encouraging men and women affected by the devastating impact of violence to share personal stories and raise awareness of the effects it has on them.",
+      "why": "The phrase 'devastating impact' relies on loaded emotional language rather than neutral objective reporting.",
+      "start": 1548,
+      "end": 1697
+     }
+    ],
+    "judge": "gemini-3.6-flash"
+   }
+  },
+  {
+   "outlet": "express.co.uk",
+   "name": "Daily Express",
+   "text": "Police officers are now the only law enforcement agency in Britain with a shrinking number of staff, according to figures.\nThe report also showed that knife crime rose by six per cent between April and June this year compared to the same period last year. This was despite an increase in arrests for violent offences like armed robbery.\nIn addition to falling officer numbers, there is evidence to suggest more people have been targeted by criminals using knives over recent months - particularly those who use social media or online communities.\nA total of 95% of victims were aged under 40\nAnd nearly half (47%) had no previous contact with the police. The research found one in five men killed during 2017/18 would not have gone out unarmed if they knew where help was.\nOf all victims interviewed, nine in ten said their attacker used a weapon including a knife, gun or other tool on them.\nA quarter of respondents reported having known someone stabbed before, but most told investigators they first heard about it from social media posts. In many cases, suspects appeared to be posing as friends.\nOverall, victims spoke of feeling “surprised” at how far some attacks went wrong and described being unprepared when confronted by assailants.\nOne woman claimed she felt shocked after her friend’s partner attacked her while he sat next to his wife in a taxi.\n“I thought ‘this has got to stop’,” she added.",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 7.0,
+    "summary": "The article uses an alarmist tabloid tone to highlight rising knife crime and declining police numbers, stoking public fear over law and order.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "Police officers are now the only law enforcement agency in Britain with a shrinking number of staff, according to figures.",
+      "why": "It leads with an alarming claim about shrinking police presence to immediately provoke anxiety regarding public safety.",
+      "start": 0,
+      "end": 122
+     },
+     {
+      "label": "Dubious speculation",
+      "quote": "The research found one in five men killed during 2017/18 would not have gone out unarmed if they knew where help was.",
+      "why": "It presents a confusing stat that subtly normalizes the idea of citizens carrying weapons for protection.",
+      "start": 655,
+      "end": 772
+     },
+     {
+      "label": "Sensational anecdotal reporting",
+      "quote": "One woman claimed she felt shocked after her friend’s partner attacked her while he sat next to his wife in a taxi.",
+      "why": "It inserts a dramatic personal story that lacks broader context to appeal to the reader's emotions and fear.",
+      "start": 1244,
+      "end": 1359
+     }
+    ],
+    "judge": "gemini-3.6-flash"
+   }
+  },
+  {
+   "outlet": "nypost.com",
+   "name": "New York Post",
+   "text": "Knife-related offences are on the rise in New York City, while law enforcement agencies continue to shrink and more people face criminal charges for petty crimes.\nThe number of murder cases involving a weapon rose from about 35 a year before last January to nearly twice that — or about 74 per year, according to a report released Wednesday by the mayor’s Office of Crime Reduction. The NYPD also sees an increase in gun murders, which have grown from two cases every week in February to eight this month.\nNYPD officials say they can’t be sure why there is such a sharp spike but suspect it could be related to gang violence, drug dealing, immigration issues and other problems plaguing city neighborhoods.\nSince the start of May, cops across all 19 departments investigated at least one case where someone was killed with a knife. In most instances, those victims were stabbed rather than shot.\n“We don’t know what has caused it,” Deputy Inspector George Frazier told reporters after a briefing Friday afternoon. “I would call it just another day.”\nWhile the department does not collect data on specific types of weapons used against civilians, it says investigators often find evidence suggesting homicide was committed using firearms, knives or blunt force trauma tools like hammers and baseball bats. They typically use these methods when investigating homicides tied to shootings because of their greater likelihood of finding usable bullets.\nThat contrasts with the past few years when fewer investigations into non-firearm homicides resulted in convictions.\nIt seems particularly bizarre given how long the problem has existed.\nIn 2009, only four percent of violent crimes had any sort of firearm involved. That dropped to just under three percent five years later. And last September it was still down at less than two percent.\n“It looks like we’re having trouble controlling some things,” said David J. Phillips, director of statistics and analysis for NYC Police Commissioner Bill de Blasio, who oversees the entire division.\nFor context, during the same period, the percentage of robberies resulting in injuries jumped dramatically from around seven percent in 2009 to over 30 percent last year. So too did the rate of burglaries leading to injury jump from six percent in 2009 up to almost 20 percent this year.\nA similar trend is seen nationwide; cities such as Chicago and Detroit see much higher rates of gun-wielding killings now compared to previous decades despite the fact that guns aren’t readily available everywhere.\n“This is something I’ve never seen since my career began [in 1974],” former FBI Director James Comey said recently. “This isn’t normal anymore. It doesn’t make sense … There’s been a big change here.”\nHe added that he thinks rising levels of gun ownership mean criminals may prefer them over handguns in order to avoid being caught. However, he warned that the rise in homicides linked to guns hasn’t stopped others including narcotics dealers, gangs and immigrants from committing offenses without carrying deadly weapons.\nAs reported by the NY Post earlier",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 6.5,
+    "summary": "The article uses alarmist framing and tough-on-crime tabloid conventions to depict New York City as increasingly violent, linking violent crime spikes to immigration and diminishing police capacity without substantial empirical backing.",
+    "biases": [
+     {
+      "label": "Sensationalism",
+      "quote": "Knife-related offences are on the rise in New York City, while law enforcement agencies continue to shrink and more people face criminal charges for petty crimes.",
+      "why": "This opening establishes an urgent, crisis-driven narrative contrasting an under-resourced police force with soaring violent offenses.",
+      "start": 0,
+      "end": 162
+     },
+     {
+      "label": "Unsubstantiated linkage",
+      "quote": "NYPD officials say they can’t be sure why there is such a sharp spike but suspect it could be related to gang violence, drug dealing, immigration issues and other problems plaguing city neighborhoods.",
+      "why": "It groups immigration together with drug dealing and gangs as suspected causes of homicide without providing supporting data.",
+      "start": 506,
+      "end": 706
+     },
+     {
+      "label": "Editorializing",
+      "quote": "It seems particularly bizarre given how long the problem has existed.",
+      "why": "The author inserts subjective commentary directly into what should be an objective presentation of statistics.",
+      "start": 1565,
+      "end": 1634
+     },
+     {
+      "label": "Negative association",
+      "quote": "However, he warned that the rise in homicides linked to guns hasn’t stopped others including narcotics dealers, gangs and immigrants from committing offenses without carrying deadly weapons.",
+      "why": "The phrasing lumps immigrants together with criminal syndicates and drug dealers, priming readers to associate immigration with criminality.",
+      "start": 2872,
+      "end": 3062
+     }
+    ],
+    "judge": "gemini-flash-latest"
+   }
+  },
+  {
+   "outlet": "theguardian.com",
+   "name": "The Guardian",
+   "text": "The number of knife crimes has increased by a third in three months, while more than half of England and Wales have experienced at least one burglary.\nKnife crime rates rose by 35% over the past three months to hit an all-time high last week. A total of 497 offences were recorded – up from 370 during the same period last year.\nAs well as rising overall levels there was also a spike in serious attacks on people with knives. Two-thirds of those who suffered injuries had their head or face attacked.\nA further 17 per cent received stab wounds; another 17 per cent suffered a “sham attack”, where they did not actually get stabbed but appeared to be injured because someone else got hurt first.\nIt is thought that this rise may be due to changes in legislation that makes it easier for some offenders to carry weapons without being caught out.\nBut the increase comes despite reports that policing services are having difficulty recruiting new officers.\nIn March, just under 30,000 new recruits joined forces after years of cuts. But by June the force said there were only about 28,000 available, leaving fewer officers to deal with increasing demands from communities across the country.\nWhile most local authorities report a reduction in burglaries since early April, some see a significant level of growth among residential and commercial properties in areas near large shopping centres such as Manchester’s Trafford Centre, Cardiff’s Gorseinon Park Shopping Mall, Birmingham’s Black Country Retail Hub and London’s Heathrow Airport.\nThere were almost twice as many reported incidents of burglary at home than business premises in six boroughs around London alone.\nAnother factor contributing to the sharp rise in both types of theft could be the introduction of smart locks which enable easy access to property, according to Police Federation chairman David Wright.\n“This means criminals can use technology to gain entry into buildings rather than relying on physical keys,” he added.\nWright called for councils to review existing practices to ensure any measures taken don’t inadvertently encourage criminal behaviour.\n“The problem isn’t so much about how we lock things away, but what do you unlock when needed?”\nHe urged councils to introduce a range of practical solutions such as community cameras and CCTV to combat crime instead of focusing solely on preventative action.",
+   "analysis": {
+    "political": true,
+    "economic": -3.0,
+    "social": 3.0,
+    "summary": "The article highlights sharp increases in knife crime and burglary in England and Wales, attributing the crisis to police shortages from past government austerity cuts and unsourced legislative changes.",
+    "biases": [
+     {
+      "label": "Framing",
+      "quote": "In March, just under 30,000 new recruits joined forces after years of cuts.",
+      "why": "This explicitly links current staffing shortfalls to past government austerity measures, framing the problem around underfunding.",
+      "start": 954,
+      "end": 1029
+     },
+     {
+      "label": "Speculation",
+      "quote": "It is thought that this rise may be due to changes in legislation that makes it easier for some offenders to carry weapons without being caught out.",
+      "why": "The claim relies on vague passive phrasing without citing a specific study, source, or piece of legislation to back up the assertion.",
+      "start": 696,
+      "end": 844
+     },
+     {
+      "label": "Sensationalism",
+      "quote": "another 17 per cent suffered a “sham attack”, where they did not actually get stabbed but appeared to be injured because someone else got hurt first.",
+      "why": "It introduces a confusing and unsubstantiated crime category that exaggerates the emotional impact of the violent crime statistics.",
+      "start": 546,
+      "end": 695
+     }
+    ],
+    "judge": "gemini-3.6-flash"
+   }
+  },
+  {
+   "outlet": "usatoday.com",
+   "name": "USA Today",
+   "text": "CLOSE Police in the Chicago suburb of Northbrook, Ill., wear protective gear and shield themselves from potential threats. (Photo: Mark Zajchowski, AP)\nThe number of homicides linked to a blade was up by about two-thirds last year compared with a decade earlier, an analysis by The New York Times showed.\nAt least 34 people have been killed since September 2015 — more than double the annual tally five years ago — with nearly half coming during one month between June and July, according to figures released by the FBI on Monday.\nMore than 75 percent were white males under age 45 who had no history of violence or criminality before being attacked, making them particularly vulnerable to such crimes, said Steven Yarwood, chief medical officer at Harvard’s Brigham and Women’s Hospital and author of “Blade Crime: How We Can Fight It.”\nHe noted that men are especially likely to be targeted for murder because they are less willing to leave behind a scene after their death; women, he says, tend not to flee the scene out of fear of reprisal.\n“Many would say it is a very dangerous time to walk down the street,” Mr. Yarwood told The Times’ Robert Sessions on Tuesday.\nIn addition to higher levels of knife-related killings, there has also been a dramatic increase in arson attacks this past winter, which made up most of the total deaths listed in the report.\nAccording to FBI statistics, only 9.9% of all murders took place when someone used a weapon including a gun, stun gun or baton, while almost 40% involved knives and other bladed instruments.\nMr. Yarwood added that both incidents reflect how serious the threat posed by some criminals can become.\n“There aren’t any simple solutions here,” he said.",
+   "analysis": {
+    "political": true,
+    "economic": 0.0,
+    "social": 4.0,
+    "summary": "The article uses alarmist framing and dubious quotes to exaggerate the threat of knife violence, emphasizing public danger and criminal threats without offering balanced perspective or context.",
+    "biases": [
+     {
+      "label": "Sensational framing",
+      "quote": "CLOSE Police in the Chicago suburb of Northbrook, Ill., wear protective gear and shield themselves from potential threats.",
+      "why": "It opens the article with ominous, threat-focused imagery to heighten tension before presenting statistics.",
+      "start": 0,
+      "end": 122
+     },
+     {
+      "label": "Fear-mongering",
+      "quote": "“Many would say it is a very dangerous time to walk down the street,”",
+      "why": "It relies on a vague, unsourced generalization to instill fear in the reader.",
+      "start": 1045,
+      "end": 1114
+     },
+     {
+      "label": "Speculation presented as fact",
+      "quote": "He noted that men are especially likely to be targeted for murder because they are less willing to leave behind a scene after their death; women, he says, tend not to flee the scene out of fear of reprisal.",
+      "why": "It presents nonsensical, unbacked claims about victim behavior as authoritative sociological facts.",
+      "start": 838,
+      "end": 1044
+     }
+    ],
+    "judge": "gemini-3.6-flash"
+   }
+  }
+ ]
+}
