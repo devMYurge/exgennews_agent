@@ -100,6 +100,8 @@ async def generate(body: GenerateIn):
             data = r.json()
     except httpx.HTTPError as e:
         raise HTTPException(503, f'model server unreachable ({type(e).__name__}): showcase mode') from e
+    if 'error' in data:
+        raise HTTPException(503, f'model server error: {data["error"]}')
     return {'adapter': 'base model' if body.base else data.get('adapter'),
             'articles': [{'outlet': o, 'name': OUTLET_NAMES[o], 'text': t}
                          for o, t in zip(body.outlets, data['texts'])]}

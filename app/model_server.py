@@ -1,17 +1,22 @@
 """Model server for the demo: runs on a Colab T4 (started by scripts/colab_serve.sh), not on the laptop.
 
 Loads Qwen3-1.7B-Base in 4-bit plus our QLoRA adapter from Hugging Face and generates articles.
-    POST /generate {prompts: [str], base: bool, max_new_tokens: int} -> {texts: [str], adapter}
+    POST /generate {prompts: [str], base: bool, max_new_tokens: int} -> {texts: [str], adapter} (or {error})
+         streamed: a space every 10 s while generating, because the Cloudflare tunnel drops a request
+         after ~60 s of silence; JSON parsers skip the leading whitespace.
     GET  /health -> {adapter}
 Every request must send the header X-Model-Key equal to the MODEL_KEY environment variable.
 """
 import contextlib
+import json
 import os
 import secrets
 import threading
+from concurrent.futures import ThreadPoolExecutor
 
 import torch
 from fastapi import Depends, FastAPI, Header, HTTPException
+from fastapi.responses import StreamingResponse
 from peft import PeftModel
 from pydantic import BaseModel, Field
 from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
@@ -51,9 +56,29 @@ def health():
     return {'adapter': ADAPTER}
 
 
+pool = ThreadPoolExecutor(1)
+
+
 @app.post('/generate', dependencies=[Depends(check_key)])
-@torch.no_grad()
 def generate(body: GenIn):
+    job = pool.submit(_generate, body)
+
+    def stream():
+        while True:
+            try:
+                res = job.result(timeout=10)
+                break
+            except TimeoutError:
+                yield b' '  # heartbeat for the tunnel
+            except Exception as e:  # noqa: BLE001 - reported to the app instead of a dropped connection
+                res = {'error': f'{type(e).__name__}: {e}'[:300]}
+                break
+        yield json.dumps(res).encode()
+    return StreamingResponse(stream(), media_type='application/json')
+
+
+@torch.no_grad()
+def _generate(body: GenIn):
     # Same sampling as the evaluation run the gates were checked on.
     enc = tok(body.prompts, return_tensors='pt', padding=True, add_special_tokens=False).to('cuda')
     with gpu, model.disable_adapter() if body.base else contextlib.nullcontext():

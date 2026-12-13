@@ -2,8 +2,8 @@
 
 Needs the model server (scripts/colab_serve.sh) and the app server (uvicorn app.server:app) running:
     python -m app.make_showcase [--url http://localhost:8000]
-Writes app/showcase/<nn>-<topic>.json and skips stories already written, so it can be re-run after a
-failure. Delete a file to regenerate that story. Commit them: the app shows them even with no GPU.
+Writes app/showcase/<nn>-<topic>.json and skips headlines that already have a file, so it can be re-run
+after a failure. Delete a file to regenerate that story. Commit them: the app shows them even with no GPU.
 """
 import argparse
 import datetime
@@ -38,7 +38,7 @@ STORIES = [
     ('sport', 'Manchester United sack manager after poor run'),
     ('other', 'Heatwave brings record temperatures across Britain'),
 ]
-PER_REQUEST = 2  # ~60 s per request; the Cloudflare quick tunnel drops requests at ~100 s
+PER_REQUEST = 3  # the server's maximum; ~60 s per request
 
 
 def post(c, path, body, tries=3):
@@ -58,10 +58,11 @@ def main():
     ap.add_argument('--url', default='http://localhost:8000')
     a = ap.parse_args()
     out = Path(__file__).parent / 'showcase'
+    done = {json.loads(p.read_text())['headline'] for p in out.glob('*.json')}
     with httpx.Client(base_url=a.url, timeout=600) as c, ThreadPoolExecutor(6) as pool:
         for n, (topic, headline) in enumerate(STORIES, 1):
             path = out / f'{n:02d}-{topic}.json'
-            if path.exists():
+            if headline in done:
                 continue
             t0 = time.time()
             articles, adapter = [], None
